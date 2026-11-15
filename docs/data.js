@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-12 10:15",
+ "generated": "2026-11-15 12:49",
  "days": [
   {
    "date": "2026-08-07",
@@ -40620,6 +40620,60 @@ window.REPORT = {
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-14",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
+  },
+  {
+   "date": "2026-11-15",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
   }
  ]
 };
