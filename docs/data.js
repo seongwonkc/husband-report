@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-15 12:49",
+ "generated": "2026-11-17 21:05",
  "days": [
   {
    "date": "2026-08-07",
@@ -40674,6 +40674,244 @@ window.REPORT = {
    },
    "times": [],
    "projects": []
+  },
+  {
+   "date": "2026-11-16",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 1,
+    "files": 15,
+    "file_work_dirs": 1,
+    "added": 0,
+    "removed": 0,
+    "first": "00:23",
+    "last": "01:10",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 107,
+    "hours": 1.8,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
+   },
+   "times": [
+    "00:23",
+    "00:32",
+    "00:33",
+    "00:33",
+    "01:02",
+    "01:02",
+    "01:02",
+    "01:02",
+    "01:02",
+    "01:09",
+    "01:10",
+    "01:10",
+    "01:10",
+    "01:10",
+    "01:10"
+   ],
+   "projects": [
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 15,
+     "from": "00:23",
+     "to": "01:10",
+     "files": 15,
+     "types": [
+      [
+       ".py",
+       6
+      ],
+      [
+       ".json",
+       6
+      ],
+      [
+       ".html",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "weekday": "화요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 4,
+    "projects": 4,
+    "files": 43,
+    "file_work_dirs": 3,
+    "added": 1134,
+    "removed": 389,
+    "first": "13:39",
+    "last": "21:02",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 146,
+    "hours": 2.4,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "13:39",
+    "13:54",
+    "13:54",
+    "13:55",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:01",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:02",
+    "14:04",
+    "21:02",
+    "21:02"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "13:54",
+     "to": "14:04",
+     "files": 19,
+     "added": 1134,
+     "removed": 389,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "13:54",
+       "s": "Careers workspace: friction, copy and contrast fixes found in the demo walk",
+       "f": 3,
+       "a": 115,
+       "r": 37,
+       "p": true
+      },
+      {
+       "t": "13:54",
+       "s": "Careers demo: R1-true fixtures, presenter mode, live share, tests",
+       "f": 6,
+       "a": 713,
+       "r": 325,
+       "p": true
+      },
+      {
+       "t": "14:02",
+       "s": "Careers demo: presenter mode locked down for an audience; one AI sentence",
+       "f": 10,
+       "a": 301,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "14:04",
+       "s": "sql: mark the five applied Careers migrations as APPLIED, with dates",
+       "f": 5,
+       "a": 5,
+       "r": 5,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 21,
+     "from": "13:55",
+     "to": "14:02",
+     "files": 21,
+     "types": [
+      [
+       ".png",
+       19
+      ],
+      [
+       ".md",
+       1
+      ],
+      [
+       ".txt",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "seneca_marketing_x",
+     "ko": "세네카 홍보 자료",
+     "note": "SNS 문구·이미지",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "21:02",
+     "to": "21:02",
+     "files": 2,
+     "types": [
+      [
+       ".md",
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "research_notes",
+     "ko": "research_notes",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "13:39",
+     "to": "13:39",
+     "files": 1,
+     "types": [
+      [
+       ".md",
+       1
+      ]
+     ]
+    }
+   ]
   }
  ]
 };
