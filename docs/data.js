@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-17 21:05",
+ "generated": "2026-11-21 07:00",
  "days": [
   {
    "date": "2026-08-07",
@@ -221,12 +221,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 354,
-    "hours": 5.9,
+    "minutes": 431,
+    "hours": 7.2,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "13:34",
@@ -422,12 +422,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 288,
-    "hours": 4.8,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 432,
+    "hours": 7.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "08:39",
@@ -847,12 +847,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 509,
-    "hours": 8.5,
+    "minutes": 813,
+    "hours": 13.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 5
    },
    "times": [
     "08:27",
@@ -1621,12 +1621,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 696,
-    "hours": 11.6,
+    "minutes": 1065,
+    "hours": 17.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 4
    },
    "times": [
     "11:02",
@@ -2945,12 +2945,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 256,
-    "hours": 4.3,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "minutes": 310,
+    "hours": 5.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
    },
    "times": [
     "09:02",
@@ -3188,12 +3188,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 289,
-    "hours": 4.8,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 572,
+    "hours": 9.5,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 2
    },
    "times": [
     "13:37",
@@ -3708,12 +3708,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 587,
-    "hours": 9.8,
+    "minutes": 750,
+    "hours": 12.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 5
    },
    "times": [
     "08:08",
@@ -4198,12 +4198,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 603,
-    "hours": 10.0,
+    "minutes": 829,
+    "hours": 13.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 6
    },
    "times": [
     "08:32",
@@ -4518,12 +4518,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 362,
-    "hours": 6.0,
+    "minutes": 466,
+    "hours": 7.8,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "08:12",
@@ -5144,12 +5144,12 @@ window.REPORT = {
     "unpushed": 10
    },
    "effort": {
-    "minutes": 512,
-    "hours": 8.5,
+    "minutes": 656,
+    "hours": 10.9,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "13:23",
@@ -6573,12 +6573,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 1052,
-    "hours": 17.5,
+    "minutes": 1557,
+    "hours": 26.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "00:04",
@@ -8046,12 +8046,12 @@ window.REPORT = {
     "unpushed": 19
    },
    "effort": {
-    "minutes": 503,
-    "hours": 8.4,
+    "minutes": 569,
+    "hours": 9.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 4
    },
    "times": [
     "00:00",
@@ -9504,12 +9504,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 292,
-    "hours": 4.9,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 316,
+    "hours": 5.3,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "01:17",
@@ -9813,12 +9813,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 396,
-    "hours": 6.6,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 505,
+    "hours": 8.4,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
    },
    "times": [
     "09:50",
@@ -10108,12 +10108,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 721,
-    "hours": 12.0,
+    "minutes": 895,
+    "hours": 14.9,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 7
    },
    "times": [
     "00:08",
@@ -10978,11 +10978,11 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 243,
-    "hours": 4.0,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
+    "minutes": 310,
+    "hours": 5.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
     "sessions": 3
    },
    "times": [
@@ -11130,12 +11130,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 308,
-    "hours": 5.1,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 268,
+    "hours": 4.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 4
    },
    "times": [
     "09:25",
@@ -11249,12 +11249,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 390,
-    "hours": 6.5,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 484,
+    "hours": 8.1,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "00:00",
@@ -11621,12 +11621,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 451,
-    "hours": 7.5,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 520,
+    "hours": 8.7,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "13:32",
@@ -12334,12 +12334,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 411,
-    "hours": 6.8,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 1
+    "minutes": 774,
+    "hours": 12.9,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 2
    },
    "times": [
     "00:00",
@@ -13567,12 +13567,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 742,
-    "hours": 12.4,
+    "minutes": 1018,
+    "hours": 17.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 7
    },
    "times": [
     "00:30",
@@ -14342,12 +14342,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 811,
-    "hours": 13.5,
+    "minutes": 862,
+    "hours": 14.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 4
    },
    "times": [
     "00:01",
@@ -14920,12 +14920,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 358,
-    "hours": 6.0,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 482,
+    "hours": 8.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 5
    },
    "times": [
     "00:03",
@@ -15454,12 +15454,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 165,
-    "hours": 2.7,
+    "minutes": 222,
+    "hours": 3.7,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "00:30",
@@ -15577,12 +15577,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 197,
+    "minutes": 198,
     "hours": 3.3,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "00:13",
@@ -16062,12 +16062,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 648,
-    "hours": 10.8,
+    "minutes": 1058,
+    "hours": 17.6,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "00:10",
@@ -16790,12 +16790,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 607,
-    "hours": 10.1,
+    "minutes": 670,
+    "hours": 11.2,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "00:08",
@@ -17312,12 +17312,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 532,
-    "hours": 8.9,
+    "minutes": 794,
+    "hours": 13.2,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "00:39",
@@ -18290,12 +18290,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 503,
-    "hours": 8.4,
+    "minutes": 691,
+    "hours": 11.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "15:06",
@@ -18993,12 +18993,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 268,
-    "hours": 4.5,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 348,
+    "hours": 5.8,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "11:26",
@@ -19823,12 +19823,12 @@ window.REPORT = {
     "unpushed": 6
    },
    "effort": {
-    "minutes": 437,
-    "hours": 7.3,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 4
+    "minutes": 555,
+    "hours": 9.3,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 5
    },
    "times": [
     "00:00",
@@ -20207,12 +20207,12 @@ window.REPORT = {
     "unpushed": 20
    },
    "effort": {
-    "minutes": 517,
-    "hours": 8.6,
+    "minutes": 882,
+    "hours": 14.7,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "01:19",
@@ -21389,12 +21389,12 @@ window.REPORT = {
     "unpushed": 9
    },
    "effort": {
-    "minutes": 401,
-    "hours": 6.7,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 539,
+    "hours": 9.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 5
    },
    "times": [
     "00:58",
@@ -21891,12 +21891,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 157,
-    "hours": 2.6,
+    "minutes": 217,
+    "hours": 3.6,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "03:39",
@@ -22093,12 +22093,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 125,
-    "hours": 2.1,
+    "minutes": 213,
+    "hours": 3.5,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "16:42",
@@ -22300,12 +22300,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 224,
-    "hours": 3.7,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 300,
+    "hours": 5.0,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "19:10",
@@ -22482,12 +22482,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 76,
-    "hours": 1.3,
-    "level": 1,
-    "name": "살짝",
-    "blurb": "짬짬이 조금",
-    "sessions": 1
+    "minutes": 136,
+    "hours": 2.3,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "19:41",
@@ -22607,12 +22607,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 549,
-    "hours": 9.1,
+    "minutes": 826,
+    "hours": 13.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "01:54",
@@ -23158,12 +23158,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 456,
-    "hours": 7.6,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 635,
+    "hours": 10.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "00:12",
@@ -23628,12 +23628,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 237,
-    "hours": 3.9,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 357,
+    "hours": 5.9,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
    },
    "times": [
     "14:40",
@@ -23849,12 +23849,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 315,
-    "hours": 5.2,
+    "minutes": 385,
+    "hours": 6.4,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "10:03",
@@ -24024,12 +24024,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 327,
-    "hours": 5.4,
+    "minutes": 394,
+    "hours": 6.6,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "17:54",
@@ -24436,12 +24436,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 443,
-    "hours": 7.4,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 4
+    "minutes": 515,
+    "hours": 8.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 6
    },
    "times": [
     "08:07",
@@ -25031,12 +25031,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 206,
-    "hours": 3.4,
+    "minutes": 266,
+    "hours": 4.4,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "10:12",
@@ -25254,12 +25254,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 146,
-    "hours": 2.4,
+    "minutes": 215,
+    "hours": 3.6,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "01:09",
@@ -25470,12 +25470,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 950,
-    "hours": 15.8,
+    "minutes": 1209,
+    "hours": 20.2,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "09:09",
@@ -28885,12 +28885,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 378,
-    "hours": 6.3,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 492,
+    "hours": 8.2,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "09:31",
@@ -29153,12 +29153,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 268,
-    "hours": 4.5,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 502,
+    "hours": 8.4,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "00:05",
@@ -29337,12 +29337,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 239,
-    "hours": 4.0,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 468,
+    "hours": 7.8,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "09:05",
@@ -29741,12 +29741,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 449,
-    "hours": 7.5,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 4
+    "minutes": 601,
+    "hours": 10.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 7
    },
    "times": [
     "10:12",
@@ -30045,12 +30045,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 504,
-    "hours": 8.4,
+    "minutes": 564,
+    "hours": 9.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "09:48",
@@ -30512,12 +30512,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 787,
-    "hours": 13.1,
+    "minutes": 877,
+    "hours": 14.6,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "00:32",
@@ -31057,12 +31057,12 @@ window.REPORT = {
     "unpushed": 6
    },
    "effort": {
-    "minutes": 430,
-    "hours": 7.2,
+    "minutes": 471,
+    "hours": 7.9,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "02:07",
@@ -31371,12 +31371,12 @@ window.REPORT = {
     "unpushed": 13
    },
    "effort": {
-    "minutes": 640,
-    "hours": 10.7,
+    "minutes": 746,
+    "hours": 12.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "00:26",
@@ -32406,12 +32406,12 @@ window.REPORT = {
     "unpushed": 12
    },
    "effort": {
-    "minutes": 496,
-    "hours": 8.3,
+    "minutes": 561,
+    "hours": 9.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "00:00",
@@ -33494,12 +33494,12 @@ window.REPORT = {
     "unpushed": 21
    },
    "effort": {
-    "minutes": 900,
-    "hours": 15.0,
+    "minutes": 974,
+    "hours": 16.2,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "01:14",
@@ -34602,12 +34602,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 447,
-    "hours": 7.4,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 1
+    "minutes": 567,
+    "hours": 9.4,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
    },
    "times": [
     "09:59",
@@ -35270,12 +35270,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 299,
-    "hours": 5.0,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 424,
+    "hours": 7.1,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "12:21",
@@ -36942,12 +36942,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 345,
-    "hours": 5.8,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 498,
+    "hours": 8.3,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
    },
    "times": [
     "11:54",
@@ -37437,12 +37437,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 521,
-    "hours": 8.7,
+    "minutes": 711,
+    "hours": 11.9,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 5
    },
    "times": [
     "00:34",
@@ -38487,12 +38487,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 701,
-    "hours": 11.7,
+    "minutes": 850,
+    "hours": 14.2,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 6
    },
    "times": [
     "00:15",
@@ -38962,12 +38962,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 780,
-    "hours": 13.0,
+    "minutes": 1225,
+    "hours": 20.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "01:31",
@@ -39895,12 +39895,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 347,
-    "hours": 5.8,
+    "minutes": 416,
+    "hours": 6.9,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "11:47",
@@ -40385,12 +40385,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 253,
-    "hours": 4.2,
+    "minutes": 290,
+    "hours": 4.8,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "14:53",
@@ -40554,12 +40554,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 62,
-    "hours": 1.0,
-    "level": 1,
-    "name": "살짝",
-    "blurb": "짬짬이 조금",
-    "sessions": 1
+    "minutes": 120,
+    "hours": 2.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "10:08",
@@ -40762,12 +40762,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 146,
-    "hours": 2.4,
+    "minutes": 214,
+    "hours": 3.6,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "13:39",
@@ -40907,6 +40907,1044 @@ window.REPORT = {
      "types": [
       [
        ".md",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "weekday": "금요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 73,
+    "projects": 7,
+    "files": 106,
+    "file_work_dirs": 1,
+    "added": 23113,
+    "removed": 2353,
+    "first": "01:21",
+    "last": "17:13",
+    "unpushed": 2
+   },
+   "effort": {
+    "minutes": 402,
+    "hours": 6.7,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
+   },
+   "times": [
+    "01:21",
+    "01:21",
+    "01:34",
+    "01:40",
+    "01:43",
+    "01:46",
+    "01:49",
+    "01:55",
+    "01:57",
+    "01:58",
+    "01:58",
+    "01:59",
+    "02:06",
+    "02:09",
+    "02:14",
+    "02:21",
+    "02:49",
+    "02:49",
+    "02:49",
+    "02:53",
+    "03:01",
+    "03:03",
+    "03:08",
+    "03:10",
+    "03:12",
+    "03:12",
+    "03:14",
+    "03:15",
+    "03:15",
+    "03:16",
+    "03:18",
+    "03:19",
+    "03:19",
+    "03:19",
+    "03:22",
+    "03:23",
+    "03:23",
+    "03:27",
+    "03:27",
+    "03:28",
+    "03:31",
+    "03:33",
+    "03:41",
+    "04:00",
+    "04:05",
+    "04:14",
+    "04:14",
+    "04:20",
+    "04:27",
+    "04:28",
+    "04:29",
+    "04:30",
+    "04:32",
+    "04:34",
+    "04:39",
+    "04:42",
+    "04:43",
+    "04:43",
+    "04:44",
+    "04:45",
+    "15:57",
+    "15:58",
+    "15:59",
+    "16:01",
+    "16:03",
+    "16:04",
+    "16:05",
+    "16:11",
+    "16:14",
+    "16:18",
+    "16:43",
+    "16:48",
+    "16:49",
+    "16:49",
+    "16:51",
+    "16:56",
+    "17:03",
+    "17:05",
+    "17:09",
+    "17:13"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 47,
+     "from": "01:34",
+     "to": "17:09",
+     "files": 40,
+     "added": 15791,
+     "removed": 1869,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:34",
+       "s": "Careers: count and keep every AI attempt, fence employer text, filter plan output",
+       "f": 5,
+       "a": 210,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "01:40",
+       "s": "Careers: count and keep every AI attempt, fence employer text, filter plan output (#123)",
+       "f": 5,
+       "a": 210,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "01:49",
+       "s": "Careers: candidates-only model routes, release the connection during a model call, limit the price answer",
+       "f": 4,
+       "a": 165,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "01:55",
+       "s": "Careers: candidates-only model routes, release the connection during a model call, limit the price answer (#124)",
+       "f": 4,
+       "a": 165,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "01:58",
+       "s": "Careers: openings on employers' own sites, checked by an operator and linked out",
+       "f": 18,
+       "a": 1319,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "01:59",
+       "s": "Merge main (#124) into feat/careers-outside-openings",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:49",
+       "s": "Careers: openings on employers' own sites, checked by an operator and linked out (#125)",
+       "f": 18,
+       "a": 1319,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "03:10",
+       "s": "Careers: the fit view on an outside opening (off by default)",
+       "f": 16,
+       "a": 1193,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "03:15",
+       "s": "Careers: the fit view on an outside opening (#126)",
+       "f": 16,
+       "a": 1193,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "03:15",
+       "s": "Careers: daily sync of employers' job boards, listed without a per-posting check",
+       "f": 9,
+       "a": 824,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "03:18",
+       "s": "Careers: redesign the fit view as a green stage and a paper column",
+       "f": 3,
+       "a": 341,
+       "r": 201,
+       "p": true
+      },
+      {
+       "t": "03:19",
+       "s": "Careers sync: a senior title with an early-career word is not a first job",
+       "f": 2,
+       "a": 5,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "03:22",
+       "s": "Careers sync: restore the word boundaries in the senior-title filter",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "03:23",
+       "s": "Careers sync: name the kinds migration so it sorts after the table it alters",
+       "f": 3,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "03:23",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-openings-sync",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:27",
+       "s": "Careers: redesign the fit view (#128)",
+       "f": 3,
+       "a": 341,
+       "r": 201,
+       "p": true
+      },
+      {
+       "t": "03:27",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-openings-sync",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:33",
+       "s": "Careers: daily sync of employers' job boards (#127)",
+       "f": 9,
+       "a": 828,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "04:00",
+       "s": "Careers: page the candidates' list of outside openings, 25 at a time",
+       "f": 3,
+       "a": 41,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "04:05",
+       "s": "Careers: page the candidates' list of outside openings (#129)",
+       "f": 3,
+       "a": 41,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "04:20",
+       "s": "Careers: a visa filter on the candidates' list of outside openings",
+       "f": 10,
+       "a": 182,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "04:27",
+       "s": "Re-run checks: the draft-time gate run on the last commit cannot be cleared",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:29",
+       "s": "Careers: the fit view as a three-beat story in poster style",
+       "f": 7,
+       "a": 390,
+       "r": 367,
+       "p": true
+      },
+      {
+       "t": "04:32",
+       "s": "Careers: a visa filter on the candidates' list of outside openings (#130)",
+       "f": 10,
+       "a": 182,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "04:34",
+       "s": "Merge main (#130) into feat/careers-fit-signal",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:39",
+       "s": "Careers: the fit view as a three-beat story in poster style (#131)",
+       "f": 6,
+       "a": 389,
+       "r": 366,
+       "p": true
+      },
+      {
+       "t": "04:43",
+       "s": "Careers: the employer's H-1B record beside an outside opening",
+       "f": 14,
+       "a": 1108,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "04:43",
+       "s": "Careers: recolour the signed-in workspace to match the fit view",
+       "f": 1,
+       "a": 127,
+       "r": 127,
+       "p": true
+      },
+      {
+       "t": "04:44",
+       "s": "Merge main (#131) into feat/careers-h1b-history; bundle rebuilt",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:45",
+       "s": "Careers: refuse web addresses, emails and phone numbers in a role's activities",
+       "f": 5,
+       "a": 57,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "15:57",
+       "s": "Careers: refuse web addresses, emails and phone numbers in a role's activities (#134)",
+       "f": 5,
+       "a": 57,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "15:58",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-recolour",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-h1b-history",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:01",
+       "s": "Careers: refuse web addresses, emails and phone numbers in a new role's title and description",
+       "f": 4,
+       "a": 27,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "16:04",
+       "s": "Careers: recolour the signed-in workspace to match the fit view (#132)",
+       "f": 1,
+       "a": 127,
+       "r": 127,
+       "p": true
+      },
+      {
+       "t": "16:05",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-h1b-history",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:11",
+       "s": "Careers: the employer's H-1B record beside an outside opening (#133)",
+       "f": 14,
+       "a": 1111,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "16:18",
+       "s": "Careers: refuse web addresses, emails and phone numbers in a new role's title and description (#135)",
+       "f": 4,
+       "a": 27,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "16:43",
+       "s": "Careers: main buttons in harbor blue",
+       "f": 1,
+       "a": 7,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "16:48",
+       "s": "Careers: main buttons in harbor blue (#136)",
+       "f": 1,
+       "a": 7,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "16:49",
+       "s": "Careers: suggestions first on the Opportunities tab, and a focused row",
+       "f": 8,
+       "a": 482,
+       "r": 94,
+       "p": true
+      },
+      {
+       "t": "16:49",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-opportunities-focus",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:51",
+       "s": "Re-run checks: clear the draft-time gate run",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:56",
+       "s": "Careers: suggestions first on the Opportunities tab, and a focused row (#137)",
+       "f": 8,
+       "a": 482,
+       "r": 94,
+       "p": true
+      },
+      {
+       "t": "17:03",
+       "s": "Careers: a record built from documents, and the map they feed (off by default)",
+       "f": 15,
+       "a": 1415,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "17:05",
+       "s": "Merge main (#137) into feat/careers-documents",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:09",
+       "s": "Careers: a record built from documents, and the map they feed (#138)",
+       "f": 15,
+       "a": 1415,
+       "r": 18,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "zipper",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 18,
+     "from": "01:21",
+     "to": "16:14",
+     "files": 17,
+     "added": 1158,
+     "removed": 121,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:21",
+       "s": "Merge pull request #227 from vindicainc/feat/integrals-trig-exp",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:43",
+       "s": "Integrals checker: area between two curves, and the integrand of a written integral",
+       "f": 11,
+       "a": 334,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "01:46",
+       "s": "Record production release 4fbdc04 (Worker 33c6ae1e)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:58",
+       "s": "Merge pull request #228 from vindicainc/release/record-4fbdc04",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:06",
+       "s": "Integrals checker: indefinite integrals, checked by differentiating each line",
+       "f": 11,
+       "a": 289,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "02:09",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/integrals-more",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:21",
+       "s": "Merge pull request #229 from vindicainc/feat/integrals-more",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:03",
+       "s": "Record production release 425111c (Worker 8f6194be)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:16",
+       "s": "Merge pull request #230 from vindicainc/release/record-425111c",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:31",
+       "s": "Integrals checker: total area in pieces, and the average value of a function",
+       "f": 13,
+       "a": 322,
+       "r": 44,
+       "p": true
+      },
+      {
+       "t": "03:41",
+       "s": "Merge pull request #231 from vindicainc/feat/integrals-study",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:14",
+       "s": "Integrals checker: find f(x) from f'(x) and a point",
+       "f": 11,
+       "a": 209,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "04:14",
+       "s": "Record production release 1c267be (Worker 60fc6b22)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:28",
+       "s": "Merge pull request #232 from vindicainc/release/record-1c267be",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:30",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/integrals-initial",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:42",
+       "s": "Merge pull request #233 from vindicainc/feat/integrals-initial",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:03",
+       "s": "Record production release 0bc1980 (Worker c2b201e0)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:14",
+       "s": "Merge pull request #234 from vindicainc/release/record-0bc1980",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "01:57",
+     "to": "03:28",
+     "files": 13,
+     "added": 98,
+     "removed": 180,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:57",
+       "s": "Show DanielLab, not VindicaOS, to DanielLab students and parents",
+       "f": 21,
+       "a": 59,
+       "r": 168,
+       "p": true
+      },
+      {
+       "t": "02:49",
+       "s": "Add Thanksgiving mocks TG_MT1-TG_MT5 (mt20-mt24) to the catalog",
+       "f": 1,
+       "a": 17,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "03:19",
+       "s": "Add Thanksgiving mocks TG_MT6-TG_MT12 (mt25-mt31) to the catalog",
+       "f": 1,
+       "a": 18,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "03:28",
+       "s": "Score mt19 on its MT19 tables, as decided on 08-18",
+       "f": 1,
+       "a": 4,
+       "r": 2,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "readlands",
+     "ko": "readlands",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "01:21",
+     "to": "03:19",
+     "files": 23,
+     "added": 5887,
+     "removed": 179,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "01:21",
+       "s": "Add five more books, move hosting to Cloudflare Pages",
+       "f": 27,
+       "a": 5666,
+       "r": 165,
+       "p": false
+      },
+      {
+       "t": "03:19",
+       "s": "Give Page a voice and a face; add pixel-art covers and cards",
+       "f": 79,
+       "a": 221,
+       "r": 14,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_engine",
+     "ko": "seneca_engine",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "02:49",
+     "to": "02:49",
+     "files": 1,
+     "added": 1,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "02:49",
+       "s": "ci: pin the runner to ubuntu-24.04",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "17:13",
+     "to": "17:13",
+     "files": 5,
+     "added": 178,
+     "removed": 3,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:13",
+       "s": "raw+compile: Kevin's Seneca Careers changes 11-19 to 11-21 in Korean for Sungwon (added, changed, removed, fixed; PRs #122-#138, main 2fa2b30)",
+       "f": 5,
+       "a": 178,
+       "r": 3,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 7,
+     "from": "02:14",
+     "to": "03:14",
+     "files": 7,
+     "types": [
+      [
+       ".md",
+       3
+      ],
+      [
+       ".pptx",
+       2
+      ],
+      [
+       ".html",
+       1
+      ],
+      [
+       ".docx",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 7,
+    "projects": 3,
+    "files": 75,
+    "file_work_dirs": 1,
+    "added": 4858,
+    "removed": 128,
+    "first": "00:27",
+    "last": "16:11",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 200,
+    "hours": 3.3,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
+   },
+   "times": [
+    "00:27",
+    "00:42",
+    "00:59",
+    "01:02",
+    "01:37",
+    "01:41",
+    "02:13",
+    "02:24",
+    "02:30",
+    "02:36",
+    "02:36",
+    "02:36",
+    "02:36",
+    "02:39",
+    "02:40",
+    "02:40",
+    "02:41",
+    "02:41",
+    "02:41",
+    "02:42",
+    "02:42",
+    "02:43",
+    "02:43",
+    "02:44",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:45",
+    "02:46",
+    "14:59",
+    "16:11"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 5,
+     "from": "00:42",
+     "to": "16:11",
+     "files": 20,
+     "added": 4722,
+     "removed": 128,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:42",
+       "s": "Careers: sealed recommendations",
+       "f": 20,
+       "a": 1396,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "01:37",
+       "s": "Careers: a candidate's tracker for outside openings, and saved searches",
+       "f": 17,
+       "a": 743,
+       "r": 26,
+       "p": true
+      },
+      {
+       "t": "02:24",
+       "s": "Careers: email through Resend, and recommendation links Seneca sends itself",
+       "f": 16,
+       "a": 444,
+       "r": 40,
+       "p": true
+      },
+      {
+       "t": "14:59",
+       "s": "Careers: sealed recommendations (#139)",
+       "f": 20,
+       "a": 1396,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "16:11",
+       "s": "Careers: application tracker and saved searches (#140)",
+       "f": 17,
+       "a": 743,
+       "r": 26,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "01:02",
+     "to": "02:13",
+     "files": 6,
+     "added": 136,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:02",
+       "s": "raw+compile: Kevin's Seneca Careers sealed recommendations in Korean for Sungwon (PR #139, main 1e551d7, SQL applied, switch on)",
+       "f": 5,
+       "a": 76,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:13",
+       "s": "raw+compile: Kevin's Seneca Careers tracker and saved searches in Korean for Sungwon (PR #140, main a215425, SQL applied, switch on)",
+       "f": 5,
+       "a": 60,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 49,
+     "from": "00:27",
+     "to": "02:46",
+     "files": 49,
+     "types": [
+      [
+       ".png",
+       22
+      ],
+      [
+       ".html",
+       19
+      ],
+      [
+       ".md",
+       4
+      ],
+      [
+       ".json",
+       1
+      ],
+      [
+       ".css",
+       1
+      ],
+      [
+       ".pdf",
        1
       ]
      ]
