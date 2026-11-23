@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-21 07:00",
+ "generated": "2026-11-23 07:00",
  "days": [
   {
    "date": "2026-08-07",
@@ -41945,6 +41945,634 @@ window.REPORT = {
       ],
       [
        ".pdf",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 46,
+    "projects": 4,
+    "files": 102,
+    "file_work_dirs": 2,
+    "added": 13805,
+    "removed": 4627,
+    "first": "00:01",
+    "last": "18:15",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 682,
+    "hours": 11.4,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:01",
+    "01:09",
+    "01:37",
+    "01:49",
+    "01:52",
+    "01:52",
+    "09:19",
+    "09:19",
+    "09:20",
+    "09:21",
+    "10:13",
+    "10:19",
+    "10:20",
+    "10:57",
+    "11:00",
+    "11:14",
+    "11:20",
+    "11:25",
+    "11:36",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:44",
+    "11:53",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "11:59",
+    "14:24",
+    "14:33",
+    "14:40",
+    "14:46",
+    "15:10",
+    "15:13",
+    "15:19",
+    "15:23",
+    "15:29",
+    "15:29",
+    "15:30",
+    "16:02",
+    "16:17",
+    "16:18",
+    "16:28",
+    "16:50",
+    "16:58",
+    "17:05",
+    "17:08",
+    "17:10",
+    "17:10",
+    "17:14",
+    "17:19",
+    "17:19",
+    "17:29",
+    "17:36",
+    "17:38",
+    "17:39",
+    "17:45",
+    "17:46",
+    "17:46",
+    "17:46",
+    "17:46",
+    "17:46",
+    "17:46",
+    "17:51",
+    "17:53",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:07",
+    "18:14",
+    "18:15",
+    "18:15"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 37,
+     "from": "00:01",
+     "to": "18:07",
+     "files": 57,
+     "added": 13717,
+     "removed": 4585,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:01",
+       "s": "Careers: Overview opens on the next step, not a slogan (#143)",
+       "f": 4,
+       "a": 177,
+       "r": 87,
+       "p": true
+      },
+      {
+       "t": "01:09",
+       "s": "Careers student pilot: bring a posting, pick your evidence, leave with a note (#144)",
+       "f": 20,
+       "a": 1619,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "01:37",
+       "s": "Careers: a first-time screen with four steps (#145)",
+       "f": 4,
+       "a": 143,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "01:52",
+       "s": "Careers: email through Resend, and recommendation links Seneca sends (#141)",
+       "f": 16,
+       "a": 444,
+       "r": 40,
+       "p": true
+      },
+      {
+       "t": "10:13",
+       "s": "Careers pilot: fixes from the first real walkthrough",
+       "f": 8,
+       "a": 77,
+       "r": 61,
+       "p": true
+      },
+      {
+       "t": "10:19",
+       "s": "Careers pilot: fixes from the first real walkthrough (#147)",
+       "f": 8,
+       "a": 77,
+       "r": 61,
+       "p": true
+      },
+      {
+       "t": "10:57",
+       "s": "Careers: first-time Overview shows the outcome, not a checklist",
+       "f": 4,
+       "a": 152,
+       "r": 65,
+       "p": true
+      },
+      {
+       "t": "11:00",
+       "s": "Careers: Overview after the first run, one card and one list",
+       "f": 4,
+       "a": 116,
+       "r": 132,
+       "p": true
+      },
+      {
+       "t": "11:20",
+       "s": "Careers: at-a-glance strip on postings; what an employer can see",
+       "f": 8,
+       "a": 296,
+       "r": 51,
+       "p": true
+      },
+      {
+       "t": "11:25",
+       "s": "Careers: a shared recommendation ends with the application, like records",
+       "f": 4,
+       "a": 31,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "11:36",
+       "s": "Careers: tracker shows what needs a look",
+       "f": 6,
+       "a": 153,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "14:24",
+       "s": "Careers: redesigned Overview (first-time screen and after) (#148)",
+       "f": 5,
+       "a": 259,
+       "r": 188,
+       "p": true
+      },
+      {
+       "t": "14:33",
+       "s": "Careers: Applications opens on your application, conversation first",
+       "f": 5,
+       "a": 382,
+       "r": 178,
+       "p": true
+      },
+      {
+       "t": "14:40",
+       "s": "Careers: Opportunities opens on ways in, with icons that match each section",
+       "f": 8,
+       "a": 298,
+       "r": 40,
+       "p": true
+      },
+      {
+       "t": "14:46",
+       "s": "Careers: My learning record opens on its four parts, each with its own icon",
+       "f": 7,
+       "a": 249,
+       "r": 80,
+       "p": true
+      },
+      {
+       "t": "15:10",
+       "s": "Careers: Sharing & privacy leads with what is shared now",
+       "f": 5,
+       "a": 211,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "15:13",
+       "s": "Careers: Data connections puts what a candidate brings first",
+       "f": 3,
+       "a": 185,
+       "r": 134,
+       "p": true
+      },
+      {
+       "t": "15:19",
+       "s": "Careers: Conversations is an inbox, newest message first",
+       "f": 5,
+       "a": 242,
+       "r": 104,
+       "p": true
+      },
+      {
+       "t": "15:23",
+       "s": "Careers: employer side - roles to manage, stage track, verification first",
+       "f": 4,
+       "a": 125,
+       "r": 30,
+       "p": true
+      },
+      {
+       "t": "15:29",
+       "s": "Careers: Readiness as three steps, share and profile dialogs regrouped, larger sidebar",
+       "f": 4,
+       "a": 123,
+       "r": 30,
+       "p": true
+      },
+      {
+       "t": "15:29",
+       "s": "Careers: commit the bundle's licence list for the new icons",
+       "f": 1,
+       "a": 12,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:30",
+       "s": "Careers: licence list for the Readiness icons",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:02",
+       "s": "Careers: posting flow shows its steps; apply dialog says what the employer gets",
+       "f": 4,
+       "a": 104,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "16:17",
+       "s": "Careers pilot: openings a candidate may have overlooked, from her own records",
+       "f": 13,
+       "a": 1036,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "16:18",
+       "s": "Careers: redesign every screen (icons, eye flow), plus two server fixes (#149)",
+       "f": 22,
+       "a": 1994,
+       "r": 459,
+       "p": true
+      },
+      {
+       "t": "16:28",
+       "s": "Careers UI, second pass: Readiness, dialogs, posting flow, sidebar (#150)",
+       "f": 6,
+       "a": 220,
+       "r": 39,
+       "p": true
+      },
+      {
+       "t": "16:50",
+       "s": "Careers overlooked pilot: the seam is the evidence engine's contract",
+       "f": 7,
+       "a": 326,
+       "r": 386,
+       "p": true
+      },
+      {
+       "t": "16:58",
+       "s": "Careers pilot: openings she may have overlooked, from her own records (#151)",
+       "f": 13,
+       "a": 976,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "17:05",
+       "s": "Careers: a public sample read at /careers/demo, with a pilot request form",
+       "f": 13,
+       "a": 719,
+       "r": 185,
+       "p": true
+      },
+      {
+       "t": "17:08",
+       "s": "Careers demo: post the pilot request to / so Netlify captures it",
+       "f": 2,
+       "a": 7,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "17:19",
+       "s": "Careers: public sample read at /careers/demo, with a pilot request form (#152)",
+       "f": 13,
+       "a": 723,
+       "r": 185,
+       "p": true
+      },
+      {
+       "t": "17:29",
+       "s": "Careers: the sample read is the front page at /careers, not a separate file",
+       "f": 21,
+       "a": 640,
+       "r": 490,
+       "p": true
+      },
+      {
+       "t": "17:36",
+       "s": "Careers front page: one grid, the resume as a document, no template look",
+       "f": 3,
+       "a": 270,
+       "r": 242,
+       "p": true
+      },
+      {
+       "t": "17:38",
+       "s": "Careers front page: the button before the opening's details",
+       "f": 3,
+       "a": 8,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "17:45",
+       "s": "Careers front page: a scouting desk with one candidate profile",
+       "f": 3,
+       "a": 331,
+       "r": 379,
+       "p": true
+      },
+      {
+       "t": "17:51",
+       "s": "Careers: the sample read is the front page at /careers (#153)",
+       "f": 21,
+       "a": 623,
+       "r": 490,
+       "p": true
+      },
+      {
+       "t": "18:07",
+       "s": "Careers front page: combine the document layout with the slim header",
+       "f": 3,
+       "a": 367,
+       "r": 315,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 9,
+     "from": "01:49",
+     "to": "17:39",
+     "files": 6,
+     "added": 88,
+     "removed": 42,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:49",
+       "s": "Suppress walkthrough mail from a confirmed repeat spam address",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:52",
+       "s": "Suppress walkthrough mail from a confirmed repeat spam address (#5)",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "09:19",
+       "s": "Assignments: confirm before submitting with unanswered questions",
+       "f": 1,
+       "a": 25,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:19",
+       "s": "Mock catalog: today's mock is TG_MT2",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "09:20",
+       "s": "Mock catalog: today's mock is TG_MT2 (#9)",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "09:21",
+       "s": "Assignments: confirm before submitting with unanswered questions (#10)",
+       "f": 1,
+       "a": 25,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:14",
+       "s": "Error Journal picker: fix \"Could not load journal counts\"",
+       "f": 1,
+       "a": 3,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "17:19",
+       "s": "Stop auto-generating homework after the summer sprint",
+       "f": 2,
+       "a": 11,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "17:39",
+       "s": "Stop post-summer homework cron; fix Error Journal picker counts (#11)",
+       "f": 3,
+       "a": 14,
+       "r": 17,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 26,
+     "from": "10:20",
+     "to": "18:15",
+     "files": 26,
+     "types": [
+      [
+       ".png",
+       10
+      ],
+      [
+       ".jpg",
+       6
+      ],
+      [
+       ".md",
+       5
+      ],
+      [
+       ".mjs",
+       3
+      ],
+      [
+       ".txt",
+       1
+      ],
+      [
+       ".json",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports_tg_mt2",
+     "ko": "reports_tg_mt2",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 13,
+     "from": "11:53",
+     "to": "11:59",
+     "files": 13,
+     "types": [
+      [
+       ".html",
+       6
+      ],
+      [
+       ".pdf",
+       6
+      ],
+      [
+       ".json",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 1,
+    "files": 1,
+    "file_work_dirs": 1,
+    "added": 0,
+    "removed": 0,
+    "first": "06:06",
+    "last": "06:06",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 60,
+    "hours": 1.0,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
+   },
+   "times": [
+    "06:06"
+   ],
+   "projects": [
+    {
+     "kind": "files",
+     "repo": "seneca_marketing_x",
+     "ko": "세네카 홍보 자료",
+     "note": "SNS 문구·이미지",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "06:06",
+     "to": "06:06",
+     "files": 1,
+     "types": [
+      [
+       ".md",
        1
       ]
      ]
