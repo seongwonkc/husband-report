@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-25 07:07",
+ "generated": "2026-11-29 20:02",
  "days": [
   {
    "date": "2026-08-07",
@@ -44545,6 +44545,612 @@ window.REPORT = {
       ],
       [
        ".pdf",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 19,
+    "projects": 5,
+    "files": 54,
+    "file_work_dirs": 3,
+    "added": 1077,
+    "removed": 503,
+    "first": "01:11",
+    "last": "23:01",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 431,
+    "hours": 7.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 5
+   },
+   "times": [
+    "01:11",
+    "01:12",
+    "01:16",
+    "01:19",
+    "10:46",
+    "10:46",
+    "10:49",
+    "11:11",
+    "11:17",
+    "11:17",
+    "11:18",
+    "11:20",
+    "11:23",
+    "11:24",
+    "11:24",
+    "11:24",
+    "11:24",
+    "11:27",
+    "11:32",
+    "11:34",
+    "11:37",
+    "11:40",
+    "11:50",
+    "11:50",
+    "11:50",
+    "11:50",
+    "11:50",
+    "11:53",
+    "11:53",
+    "11:53",
+    "11:53",
+    "11:53",
+    "11:54",
+    "11:54",
+    "11:54",
+    "11:54",
+    "11:56",
+    "14:38",
+    "14:47",
+    "14:48",
+    "15:04",
+    "15:05",
+    "15:06",
+    "15:26",
+    "18:13",
+    "22:57",
+    "22:58",
+    "23:01"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 14,
+     "from": "10:49",
+     "to": "15:26",
+     "files": 21,
+     "added": 1024,
+     "removed": 450,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:49",
+       "s": "Redirect /careers and /fairwind to their product domains",
+       "f": 1,
+       "a": 25,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:18",
+       "s": "Product domains: 302 for now, and per-domain sitemaps",
+       "f": 5,
+       "a": 179,
+       "r": 160,
+       "p": true
+      },
+      {
+       "t": "11:23",
+       "s": "Fairwind landing: the demo starts again after Play motion; Everything in Fairwind as a row to move through",
+       "f": 3,
+       "a": 40,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "11:27",
+       "s": "Careers: tidier Premium offer panel and one-list Data connections page",
+       "f": 4,
+       "a": 99,
+       "r": 46,
+       "p": true
+      },
+      {
+       "t": "11:32",
+       "s": "Merge main into claude/fairwind-intro-video; bundle rebuilt from source",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:34",
+       "s": "Merge the rebuilt intro-video branch into claude/fairwind-intro-copy; bundle rebuilt from source",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:37",
+       "s": "Redirect /careers and /fairwind to senecacareers.app and fairwindapply.com (#243)",
+       "f": 5,
+       "a": 200,
+       "r": 156,
+       "p": true
+      },
+      {
+       "t": "11:40",
+       "s": "Publish the product sitemaps",
+       "f": 2,
+       "a": 11,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:56",
+       "s": "Publish the product sitemaps (#246)",
+       "f": 2,
+       "a": 11,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:38",
+       "s": "Careers: tidier Premium offer panel and one-list Data connections page (#245)",
+       "f": 4,
+       "a": 99,
+       "r": 46,
+       "p": true
+      },
+      {
+       "t": "14:47",
+       "s": "Fairwind Pro page: the answer on what Pro gives names video takes too",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "14:48",
+       "s": "Keep the product front door's source in the repo",
+       "f": 7,
+       "a": 159,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "15:06",
+       "s": "Fairwind landing: the demo starts again after Play motion; Everything in Fairwind as a row to move through (#244)",
+       "f": 3,
+       "a": 40,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "15:26",
+       "s": "Keep the product front door's source in the repo (#247)",
+       "f": 7,
+       "a": 159,
+       "r": 3,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 5,
+     "from": "01:11",
+     "to": "23:01",
+     "files": 4,
+     "added": 53,
+     "removed": 53,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:11",
+       "s": "Mock catalog: today's mock is mt29",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "01:12",
+       "s": "Mock catalog: today's mock is mt29 (#21)",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "15:04",
+       "s": "Error journal: say \"wrong\", not \"missed\"",
+       "f": 3,
+       "a": 22,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "15:05",
+       "s": "Error journal: say \"wrong\", not \"missed\" (#22)",
+       "f": 3,
+       "a": 22,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "23:01",
+       "s": "Mock catalog: final mock is mt28",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports_tg_mt10",
+     "ko": "reports_tg_mt10",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 14,
+     "from": "11:50",
+     "to": "11:54",
+     "files": 14,
+     "types": [
+      [
+       ".html",
+       4
+      ],
+      [
+       ".pdf",
+       4
+      ],
+      [
+       ".json",
+       2
+      ],
+      [
+       ".py",
+       2
+      ],
+      [
+       ".css",
+       1
+      ],
+      [
+       ".js",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 11,
+     "from": "01:16",
+     "to": "22:58",
+     "files": 11,
+     "types": [
+      [
+       ".md",
+       6
+      ],
+      [
+       ".png",
+       4
+      ],
+      [
+       ".js",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "cf-frontdoor",
+     "ko": "cf-frontdoor",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "10:46",
+     "to": "11:17",
+     "files": 4,
+     "types": [
+      [
+       ".jsonc",
+       1
+      ],
+      [
+       ".json",
+       1
+      ],
+      [
+       ".js",
+       1
+      ],
+      [
+       ".mjs",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 1,
+    "projects": 5,
+    "files": 77,
+    "file_work_dirs": 4,
+    "added": 901,
+    "removed": 23,
+    "first": "11:40",
+    "last": "18:26",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 405,
+    "hours": 6.7,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
+   },
+   "times": [
+    "11:40",
+    "11:40",
+    "11:40",
+    "11:40",
+    "11:40",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "11:43",
+    "12:40",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "13:02",
+    "15:04",
+    "15:04",
+    "15:07",
+    "15:12",
+    "15:13",
+    "15:13",
+    "15:14",
+    "15:23",
+    "15:23",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:25",
+    "15:25",
+    "15:25",
+    "15:25",
+    "15:51",
+    "16:37",
+    "16:48",
+    "16:51",
+    "16:51",
+    "17:16",
+    "17:41",
+    "17:41",
+    "17:44",
+    "18:04",
+    "18:04",
+    "18:05",
+    "18:13",
+    "18:13",
+    "18:14",
+    "18:26"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "18:26",
+     "to": "18:26",
+     "files": 11,
+     "added": 901,
+     "removed": 23,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "18:26",
+       "s": "Careers: living skill profile, written for the person alone",
+       "f": 11,
+       "a": 901,
+       "r": 23,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 28,
+     "from": "12:40",
+     "to": "18:14",
+     "files": 28,
+     "types": [
+      [
+       ".md",
+       12
+      ],
+      [
+       ".png",
+       10
+      ],
+      [
+       ".html",
+       3
+      ],
+      [
+       ".js",
+       1
+      ],
+      [
+       ".pptx",
+       1
+      ],
+      [
+       ".pdf",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "tg_books",
+     "ko": "tg_books",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 23,
+     "from": "15:04",
+     "to": "15:25",
+     "files": 23,
+     "types": [
+      [
+       ".js",
+       9
+      ],
+      [
+       ".html",
+       6
+      ],
+      [
+       ".pdf",
+       6
+      ],
+      [
+       ".json",
+       1
+      ],
+      [
+       ".css",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports_tg_mt11",
+     "ko": "reports_tg_mt11",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 14,
+     "from": "11:40",
+     "to": "11:43",
+     "files": 14,
+     "types": [
+      [
+       ".html",
+       4
+      ],
+      [
+       ".pdf",
+       4
+      ],
+      [
+       ".json",
+       2
+      ],
+      [
+       ".py",
+       2
+      ],
+      [
+       ".css",
+       1
+      ],
+      [
+       ".js",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "docs",
+     "ko": "문서 정리",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "16:48",
+     "to": "16:48",
+     "files": 1,
+     "types": [
+      [
+       ".md",
        1
       ]
      ]
