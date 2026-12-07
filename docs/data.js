@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-11-29 20:02",
+ "generated": "2026-12-06 20:56",
  "days": [
   {
    "date": "2026-08-07",
@@ -45156,6 +45156,192 @@ window.REPORT = {
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "weekday": "목요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 1,
+    "projects": 3,
+    "files": 26,
+    "file_work_dirs": 2,
+    "added": 33,
+    "removed": 0,
+    "first": "00:13",
+    "last": "01:40",
+    "unpushed": 1
+   },
+   "effort": {
+    "minutes": 147,
+    "hours": 2.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
+   },
+   "times": [
+    "00:13",
+    "00:17",
+    "00:17",
+    "00:17",
+    "00:17",
+    "00:17",
+    "00:21",
+    "00:21",
+    "00:23",
+    "00:24",
+    "00:32",
+    "00:32",
+    "00:35",
+    "00:43",
+    "00:58",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:00",
+    "01:39",
+    "01:40"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "ocean_vector",
+     "ko": "포지 SAT",
+     "note": "학생용 무료 SAT 사이트 · forgesat.com",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "00:24",
+     "to": "00:24",
+     "files": 1,
+     "added": 33,
+     "removed": 0,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "00:24",
+       "s": "Hide internal documents and server source from the public site",
+       "f": 1,
+       "a": 33,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 17,
+     "from": "00:13",
+     "to": "01:40",
+     "files": 17,
+     "types": [
+      [
+       ".md",
+       16
+      ],
+      [
+       ".py",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "cf-migration-forge",
+     "ko": "포지 서버 이전",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 8,
+     "from": "00:17",
+     "to": "00:23",
+     "files": 8,
+     "types": [
+      [
+       ".md",
+       2
+      ],
+      [
+       ".js",
+       2
+      ],
+      [
+       ".mjs",
+       2
+      ],
+      [
+       ".jsonc",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
   }
  ]
 };
