@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-06 20:56",
+ "generated": "2026-12-08 20:05",
  "days": [
   {
    "date": "2026-08-07",
@@ -45342,6 +45342,1252 @@ window.REPORT = {
    },
    "times": [],
    "projects": []
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 31,
+    "projects": 4,
+    "files": 115,
+    "file_work_dirs": 0,
+    "added": 75000,
+    "removed": 1311,
+    "first": "04:11",
+    "last": "23:55",
+    "unpushed": 4
+   },
+   "effort": {
+    "minutes": 241,
+    "hours": 4.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "04:11",
+    "04:12",
+    "04:18",
+    "04:26",
+    "04:27",
+    "04:37",
+    "04:37",
+    "04:44",
+    "04:48",
+    "04:48",
+    "04:50",
+    "04:57",
+    "05:00",
+    "05:02",
+    "05:05",
+    "05:10",
+    "05:11",
+    "05:11",
+    "05:17",
+    "05:18",
+    "05:21",
+    "23:05",
+    "23:10",
+    "23:11",
+    "23:11",
+    "23:13",
+    "23:23",
+    "23:24",
+    "23:32",
+    "23:45",
+    "23:55"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "zipper",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 17,
+     "from": "04:11",
+     "to": "23:55",
+     "files": 61,
+     "added": 61515,
+     "removed": 859,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "04:11",
+       "s": "Calculus check: practice path after a named rule (D-1)",
+       "f": 9,
+       "a": 4874,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "04:18",
+       "s": "Remediation demo: sample paths, session record and teacher note (D-5)",
+       "f": 11,
+       "a": 1355,
+       "r": 744,
+       "p": true
+      },
+      {
+       "t": "04:26",
+       "s": "Add K-12 science concept map scoped by state (draft, data only)",
+       "f": 27,
+       "a": 50320,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "04:27",
+       "s": "Remediation demo: warm, rounded look scoped to the demo pages (D-7)",
+       "f": 3,
+       "a": 41,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "04:37",
+       "s": "Practice drafted by a model, kept only where the engine verifies it (D-4)",
+       "f": 5,
+       "a": 621,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "04:44",
+       "s": "Photo of my work: Claude reads, the student confirms, the engine decides (D-2)",
+       "f": 10,
+       "a": 781,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "04:48",
+       "s": "Integrals: the same path, and a sample in the demo (D-3)",
+       "f": 9,
+       "a": 758,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "04:57",
+       "s": "Algebra: a slip in earlier material steps back to algebra questions (D-6)",
+       "f": 9,
+       "a": 2044,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "05:02",
+       "s": "k12 demo: landing offers own algebra, calculus and integral work",
+       "f": 1,
+       "a": 4,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "05:05",
+       "s": "k12 demo: algebra problems are not called earlier material",
+       "f": 4,
+       "a": 15,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "05:10",
+       "s": "k12 demo: screenshots of the path; sample copy no longer says real work",
+       "f": 12,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "05:11",
+       "s": "docs(k12): overnight status for D-1 to D-7 [skip ci]",
+       "f": 1,
+       "a": 15,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "05:17",
+       "s": "k12: a retyped question earns nothing; removing the wrong line is not a fix",
+       "f": 7,
+       "a": 54,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "05:18",
+       "s": "docs(k12): engine commit and the two guards [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "23:32",
+       "s": "Demo landing: a student's work checked live, editable, verdict on screen at first paint",
+       "f": 9,
+       "a": 624,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "23:45",
+       "s": "Demo plan: the live first screen and its tests; new landing screenshot",
+       "f": 2,
+       "a": 3,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "23:55",
+       "s": "calcCheck test: bind the in-memory database's values by number",
+       "f": 1,
+       "a": 3,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 11,
+     "from": "04:12",
+     "to": "23:24",
+     "files": 43,
+     "added": 10323,
+     "removed": 451,
+     "unpushed": 3,
+     "tech": [
+      {
+       "t": "04:12",
+       "s": "Careers C-0: retire the job board behind jobBoard; Talent Intelligence Network",
+       "f": 37,
+       "a": 2450,
+       "r": 50,
+       "p": true
+      },
+      {
+       "t": "04:37",
+       "s": "Careers team: roster, metrics, shared card and positive nominations inside one company",
+       "f": 15,
+       "a": 1939,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "04:48",
+       "s": "Careers team: Team tab, the employee's company card, and a local 84-person demo",
+       "f": 10,
+       "a": 734,
+       "r": 38,
+       "p": true
+      },
+      {
+       "t": "04:50",
+       "s": "Careers team: a demo page built from the engine's output for the example firm [skip ci]",
+       "f": 3,
+       "a": 409,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "05:00",
+       "s": "Careers C-1 (part): evidence level on each account; star ratings off pages an employer opens",
+       "f": 7,
+       "a": 73,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "05:21",
+       "s": "Careers team: fixes from the independent review, docs and morning report",
+       "f": 16,
+       "a": 4025,
+       "r": 258,
+       "p": true
+      },
+      {
+       "t": "23:05",
+       "s": "Seneca Work: W-0 discovery report and standing rules [skip ci]",
+       "f": 2,
+       "a": 301,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "23:10",
+       "s": "Seneca Work W-0: no new Supabase project; decisions recorded [skip ci]",
+       "f": 1,
+       "a": 28,
+       "r": 23,
+       "p": false
+      },
+      {
+       "t": "23:11",
+       "s": "Seneca Work W-0: remove last lines that assumed a separate project [skip ci]",
+       "f": 1,
+       "a": 4,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "23:23",
+       "s": "Careers team: the company's numbers alone can name someone on the first day",
+       "f": 11,
+       "a": 173,
+       "r": 51,
+       "p": true
+      },
+      {
+       "t": "23:24",
+       "s": "Careers: revised standing rules (2026-12-07) and the C-3 discovery report [skip ci]",
+       "f": 2,
+       "a": 187,
+       "r": 9,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "23:11",
+     "to": "23:13",
+     "files": 4,
+     "added": 435,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "23:11",
+       "s": "Seneca Work: standing rules and W-0 discovery report [skip ci]",
+       "f": 3,
+       "a": 325,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:13",
+       "s": "W-1 discovery: sign-in, provider API check, build list [skip ci]",
+       "f": 1,
+       "a": 110,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_engine",
+     "ko": "seneca_engine",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "05:11",
+     "to": "05:11",
+     "files": 9,
+     "added": 2727,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "05:11",
+       "s": "Demo engine: accept an Algebra I problem directly; algebra practice file",
+       "f": 9,
+       "a": 2727,
+       "r": 1,
+       "p": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "화요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 69,
+    "projects": 10,
+    "files": 214,
+    "file_work_dirs": 1,
+    "added": 30578,
+    "removed": 3407,
+    "first": "00:00",
+    "last": "19:45",
+    "unpushed": 21
+   },
+   "effort": {
+    "minutes": 888,
+    "hours": 14.8,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:00",
+    "00:02",
+    "02:00",
+    "02:10",
+    "02:11",
+    "02:20",
+    "02:25",
+    "02:47",
+    "03:05",
+    "03:13",
+    "03:33",
+    "03:39",
+    "03:50",
+    "03:58",
+    "04:02",
+    "06:50",
+    "06:51",
+    "07:03",
+    "07:06",
+    "07:12",
+    "07:22",
+    "12:31",
+    "12:31",
+    "12:38",
+    "12:38",
+    "12:48",
+    "12:48",
+    "14:42",
+    "14:42",
+    "14:42",
+    "14:44",
+    "14:44",
+    "15:08",
+    "15:12",
+    "15:14",
+    "15:14",
+    "15:37",
+    "15:37",
+    "15:37",
+    "15:37",
+    "15:38",
+    "15:40",
+    "15:48",
+    "15:56",
+    "15:57",
+    "16:15",
+    "16:16",
+    "16:18",
+    "16:18",
+    "16:27",
+    "16:36",
+    "16:49",
+    "16:51",
+    "16:51",
+    "17:05",
+    "17:18",
+    "17:18",
+    "17:21",
+    "17:25",
+    "17:25",
+    "17:28",
+    "17:34",
+    "17:36",
+    "17:37",
+    "17:43",
+    "17:44",
+    "17:46",
+    "17:46",
+    "17:46",
+    "17:47",
+    "17:48",
+    "17:49",
+    "17:49",
+    "17:50",
+    "17:51",
+    "17:51",
+    "17:51",
+    "17:51",
+    "17:52",
+    "17:52",
+    "17:52",
+    "17:54",
+    "17:55",
+    "17:56",
+    "18:00",
+    "18:12",
+    "18:13",
+    "18:23",
+    "18:24",
+    "18:33",
+    "19:30",
+    "19:35",
+    "19:35",
+    "19:35",
+    "19:36",
+    "19:38",
+    "19:38",
+    "19:38",
+    "19:38",
+    "19:38",
+    "19:38",
+    "19:45"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 27,
+     "from": "02:10",
+     "to": "19:45",
+     "files": 96,
+     "added": 8860,
+     "removed": 1167,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "02:10",
+       "s": "S-0: tests for no server secret in the client bundle and RLS on every table",
+       "f": 4,
+       "a": 207,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "02:25",
+       "s": "S-0: append-only audit_events table, seneca_log_access() and logAccess()",
+       "f": 5,
+       "a": 341,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:02",
+       "s": "Careers: log employer and operator reads to audit_events (S-0)",
+       "f": 4,
+       "a": 148,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "12:31",
+       "s": "Careers: a line a firm confirmed in Seneca Work, brought onto a profile with a code",
+       "f": 10,
+       "a": 452,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "12:48",
+       "s": "Firm line: tie to the member's proved work email, shorter words",
+       "f": 8,
+       "a": 118,
+       "r": 44,
+       "p": true
+      },
+      {
+       "t": "15:37",
+       "s": "Sharing tab: cut the Never box; firm line says Seneca AI",
+       "f": 8,
+       "a": 34,
+       "r": 57,
+       "p": true
+      },
+      {
+       "t": "16:16",
+       "s": "Careers C-9: discovery report for person and employer agents [skip ci]",
+       "f": 1,
+       "a": 130,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:27",
+       "s": "C-10 discovery: Pages, with a static mock [skip ci]",
+       "f": 2,
+       "a": 167,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:49",
+       "s": "Careers audit rows are append-only for the runtime role (S-0, plan row 6)",
+       "f": 6,
+       "a": 146,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:51",
+       "s": "Careers Premium: $14.99 a month, $119 a year; Pro closed, no star, posting advice free",
+       "f": 24,
+       "a": 273,
+       "r": 371,
+       "p": true
+      },
+      {
+       "t": "17:18",
+       "s": "C-10 Pages: public pages for companies, clubs, schools and colleges, with owned mascots",
+       "f": 30,
+       "a": 1522,
+       "r": 120,
+       "p": true
+      },
+      {
+       "t": "17:18",
+       "s": "C-9 slice 1: the agents exchange on Postgres, no routes yet",
+       "f": 16,
+       "a": 2748,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:21",
+       "s": "Careers rules: agents may suggest in turned-on categories; three more things an employer may see [skip ci]",
+       "f": 1,
+       "a": 5,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "17:25",
+       "s": "Platform admin endpoints log reads to audit_events (S-0, plan row 5b)",
+       "f": 3,
+       "a": 142,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:28",
+       "s": "Cognitive profile: sign-in plus allowlist instead of the shared secret (S-0)",
+       "f": 2,
+       "a": 46,
+       "r": 32,
+       "p": true
+      },
+      {
+       "t": "17:36",
+       "s": "Admin page for opening a learner's cognitive profile (S-0)",
+       "f": 3,
+       "a": 108,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:37",
+       "s": "Careers: design for a career agent charged by Agent runs [skip ci]",
+       "f": 1,
+       "a": 70,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "17:44",
+       "s": "Careers Premium: $14.99 a month, $119 a year; Pro closed, no star, posting advice free (#256)",
+       "f": 24,
+       "a": 273,
+       "r": 371,
+       "p": true
+      },
+      {
+       "t": "17:48",
+       "s": "security(s0): pin search_path on the 15 public functions that inherit the caller's",
+       "f": 2,
+       "a": 92,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:52",
+       "s": "security(s0): revoke browser grants on deny-all tables",
+       "f": 2,
+       "a": 98,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:54",
+       "s": "security(s0): pin CDN scripts with integrity, install the SDK by commit",
+       "f": 28,
+       "a": 65,
+       "r": 29,
+       "p": true
+      },
+      {
+       "t": "18:12",
+       "s": "Careers C-9 slices 2-4: agent routes and screens (inbox, settings, employer briefing)",
+       "f": 21,
+       "a": 1539,
+       "r": 64,
+       "p": true
+      },
+      {
+       "t": "18:13",
+       "s": "C-9: record the ruling on storing the sign-in email for introductions [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "18:24",
+       "s": "C-9: introductions while linked need the person's switch and the employer's",
+       "f": 7,
+       "a": 63,
+       "r": 43,
+       "p": true
+      },
+      {
+       "t": "18:33",
+       "s": "Careers SQL headers: team, firm lines, pages and agents applied 2026-12-08 [skip ci]",
+       "f": 4,
+       "a": 8,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "19:30",
+       "s": "Merge origin/main (Premium price change #256) into careers/tin",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:45",
+       "s": "C-11 discovery: Create your Scout [skip ci]",
+       "f": 1,
+       "a": 64,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 22,
+     "from": "02:47",
+     "to": "17:51",
+     "files": 44,
+     "added": 9116,
+     "removed": 1494,
+     "unpushed": 19,
+     "tech": [
+      {
+       "t": "02:47",
+       "s": "Seneca Work W-1 to W-3: recorded agent layer, fading guidance, measures, 50-seat sample firm",
+       "f": 40,
+       "a": 4974,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "03:05",
+       "s": "Work: count how each task was worked, show it to the employee, fix first-run findings",
+       "f": 12,
+       "a": 293,
+       "r": 63,
+       "p": true
+      },
+      {
+       "t": "03:13",
+       "s": "Work: currency in the sample filing, guidance shown by step",
+       "f": 10,
+       "a": 47,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "03:33",
+       "s": "Demo opens on a reviewed task with what Seneca counted; counts shown live beside the conversation; team and person pages as bars and ledgers",
+       "f": 4,
+       "a": 472,
+       "r": 114,
+       "p": false
+      },
+      {
+       "t": "03:39",
+       "s": "Demo is a working week: Monday's memo with the agent, the desk head's review, Tuesday's task with guidance changed by that review",
+       "f": 3,
+       "a": 102,
+       "r": 60,
+       "p": false
+      },
+      {
+       "t": "03:50",
+       "s": "Shell after Glean's pattern: side rail, one ask box that starts the matching agent, agent library, sources beside the work",
+       "f": 2,
+       "a": 143,
+       "r": 62,
+       "p": false
+      },
+      {
+       "t": "03:58",
+       "s": "Side panel extension for the local run, line search over firm documents, add a document in Set-up",
+       "f": 9,
+       "a": 140,
+       "r": 21,
+       "p": false
+      },
+      {
+       "t": "07:06",
+       "s": "One agent per person: open asks over the firm's documents, teaching that fades with how the person briefs it, one-box screen, team page of how each agent is set",
+       "f": 13,
+       "a": 613,
+       "r": 916,
+       "p": false
+      },
+      {
+       "t": "07:12",
+       "s": "A line for the person's own Seneca profile: asked for by them, confirmed by a manager, carried by them",
+       "f": 8,
+       "a": 206,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "12:31",
+       "s": "A code for each confirmed line, and the one public route that answers it",
+       "f": 7,
+       "a": 66,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "12:38",
+       "s": "The carry answer ties the code to the email the firm has for the person",
+       "f": 4,
+       "a": 23,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "12:48",
+       "s": "Shorter screens and notice, four-step local demo",
+       "f": 5,
+       "a": 41,
+       "r": 27,
+       "p": false
+      },
+      {
+       "t": "15:08",
+       "s": "Build doc matches ab5de75: own agent, search, profile line, carry route, what left the screens [skip ci]",
+       "f": 1,
+       "a": 38,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "15:37",
+       "s": "Screens say Seneca AI",
+       "f": 8,
+       "a": 22,
+       "r": 22,
+       "p": false
+      },
+      {
+       "t": "15:37",
+       "s": "CLAUDE.md: one brand, Seneca AI [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:40",
+       "s": "W-3M discovery: measurement with a comparison built in [skip ci]",
+       "f": 1,
+       "a": 87,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:57",
+       "s": "W-3M: comparison grid, calibration tasks, baseline import, staggered rollout, minimum per cell",
+       "f": 12,
+       "a": 849,
+       "r": 23,
+       "p": false
+      },
+      {
+       "t": "16:15",
+       "s": "Screens for set tasks, review and the rubric; less text on every page",
+       "f": 6,
+       "a": 339,
+       "r": 97,
+       "p": false
+      },
+      {
+       "t": "16:18",
+       "s": "W-3N discovery: multiplier, adaptability, reliability, power analysis; what W-3M's screens now cover [skip ci]",
+       "f": 2,
+       "a": 63,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "16:51",
+       "s": "W-3N: multiplier, tasks to standard, reviewer agreement, stability, pilot length",
+       "f": 6,
+       "a": 531,
+       "r": 27,
+       "p": false
+      },
+      {
+       "t": "17:05",
+       "s": "SQL headers: applied to the shared database on 2026-12-08 [skip ci]",
+       "f": 3,
+       "a": 6,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "17:51",
+       "s": "Compare: the firm's answer per task as headline tiles, a one-click demo link, a slide picture",
+       "f": 3,
+       "a": 60,
+       "r": 3,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "zipper",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 12,
+     "from": "00:00",
+     "to": "17:49",
+     "files": 33,
+     "added": 11584,
+     "removed": 725,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:00",
+       "s": "Integrals: say a wrong-points value is that value, not that the student used those points",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:02",
+       "s": "Live check: pressing the sample already on screen starts no check and claims none",
+       "f": 2,
+       "a": 6,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:00",
+       "s": "Remediation demo, grade 8 to Calculus I: wrong line to teacher note (#235)",
+       "f": 50,
+       "a": 10391,
+       "r": 49,
+       "p": true
+      },
+      {
+       "t": "02:20",
+       "s": "Record production release 637acb1 (Worker fd1119d4) [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "06:50",
+       "s": "Line-1 placeholder says \"First step\" on an algebra problem",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "07:03",
+       "s": "Algebra line-1 placeholder; record release 637acb1 (#236)",
+       "f": 2,
+       "a": 3,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "07:22",
+       "s": "Demo: marked-paper look, fewer screens",
+       "f": 10,
+       "a": 388,
+       "r": 210,
+       "p": true
+      },
+      {
+       "t": "12:38",
+       "s": "Demo: dark grown-up look, momentum on the path",
+       "f": 11,
+       "a": 212,
+       "r": 202,
+       "p": true
+      },
+      {
+       "t": "15:12",
+       "s": "Demo: colours from the house palette (ink, butter, sage, brick)",
+       "f": 3,
+       "a": 34,
+       "r": 39,
+       "p": true
+      },
+      {
+       "t": "15:38",
+       "s": "Demo: dark grown-up look, momentum on the path (#237)",
+       "f": 14,
+       "a": 404,
+       "r": 221,
+       "p": true
+      },
+      {
+       "t": "15:56",
+       "s": "Record release 576c864",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:49",
+       "s": "Add test_no_service_key_in_client_bundle",
+       "f": 3,
+       "a": 140,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "ocean_vector",
+     "ko": "포지 SAT",
+     "note": "학생용 무료 SAT 사이트 · forgesat.com",
+     "summary": "",
+     "bullets": [],
+     "count": 3,
+     "from": "17:25",
+     "to": "17:56",
+     "files": 7,
+     "added": 347,
+     "removed": 3,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:25",
+       "s": "Admin student health logs the read to audit_events (S-0, plan row 5b)",
+       "f": 2,
+       "a": 92,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "17:46",
+       "s": "Add test_no_service_key_in_client_bundle",
+       "f": 3,
+       "a": 163,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "17:56",
+       "s": "security(s0): stop serving server source, package.json and internal notes",
+       "f": 2,
+       "a": 92,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "naite",
+     "ko": "naite",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "06:51",
+     "to": "06:51",
+     "files": 2,
+     "added": 49,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "06:51",
+       "s": "Enable row level security on pk_prints and pk_shares (S-0)",
+       "f": 2,
+       "a": 49,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabconsulting",
+     "ko": "다니엘랩 컨설팅",
+     "note": "홈페이지",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "16:36",
+     "to": "16:36",
+     "files": 6,
+     "added": 165,
+     "removed": 17,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "16:36",
+       "s": "Run the AI Assistant through a server function (S-0)",
+       "f": 6,
+       "a": 165,
+       "r": 17,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_maro",
+     "ko": "세네카 학습 앱",
+     "note": "인적성 · 토익스피킹 · 글쓰기",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "17:47",
+     "to": "17:47",
+     "files": 3,
+     "added": 165,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:47",
+       "s": "Add test_no_service_key_in_client_bundle",
+       "f": 3,
+       "a": 165,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "suneung_lab",
+     "ko": "수능 연구소",
+     "note": "수능 대비 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "17:51",
+     "to": "17:51",
+     "files": 3,
+     "added": 156,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:51",
+       "s": "Add test_no_service_key_in_client_bundle",
+       "f": 3,
+       "a": 156,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "nakseo",
+     "ko": "nakseo",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "17:52",
+     "to": "17:52",
+     "files": 3,
+     "added": 136,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:52",
+       "s": "Add test_no_service_key_in_client_bundle",
+       "f": 3,
+       "a": 136,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 33,
+     "from": "02:11",
+     "to": "19:38",
+     "files": 33,
+     "types": [
+      [
+       ".png",
+       13
+      ],
+      [
+       ".html",
+       12
+      ],
+      [
+       ".md",
+       6
+      ],
+      [
+       ".json",
+       1
+      ],
+      [
+       ".css",
+       1
+      ]
+     ]
+    }
+   ]
   }
  ]
 };
