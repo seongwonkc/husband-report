@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-08 20:05",
+ "generated": "2026-12-09 22:22",
  "days": [
   {
    "date": "2026-08-07",
@@ -45725,19 +45725,19 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 69,
+    "commits": 81,
     "projects": 10,
-    "files": 214,
+    "files": 237,
     "file_work_dirs": 1,
-    "added": 30578,
-    "removed": 3407,
+    "added": 49066,
+    "removed": 3774,
     "first": "00:00",
-    "last": "19:45",
-    "unpushed": 21
+    "last": "22:56",
+    "unpushed": 20
    },
    "effort": {
-    "minutes": 888,
-    "hours": 14.8,
+    "minutes": 1080,
+    "hours": 18.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
@@ -45845,7 +45845,19 @@ window.REPORT = {
     "19:38",
     "19:38",
     "19:38",
-    "19:45"
+    "19:45",
+    "20:21",
+    "20:28",
+    "21:34",
+    "21:41",
+    "21:42",
+    "22:00",
+    "22:04",
+    "22:06",
+    "22:19",
+    "22:21",
+    "22:38",
+    "22:56"
    ],
    "projects": [
     {
@@ -45855,13 +45867,13 @@ window.REPORT = {
      "note": "학습 분석 엔진",
      "summary": "",
      "bullets": [],
-     "count": 27,
+     "count": 39,
      "from": "02:10",
-     "to": "19:45",
-     "files": 96,
-     "added": 8860,
-     "removed": 1167,
-     "unpushed": 2,
+     "to": "22:56",
+     "files": 119,
+     "added": 27348,
+     "removed": 1534,
+     "unpushed": 1,
      "tech": [
       {
        "t": "02:10",
@@ -46077,7 +46089,103 @@ window.REPORT = {
        "f": 1,
        "a": 64,
        "r": 0,
-       "p": false
+       "p": true
+      },
+      {
+       "t": "20:21",
+       "s": "Careers C-11: Create your Scout",
+       "f": 22,
+       "a": 916,
+       "r": 58,
+       "p": true
+      },
+      {
+       "t": "20:28",
+       "s": "Scout table: mark as applied to production [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "21:34",
+       "s": "Publish Frontier Tower demo and go-to-market slides",
+       "f": 12,
+       "a": 143,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:41",
+       "s": "Firm line: the ref callback returns nothing, so the type-check passes",
+       "f": 2,
+       "a": 4,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "21:42",
+       "s": "Serve only the one-minute demo and keep the slides separate",
+       "f": 2,
+       "a": 4,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "22:00",
+       "s": "Publish Frontier Tower event presentation (#262)",
+       "f": 12,
+       "a": 143,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:04",
+       "s": "Remove duplicate question from Frontier Tower demo opening",
+       "f": 1,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:06",
+       "s": "Tests: seed the new Careers tables for the row-security sweep; news tests run without root packages",
+       "f": 2,
+       "a": 29,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:19",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/tin",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:21",
+       "s": "Remove duplicate question from Frontier Tower demo opening (#263)",
+       "f": 1,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:38",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/tin",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:56",
+       "s": "Careers: talent network, team, pages, firm lines and agents (careers/tin) (#261)",
+       "f": 131,
+       "a": 17248,
+       "r": 302,
+       "p": true
       }
      ]
     },
@@ -46584,6 +46692,133 @@ window.REPORT = {
       [
        ".css",
        1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "수요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 4,
+    "projects": 3,
+    "files": 26,
+    "file_work_dirs": 2,
+    "added": 2936,
+    "removed": 81,
+    "first": "00:22",
+    "last": "22:20",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 454,
+    "hours": 7.6,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
+   },
+   "times": [
+    "00:22",
+    "01:35",
+    "01:45",
+    "01:56",
+    "02:55",
+    "13:29",
+    "14:18",
+    "15:22",
+    "15:23",
+    "15:23",
+    "15:23",
+    "15:30",
+    "22:20"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "01:35",
+     "to": "14:18",
+     "files": 17,
+     "added": 2936,
+     "removed": 81,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:35",
+       "s": "Netlify: deploy production on demand, not on every merge",
+       "f": 1,
+       "a": 4,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:56",
+       "s": "Netlify: deploy production on demand, not on every merge (#264)",
+       "f": 1,
+       "a": 4,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "02:55",
+       "s": "Careers: share one supervisor-confirmed statement for onboarding (features 1-3)",
+       "f": 19,
+       "a": 1024,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "14:18",
+       "s": "Careers: the manager answers an onboarding link, and the pilot's before and after (features 4-5)",
+       "f": 16,
+       "a": 1904,
+       "r": 43,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 5,
+     "from": "00:22",
+     "to": "22:20",
+     "files": 5,
+     "types": [
+      [
+       ".md",
+       5
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "research_notes",
+     "ko": "research_notes",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "15:22",
+     "to": "15:23",
+     "files": 4,
+     "types": [
+      [
+       ".md",
+       4
       ]
      ]
     }
