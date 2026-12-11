@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-09 22:22",
+ "generated": "2026-12-11 00:01",
  "days": [
   {
    "date": "2026-08-07",
@@ -46703,19 +46703,19 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 4,
-    "projects": 3,
-    "files": 26,
+    "commits": 5,
+    "projects": 4,
+    "files": 37,
     "file_work_dirs": 2,
-    "added": 2936,
-    "removed": 81,
+    "added": 3359,
+    "removed": 257,
     "first": "00:22",
-    "last": "22:20",
+    "last": "22:27",
     "unpushed": 0
    },
    "effort": {
-    "minutes": 454,
-    "hours": 7.6,
+    "minutes": 413,
+    "hours": 6.9,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
@@ -46727,14 +46727,14 @@ window.REPORT = {
     "01:45",
     "01:56",
     "02:55",
-    "13:29",
     "14:18",
     "15:22",
     "15:23",
     "15:23",
     "15:23",
     "15:30",
-    "22:20"
+    "22:20",
+    "22:27"
    ],
    "projects": [
     {
@@ -46787,20 +46787,45 @@ window.REPORT = {
      ]
     },
     {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "22:27",
+     "to": "22:27",
+     "files": 12,
+     "added": 423,
+     "removed": 176,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "22:27",
+       "s": "Own agent: work first, then one move button (work-moves-1)",
+       "f": 12,
+       "a": 423,
+       "r": 176,
+       "p": true
+      }
+     ]
+    },
+    {
      "kind": "files",
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 5,
+     "count": 4,
      "from": "00:22",
      "to": "22:20",
-     "files": 5,
+     "files": 4,
      "types": [
       [
        ".md",
-       5
+       4
       ]
      ]
     },
@@ -46819,6 +46844,591 @@ window.REPORT = {
       [
        ".md",
        4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "목요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 46,
+    "projects": 7,
+    "files": 132,
+    "file_work_dirs": 2,
+    "added": 17852,
+    "removed": 1485,
+    "first": "11:47",
+    "last": "18:20",
+    "unpushed": 8
+   },
+   "effort": {
+    "minutes": 454,
+    "hours": 7.6,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 1
+   },
+   "times": [
+    "11:47",
+    "11:52",
+    "12:27",
+    "12:28",
+    "12:31",
+    "12:32",
+    "12:33",
+    "12:34",
+    "12:36",
+    "12:37",
+    "12:41",
+    "12:41",
+    "12:41",
+    "12:44",
+    "12:45",
+    "12:46",
+    "12:46",
+    "12:51",
+    "12:54",
+    "12:56",
+    "13:02",
+    "13:04",
+    "13:04",
+    "13:05",
+    "13:06",
+    "13:09",
+    "13:21",
+    "14:11",
+    "14:11",
+    "14:17",
+    "14:17",
+    "14:36",
+    "14:36",
+    "14:43",
+    "14:48",
+    "14:51",
+    "14:51",
+    "14:51",
+    "14:51",
+    "14:51",
+    "17:40",
+    "17:43",
+    "17:43",
+    "17:44",
+    "17:52",
+    "18:01",
+    "18:03",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:04",
+    "18:05",
+    "18:05",
+    "18:07",
+    "18:09",
+    "18:09",
+    "18:13",
+    "18:20",
+    "18:20"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 27,
+     "from": "11:52",
+     "to": "18:20",
+     "files": 43,
+     "added": 5259,
+     "removed": 471,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "11:52",
+       "s": "Own agent: narrow the phrases, no credit for answers or stale clicks",
+       "f": 6,
+       "a": 108,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "12:32",
+       "s": "Own agent: credit a move only for a whole-message ask",
+       "f": 5,
+       "a": 190,
+       "r": 42,
+       "p": true
+      },
+      {
+       "t": "12:34",
+       "s": "W-5 discovery: marks on asks by move, token budgets, remember and weekly asks [skip ci]",
+       "f": 1,
+       "a": 52,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:36",
+       "s": "Marks on people's own asks, and marked quality by move",
+       "f": 9,
+       "a": 222,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "12:41",
+       "s": "Token budgets by person, beside each person's multiplier",
+       "f": 9,
+       "a": 246,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "12:45",
+       "s": "\"Remember this\" and \"Do this every week\": two moves after the seven",
+       "f": 11,
+       "a": 247,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "12:46",
+       "s": "W-4: hosting Discovery and a static walk-through (no server, sample data)",
+       "f": 7,
+       "a": 507,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:51",
+       "s": "Review fixes: one-clause saves, quoted memories, budget per call",
+       "f": 5,
+       "a": 104,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "12:56",
+       "s": "W-4: bake live Haiku answers into the static walk-through; key never leaves the build",
+       "f": 5,
+       "a": 204,
+       "r": 47,
+       "p": true
+      },
+      {
+       "t": "13:02",
+       "s": "Browser-check fixes: typed button words save, server saved line, seeded marks and tokens, plainer tokens table",
+       "f": 6,
+       "a": 134,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "13:04",
+       "s": "W-4: publish only reviewed answers; builds play back demo/answers.json",
+       "f": 4,
+       "a": 235,
+       "r": 56,
+       "p": true
+      },
+      {
+       "t": "13:04",
+       "s": "Job 1, firm side: connect a person's Seneca profile (Scout) to their seat",
+       "f": 14,
+       "a": 709,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "13:05",
+       "s": "Merge origin/w1/invest into w1/job1",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:11",
+       "s": "Real firm: create-firm, managed capped model, people, sign-up, rate limits, files on an ask, U.S. database",
+       "f": 20,
+       "a": 1139,
+       "r": 76,
+       "p": true
+      },
+      {
+       "t": "14:11",
+       "s": "W-6 discovery and the 2026-12-10 real-firm rulings [skip ci]",
+       "f": 2,
+       "a": 156,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:17",
+       "s": "Fixes from the security review: 8 MB of files per ask, one admin kept, no format characters in file names",
+       "f": 3,
+       "a": 34,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "14:17",
+       "s": "W-6 discovery: security review and known limits [skip ci]",
+       "f": 1,
+       "a": 10,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "14:36",
+       "s": "Reserve tokens before each model call, store files once with caps, headers, reset sign-in",
+       "f": 15,
+       "a": 509,
+       "r": 65,
+       "p": true
+      },
+      {
+       "t": "14:36",
+       "s": "W-6 discovery: second round, tokens, storage, go-live checks [skip ci]",
+       "f": 1,
+       "a": 25,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "14:48",
+       "s": "Team and My record: singular wording for one person, one ask",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "17:40",
+       "s": "W-7 discovery: Seneca AI firm side from Netlify to Cloudflare [skip ci]",
+       "f": 1,
+       "a": 186,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "17:44",
+       "s": "One command for the site's database login (password, check, pooled address, env file)",
+       "f": 4,
+       "a": 129,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "17:52",
+       "s": "Log the error code when a route with no sign-in fails",
+       "f": 1,
+       "a": 4,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "18:05",
+       "s": "First firm in one command: create-firm asks its questions when run with no arguments",
+       "f": 3,
+       "a": 49,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "18:09",
+       "s": "First firm: check the pasted address and key, and ask again when either is the wrong shape",
+       "f": 2,
+       "a": 27,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "18:13",
+       "s": "First firm: refuse the site's own login and say which address to paste",
+       "f": 2,
+       "a": 13,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "18:20",
+       "s": "Sign-in: ask the site's own sign-in service when the library returns no confirmed person, and log which step answered",
+       "f": 1,
+       "a": 18,
+       "r": 2,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 13,
+     "from": "12:27",
+     "to": "14:51",
+     "files": 47,
+     "added": 4197,
+     "removed": 957,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:27",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/agent-runs",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:28",
+       "s": "Careers: share one supervisor-confirmed statement for onboarding (features 1-3) (#265)",
+       "f": 19,
+       "a": 1024,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "12:31",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/onboarding-employer",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:33",
+       "s": "Careers: onboarding shares SQL header says applied to production 2026-12-10",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "12:37",
+       "s": "Careers: Agent runs, metered on the person's agent, behind agentRuns (off)",
+       "f": 14,
+       "a": 777,
+       "r": 118,
+       "p": true
+      },
+      {
+       "t": "12:41",
+       "s": "Careers: Agent runs review fixes (404 before sign-in, zero line on screen, next date, opt-in email)",
+       "f": 7,
+       "a": 51,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "12:41",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/agent-runs",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:46",
+       "s": "Careers onboarding answers: review fixes before landing (features 4-5)",
+       "f": 6,
+       "a": 135,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "13:06",
+       "s": "Careers: connect a firm's agent to a person's Scout (job 1, profile side)",
+       "f": 17,
+       "a": 1081,
+       "r": 41,
+       "p": true
+      },
+      {
+       "t": "13:09",
+       "s": "Careers: firm connection review fixes (orphan row, shape check, one open per link)",
+       "f": 5,
+       "a": 22,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "13:21",
+       "s": "Site: employer and candidate pages describe Seneca AI as it is now (#269)",
+       "f": 18,
+       "a": 526,
+       "r": 325,
+       "p": true
+      },
+      {
+       "t": "14:43",
+       "s": "Site: employer and candidate pages describe Seneca AI as it is now",
+       "f": 16,
+       "a": 476,
+       "r": 334,
+       "p": true
+      },
+      {
+       "t": "14:51",
+       "s": "Site: pilot status, hiring section and restored trust lines on the Seneca AI pages",
+       "f": 8,
+       "a": 103,
+       "r": 44,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "zipper",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 3,
+     "from": "17:43",
+     "to": "18:09",
+     "files": 15,
+     "added": 1866,
+     "removed": 51,
+     "unpushed": 3,
+     "tech": [
+      {
+       "t": "17:43",
+       "s": "[skip ci] Audit limits and continuity pilot and define first build order",
+       "f": 3,
+       "a": 166,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "18:04",
+       "s": "Verify written rational-limit assignments through repair and delayed checks",
+       "f": 26,
+       "a": 1666,
+       "r": 46,
+       "p": false
+      },
+      {
+       "t": "18:09",
+       "s": "[skip ci] Record the verified limits build and instructor preview",
+       "f": 3,
+       "a": 34,
+       "r": 5,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_engine",
+     "ko": "seneca_engine",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "18:01",
+     "to": "18:05",
+     "files": 3,
+     "added": 446,
+     "removed": 6,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "18:01",
+       "s": "Check written rational-limit steps with original point domains",
+       "f": 3,
+       "a": 440,
+       "r": 6,
+       "p": false
+      },
+      {
+       "t": "18:05",
+       "s": "Check point-value links in written limit conclusions",
+       "f": 2,
+       "a": 6,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "docs",
+     "ko": "문서 정리",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "17:43",
+     "to": "17:43",
+     "files": 12,
+     "added": 6084,
+     "removed": 0,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "17:43",
+       "s": "Codebase maps: workspace index and 37 per-repo maps",
+       "f": 40,
+       "a": 6084,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 12,
+     "from": "11:47",
+     "to": "18:20",
+     "files": 12,
+     "types": [
+      [
+       ".md",
+       4
+      ],
+      [
+       ".jpg",
+       4
+      ],
+      [
+       ".html",
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "_archive",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "18:07",
+     "to": "18:07",
+     "files": 1,
+     "types": [
+      [
+       ".md",
+       1
       ]
      ]
     }
