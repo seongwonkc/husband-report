@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-11 00:01",
+ "generated": "2026-12-15 10:43",
  "days": [
   {
    "date": "2026-08-07",
@@ -221,12 +221,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 431,
-    "hours": 7.2,
+    "minutes": 354,
+    "hours": 5.9,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 5
+    "sessions": 3
    },
    "times": [
     "13:34",
@@ -422,12 +422,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 432,
-    "hours": 7.2,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 288,
+    "hours": 4.8,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
    },
    "times": [
     "08:39",
@@ -847,12 +847,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 813,
-    "hours": 13.5,
+    "minutes": 509,
+    "hours": 8.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 2
    },
    "times": [
     "08:27",
@@ -1621,12 +1621,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 1065,
-    "hours": 17.8,
+    "minutes": 696,
+    "hours": 11.6,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 2
    },
    "times": [
     "11:02",
@@ -2945,12 +2945,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 310,
-    "hours": 5.2,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 4
+    "minutes": 256,
+    "hours": 4.3,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 3
    },
    "times": [
     "09:02",
@@ -3188,12 +3188,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 572,
-    "hours": 9.5,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "minutes": 289,
+    "hours": 4.8,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
    },
    "times": [
     "13:37",
@@ -3708,12 +3708,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 750,
-    "hours": 12.5,
+    "minutes": 587,
+    "hours": 9.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 2
    },
    "times": [
     "08:08",
@@ -4198,12 +4198,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 829,
-    "hours": 13.8,
+    "minutes": 603,
+    "hours": 10.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 6
+    "sessions": 4
    },
    "times": [
     "08:32",
@@ -4518,12 +4518,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 466,
-    "hours": 7.8,
+    "minutes": 362,
+    "hours": 6.0,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "08:12",
@@ -5144,12 +5144,12 @@ window.REPORT = {
     "unpushed": 10
    },
    "effort": {
-    "minutes": 656,
-    "hours": 10.9,
+    "minutes": 512,
+    "hours": 8.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "13:23",
@@ -6573,12 +6573,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 1557,
-    "hours": 26.0,
+    "minutes": 1052,
+    "hours": 17.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 3
    },
    "times": [
     "00:04",
@@ -8046,12 +8046,12 @@ window.REPORT = {
     "unpushed": 19
    },
    "effort": {
-    "minutes": 569,
-    "hours": 9.5,
+    "minutes": 503,
+    "hours": 8.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 3
    },
    "times": [
     "00:00",
@@ -9504,12 +9504,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 316,
-    "hours": 5.3,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 292,
+    "hours": 4.9,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "01:17",
@@ -9813,12 +9813,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 505,
-    "hours": 8.4,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "minutes": 396,
+    "hours": 6.6,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "09:50",
@@ -10108,12 +10108,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 895,
-    "hours": 14.9,
+    "minutes": 721,
+    "hours": 12.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 7
+    "sessions": 3
    },
    "times": [
     "00:08",
@@ -10978,11 +10978,11 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 310,
-    "hours": 5.2,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
+    "minutes": 243,
+    "hours": 4.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
     "sessions": 3
    },
    "times": [
@@ -11130,12 +11130,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 268,
-    "hours": 4.5,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 4
+    "minutes": 308,
+    "hours": 5.1,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "09:25",
@@ -11249,12 +11249,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 484,
-    "hours": 8.1,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 390,
+    "hours": 6.5,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "00:00",
@@ -11621,12 +11621,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 520,
-    "hours": 8.7,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 451,
+    "hours": 7.5,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "13:32",
@@ -12334,12 +12334,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 774,
-    "hours": 12.9,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "minutes": 411,
+    "hours": 6.8,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 1
    },
    "times": [
     "00:00",
@@ -13567,12 +13567,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 1018,
-    "hours": 17.0,
+    "minutes": 742,
+    "hours": 12.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 7
+    "sessions": 5
    },
    "times": [
     "00:30",
@@ -14342,12 +14342,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 862,
-    "hours": 14.4,
+    "minutes": 811,
+    "hours": 13.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "sessions": 3
    },
    "times": [
     "00:01",
@@ -14920,12 +14920,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 482,
-    "hours": 8.0,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "minutes": 358,
+    "hours": 6.0,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "00:03",
@@ -15454,12 +15454,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 222,
-    "hours": 3.7,
+    "minutes": 165,
+    "hours": 2.7,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "00:30",
@@ -15577,12 +15577,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 198,
+    "minutes": 197,
     "hours": 3.3,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "00:13",
@@ -16062,12 +16062,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 1058,
-    "hours": 17.6,
+    "minutes": 648,
+    "hours": 10.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "00:10",
@@ -16790,12 +16790,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 670,
-    "hours": 11.2,
+    "minutes": 607,
+    "hours": 10.1,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "00:08",
@@ -17312,12 +17312,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 794,
-    "hours": 13.2,
+    "minutes": 532,
+    "hours": 8.9,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "00:39",
@@ -18290,12 +18290,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 691,
-    "hours": 11.5,
+    "minutes": 503,
+    "hours": 8.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "15:06",
@@ -18993,12 +18993,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 348,
-    "hours": 5.8,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 268,
+    "hours": 4.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
    },
    "times": [
     "11:26",
@@ -19823,12 +19823,12 @@ window.REPORT = {
     "unpushed": 6
    },
    "effort": {
-    "minutes": 555,
-    "hours": 9.3,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "minutes": 437,
+    "hours": 7.3,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
    },
    "times": [
     "00:00",
@@ -20207,12 +20207,12 @@ window.REPORT = {
     "unpushed": 20
    },
    "effort": {
-    "minutes": 882,
-    "hours": 14.7,
+    "minutes": 517,
+    "hours": 8.6,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 3
    },
    "times": [
     "01:19",
@@ -21389,12 +21389,12 @@ window.REPORT = {
     "unpushed": 9
    },
    "effort": {
-    "minutes": 539,
-    "hours": 9.0,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "minutes": 401,
+    "hours": 6.7,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "00:58",
@@ -21891,12 +21891,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 217,
-    "hours": 3.6,
+    "minutes": 157,
+    "hours": 2.6,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "03:39",
@@ -22093,12 +22093,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 213,
-    "hours": 3.5,
+    "minutes": 125,
+    "hours": 2.1,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 1
    },
    "times": [
     "16:42",
@@ -22300,12 +22300,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 300,
-    "hours": 5.0,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 224,
+    "hours": 3.7,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
    },
    "times": [
     "19:10",
@@ -22482,12 +22482,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 136,
-    "hours": 2.3,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 76,
+    "hours": 1.3,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
    },
    "times": [
     "19:41",
@@ -22607,12 +22607,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 826,
-    "hours": 13.8,
+    "minutes": 549,
+    "hours": 9.1,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 3
    },
    "times": [
     "01:54",
@@ -23158,12 +23158,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 635,
-    "hours": 10.6,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 456,
+    "hours": 7.6,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
    },
    "times": [
     "00:12",
@@ -23628,12 +23628,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 357,
-    "hours": 5.9,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 4
+    "minutes": 237,
+    "hours": 3.9,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "14:40",
@@ -23849,12 +23849,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 385,
-    "hours": 6.4,
+    "minutes": 315,
+    "hours": 5.2,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "10:03",
@@ -24024,12 +24024,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 394,
-    "hours": 6.6,
+    "minutes": 327,
+    "hours": 5.4,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 2
+    "sessions": 1
    },
    "times": [
     "17:54",
@@ -24436,12 +24436,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 515,
-    "hours": 8.6,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 6
+    "minutes": 443,
+    "hours": 7.4,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
    },
    "times": [
     "08:07",
@@ -25031,12 +25031,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 266,
-    "hours": 4.4,
+    "minutes": 206,
+    "hours": 3.4,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "10:12",
@@ -25254,12 +25254,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 215,
-    "hours": 3.6,
+    "minutes": 146,
+    "hours": 2.4,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "01:09",
@@ -25470,12 +25470,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 1209,
-    "hours": 20.2,
+    "minutes": 950,
+    "hours": 15.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 2
+    "sessions": 1
    },
    "times": [
     "09:09",
@@ -28885,12 +28885,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 492,
-    "hours": 8.2,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 378,
+    "hours": 6.3,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "09:31",
@@ -29153,12 +29153,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 502,
-    "hours": 8.4,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 268,
+    "hours": 4.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "00:05",
@@ -29337,12 +29337,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 468,
-    "hours": 7.8,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 239,
+    "hours": 4.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
    },
    "times": [
     "09:05",
@@ -29741,12 +29741,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 601,
-    "hours": 10.0,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 7
+    "minutes": 449,
+    "hours": 7.5,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
    },
    "times": [
     "10:12",
@@ -30045,12 +30045,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 564,
-    "hours": 9.4,
+    "minutes": 504,
+    "hours": 8.4,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "09:48",
@@ -30512,12 +30512,12 @@ window.REPORT = {
     "unpushed": 4
    },
    "effort": {
-    "minutes": 877,
-    "hours": 14.6,
+    "minutes": 787,
+    "hours": 13.1,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "00:32",
@@ -31057,12 +31057,12 @@ window.REPORT = {
     "unpushed": 6
    },
    "effort": {
-    "minutes": 471,
-    "hours": 7.9,
+    "minutes": 430,
+    "hours": 7.2,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "02:07",
@@ -31371,12 +31371,12 @@ window.REPORT = {
     "unpushed": 13
    },
    "effort": {
-    "minutes": 746,
-    "hours": 12.4,
+    "minutes": 640,
+    "hours": 10.7,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "00:26",
@@ -32406,12 +32406,12 @@ window.REPORT = {
     "unpushed": 12
    },
    "effort": {
-    "minutes": 561,
-    "hours": 9.4,
+    "minutes": 496,
+    "hours": 8.3,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "00:00",
@@ -33494,12 +33494,12 @@ window.REPORT = {
     "unpushed": 21
    },
    "effort": {
-    "minutes": 974,
-    "hours": 16.2,
+    "minutes": 900,
+    "hours": 15.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 3
    },
    "times": [
     "01:14",
@@ -34602,12 +34602,12 @@ window.REPORT = {
     "unpushed": 3
    },
    "effort": {
-    "minutes": 567,
-    "hours": 9.4,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "minutes": 447,
+    "hours": 7.4,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 1
    },
    "times": [
     "09:59",
@@ -35270,12 +35270,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 424,
-    "hours": 7.1,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 3
+    "minutes": 299,
+    "hours": 5.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
    },
    "times": [
     "12:21",
@@ -36942,12 +36942,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 498,
-    "hours": 8.3,
-    "level": 4,
-    "name": "폭주",
-    "blurb": "이건 좀 너무했어요",
-    "sessions": 4
+    "minutes": 345,
+    "hours": 5.8,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "11:54",
@@ -37437,12 +37437,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 711,
-    "hours": 11.9,
+    "minutes": 521,
+    "hours": 8.7,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 5
+    "sessions": 4
    },
    "times": [
     "00:34",
@@ -38487,12 +38487,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 850,
-    "hours": 14.2,
+    "minutes": 701,
+    "hours": 11.7,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 6
+    "sessions": 4
    },
    "times": [
     "00:15",
@@ -38962,12 +38962,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 1225,
-    "hours": 20.4,
+    "minutes": 780,
+    "hours": 13.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "01:31",
@@ -39895,12 +39895,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 416,
-    "hours": 6.9,
+    "minutes": 347,
+    "hours": 5.8,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "11:47",
@@ -40385,12 +40385,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 290,
-    "hours": 4.8,
+    "minutes": 253,
+    "hours": 4.2,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "sessions": 1
    },
    "times": [
     "14:53",
@@ -40554,12 +40554,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 120,
-    "hours": 2.0,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 2
+    "minutes": 62,
+    "hours": 1.0,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
    },
    "times": [
     "10:08",
@@ -40762,12 +40762,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 214,
-    "hours": 3.6,
+    "minutes": 146,
+    "hours": 2.4,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 3
+    "sessions": 2
    },
    "times": [
     "13:39",
@@ -40930,7 +40930,7 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 402,
+    "minutes": 400,
     "hours": 6.7,
     "level": 3,
     "name": "아주 많이",
@@ -41755,12 +41755,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 200,
-    "hours": 3.3,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 361,
+    "hours": 6.0,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "00:27",
@@ -41968,12 +41968,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 682,
-    "hours": 11.4,
+    "minutes": 935,
+    "hours": 15.6,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "00:01",
@@ -42596,12 +42596,12 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 1077,
-    "hours": 18.0,
+    "minutes": 1721,
+    "hours": 28.7,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "07:02",
@@ -44309,12 +44309,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 180,
-    "hours": 3.0,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 313,
+    "hours": 5.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "00:00",
@@ -44568,12 +44568,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 431,
-    "hours": 7.2,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 5
+    "minutes": 720,
+    "hours": 12.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 7
    },
    "times": [
     "01:11",
@@ -44925,12 +44925,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 405,
-    "hours": 6.7,
+    "minutes": 452,
+    "hours": 7.5,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 2
+    "sessions": 3
    },
    "times": [
     "11:40",
@@ -45174,12 +45174,12 @@ window.REPORT = {
     "unpushed": 1
    },
    "effort": {
-    "minutes": 147,
-    "hours": 2.5,
+    "minutes": 207,
+    "hours": 3.5,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "00:13",
@@ -45736,12 +45736,12 @@ window.REPORT = {
     "unpushed": 20
    },
    "effort": {
-    "minutes": 1080,
-    "hours": 18.0,
+    "minutes": 1168,
+    "hours": 19.5,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 4
    },
    "times": [
     "00:00",
@@ -46714,12 +46714,12 @@ window.REPORT = {
     "unpushed": 0
    },
    "effort": {
-    "minutes": 413,
-    "hours": 6.9,
+    "minutes": 476,
+    "hours": 7.9,
     "level": 3,
     "name": "아주 많이",
     "blurb": "하루를 통째로",
-    "sessions": 3
+    "sessions": 5
    },
    "times": [
     "00:22",
@@ -46866,12 +46866,12 @@ window.REPORT = {
     "unpushed": 8
    },
    "effort": {
-    "minutes": 454,
-    "hours": 7.6,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 1
+    "minutes": 769,
+    "hours": 12.8,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
    },
    "times": [
     "11:47",
@@ -47430,6 +47430,847 @@ window.REPORT = {
        ".md",
        1
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 55,
+    "projects": 4,
+    "files": 348,
+    "file_work_dirs": 1,
+    "added": 17991,
+    "removed": 5341,
+    "first": "09:48",
+    "last": "18:18",
+    "unpushed": 33
+   },
+   "effort": {
+    "minutes": 570,
+    "hours": 9.5,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 1
+   },
+   "times": [
+    "09:48",
+    "09:48",
+    "09:56",
+    "10:00",
+    "10:06",
+    "10:06",
+    "10:11",
+    "10:11",
+    "10:11",
+    "10:11",
+    "10:11",
+    "10:12",
+    "10:12",
+    "10:37",
+    "10:39",
+    "10:40",
+    "10:41",
+    "10:41",
+    "10:41",
+    "10:46",
+    "10:49",
+    "10:59",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:02",
+    "11:03",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:07",
+    "11:22",
+    "11:22",
+    "11:22",
+    "11:22",
+    "11:28",
+    "11:28",
+    "11:28",
+    "11:28",
+    "11:36",
+    "11:52",
+    "11:57",
+    "12:37",
+    "12:42",
+    "12:42",
+    "12:46",
+    "13:03",
+    "13:03",
+    "13:03",
+    "13:03",
+    "13:14",
+    "13:18",
+    "13:18",
+    "13:18",
+    "13:22",
+    "13:22",
+    "13:24",
+    "13:24",
+    "13:37",
+    "14:28",
+    "14:28",
+    "14:28",
+    "14:28",
+    "14:30",
+    "14:36",
+    "14:37",
+    "14:37",
+    "14:37",
+    "14:37",
+    "14:38",
+    "14:38",
+    "14:39",
+    "14:40",
+    "14:43",
+    "14:49",
+    "14:49",
+    "14:49",
+    "14:50",
+    "14:50",
+    "14:51",
+    "14:51",
+    "14:51",
+    "15:04",
+    "15:19",
+    "15:19",
+    "15:36",
+    "15:41",
+    "15:41",
+    "15:41",
+    "15:42",
+    "15:42",
+    "15:43",
+    "15:47",
+    "15:55",
+    "16:05",
+    "16:09",
+    "16:16",
+    "16:16",
+    "16:29",
+    "16:41",
+    "17:36",
+    "17:40",
+    "17:41",
+    "17:41",
+    "17:52",
+    "17:53",
+    "17:53",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:55",
+    "18:00",
+    "18:13",
+    "18:18",
+    "18:18"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 41,
+     "from": "10:00",
+     "to": "18:18",
+     "files": 100,
+     "added": 9528,
+     "removed": 1910,
+     "unpushed": 25,
+     "tech": [
+      {
+       "t": "10:00",
+       "s": "Projects: work.projects, an ask in a project, the Scout's project tools, project files in a message",
+       "f": 5,
+       "a": 285,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "10:06",
+       "s": "Projects page: the rail's Projects, one project, an ask's project, project files in the ask box",
+       "f": 5,
+       "a": 194,
+       "r": 31,
+       "p": true
+      },
+      {
+       "t": "10:06",
+       "s": "Projects tests: tests/projects.test.mjs, the tenant sweep and the table list",
+       "f": 3,
+       "a": 277,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "10:12",
+       "s": "Project files table: size, day and by stay on one line",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:12",
+       "s": "CLAUDE.md: build 6 (Projects) is on the branch [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "10:39",
+       "s": "W-11 plan: the public site (landing page, guide, the rest) [skip ci]",
+       "f": 1,
+       "a": 49,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "10:40",
+       "s": "Local run: sit signed out at /dev/out, scripted replies on request, images served; headless browser helper",
+       "f": 2,
+       "a": 102,
+       "r": 7,
+       "p": false
+      },
+      {
+       "t": "10:41",
+       "s": "Set-up, Documents: drop files in, remove with one click",
+       "f": 9,
+       "a": 220,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "10:41",
+       "s": "CLAUDE.md: the fast-path ruling and Set-up, Documents [skip ci]",
+       "f": 1,
+       "a": 7,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "10:46",
+       "s": "A manager reads only their own people's asks, in the database",
+       "f": 6,
+       "a": 134,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "10:49",
+       "s": "Merge w11/firm-docs: Set-up, Documents (Kevin: \"Merge it\") [skip ci]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:59",
+       "s": "Teaching: work-moves-2 (Use my file instead, learned on two asks, new reason lines)",
+       "f": 14,
+       "a": 397,
+       "r": 127,
+       "p": false
+      },
+      {
+       "t": "11:01",
+       "s": "Public site: landing page at / signed out, guide at /guide, not found, titles and preview tags",
+       "f": 6,
+       "a": 415,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "11:01",
+       "s": "Site screenshots from the local sample firm, and the walk that checks each guide step and takes them",
+       "f": 29,
+       "a": 237,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:01",
+       "s": "tests/site.test.mjs: landing signed out, guide open, sign-in reachable, no price or name, sourced figures",
+       "f": 1,
+       "a": 119,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:02",
+       "s": "Security page: a draft from what the code and the notice state, not published [skip ci]",
+       "f": 1,
+       "a": 50,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:22",
+       "s": "Accepted work joins the firm's library, by a manager or their Scout when asked",
+       "f": 10,
+       "a": 688,
+       "r": 35,
+       "p": true
+      },
+      {
+       "t": "11:22",
+       "s": "Public site: copy review fixes, one person's skills in place of the people table, sign-in address kept out of app.jsx",
+       "f": 5,
+       "a": 21,
+       "r": 17,
+       "p": false
+      },
+      {
+       "t": "11:22",
+       "s": "Site screenshots retaken; part-skills from one person's page, pages-only mode in the walk",
+       "f": 9,
+       "a": 10,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "11:22",
+       "s": "W-11 plan: route.mjs, the extra named test, what was and was not checked [skip ci]",
+       "f": 1,
+       "a": 11,
+       "r": 6,
+       "p": false
+      },
+      {
+       "t": "11:36",
+       "s": "Library draft: hand in an own ask, review pane shows it, Library rows stack",
+       "f": 5,
+       "a": 40,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "11:52",
+       "s": "Merge w11/corpus: the firm's library of accepted work (Kevin: \"Yes, merge it\") [skip ci]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:57",
+       "s": "CLAUDE.md: the firm's library is merged into w1/real-firm, not deployed [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "12:37",
+       "s": "One copy of each document: a 최종/final_v2 copy takes the older one's place; Scout files named plainly with the day",
+       "f": 7,
+       "a": 111,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "12:42",
+       "s": "CLAUDE.md: one copy of each document [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:42",
+       "s": "Merge w11/versions: one copy of each document, Scout files named with the day (Kevin: \"Merge it\") [skip ci]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:03",
+       "s": "Korean: search matches Hangul words, CP949 files read as Korean, Korean column names",
+       "f": 3,
+       "a": 28,
+       "r": 9,
+       "p": false
+      },
+      {
+       "t": "13:03",
+       "s": "Korean: server messages, the notice and clicked buttons in the person's language",
+       "f": 9,
+       "a": 444,
+       "r": 26,
+       "p": false
+      },
+      {
+       "t": "13:03",
+       "s": "Korean: every screen string through t()/tf(), a language switch on the rail",
+       "f": 10,
+       "a": 1723,
+       "r": 742,
+       "p": false
+      },
+      {
+       "t": "13:03",
+       "s": "CLAUDE.md: Korean firms (Kevin, 2026-12-14) and how language works [skip ci]",
+       "f": 1,
+       "a": 10,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "13:14",
+       "s": "Merge w1/real-firm (document versions) into w12/korean [skip ci]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "13:37",
+       "s": "Korean: dashboard heading and unit words in Korean; file-name test follows dated names",
+       "f": 4,
+       "a": 6,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "14:49",
+       "s": "Korean type: self-hosted Pretendard, loaded only in Korean",
+       "f": 100,
+       "a": 1049,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "14:49",
+       "s": "Korean wording rewritten from the screen, not the English",
+       "f": 8,
+       "a": 896,
+       "r": 728,
+       "p": false
+      },
+      {
+       "t": "14:49",
+       "s": "docs: Korean guide for the firm side [skip ci]",
+       "f": 2,
+       "a": 119,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "15:41",
+       "s": "Rail: the firm's name above the Seneca AI mark (Kevin: \"Above the mark.\")",
+       "f": 2,
+       "a": 3,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "16:41",
+       "s": "Review routes, build 1: approval lines for own asks",
+       "f": 11,
+       "a": 875,
+       "r": 31,
+       "p": false
+      },
+      {
+       "t": "17:41",
+       "s": "[skip ci] Design per-user search of a firm's own systems",
+       "f": 1,
+       "a": 88,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "17:53",
+       "s": "Fit firm pages to phones and serve English fonts locally",
+       "f": 19,
+       "a": 586,
+       "r": 56,
+       "p": false
+      },
+      {
+       "t": "18:00",
+       "s": "Check tenant and role permissions across firm routes and database policies",
+       "f": 2,
+       "a": 326,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "18:18",
+       "s": "[skip ci] Record full suite and isolated permission test results",
+       "f": 1,
+       "a": 3,
+       "r": 1,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "",
+     "bullets": [],
+     "count": 11,
+     "from": "12:46",
+     "to": "17:52",
+     "files": 63,
+     "added": 8193,
+     "removed": 3430,
+     "unpushed": 8,
+     "tech": [
+      {
+       "t": "12:46",
+       "s": "Careers: the Scout's chat lets hired, percent and matched through as the person's work",
+       "f": 2,
+       "a": 34,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "13:22",
+       "s": "Careers: answer in the reader's language (Korean), server side",
+       "f": 14,
+       "a": 1228,
+       "r": 80,
+       "p": false
+      },
+      {
+       "t": "13:22",
+       "s": "Careers: Korean screens and a language switch",
+       "f": 42,
+       "a": 3514,
+       "r": 1417,
+       "p": false
+      },
+      {
+       "t": "14:50",
+       "s": "Careers: Pretendard and Korean type rules, loaded only in Korean",
+       "f": 99,
+       "a": 1197,
+       "r": 36,
+       "p": false
+      },
+      {
+       "t": "14:50",
+       "s": "Careers: Korean rewritten from the screens, a person's words never translated",
+       "f": 21,
+       "a": 1785,
+       "r": 1574,
+       "p": false
+      },
+      {
+       "t": "15:04",
+       "s": "Careers: keep the home link's label as tests expect",
+       "f": 4,
+       "a": 5,
+       "r": 6,
+       "p": false
+      },
+      {
+       "t": "15:36",
+       "s": "Careers Korean: one word per idea, reader fixes, headings never larger than English",
+       "f": 13,
+       "a": 257,
+       "r": 225,
+       "p": false
+      },
+      {
+       "t": "15:47",
+       "s": "Careers: drop three 'what Seneca does not do' lines, English and Korean",
+       "f": 7,
+       "a": 11,
+       "r": 11,
+       "p": false
+      },
+      {
+       "t": "16:05",
+       "s": "Careers: drop the remaining 'Seneca does not' screen sentences",
+       "f": 12,
+       "a": 17,
+       "r": 18,
+       "p": false
+      },
+      {
+       "t": "16:09",
+       "s": "Careers: the pricing page sells Scout runs, not reads that are no longer Premium's alone",
+       "f": 7,
+       "a": 37,
+       "r": 31,
+       "p": true
+      },
+      {
+       "t": "17:52",
+       "s": "Careers: a test checkout adds no Scout runs, a check-in keeps your read, a new candidate gets the profile form",
+       "f": 9,
+       "a": 108,
+       "r": 31,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "argosyfinal",
+     "ko": "아르고시 (최종본)",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 3,
+     "from": "16:16",
+     "to": "17:40",
+     "files": 8,
+     "added": 270,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "16:16",
+       "s": "Add five Sports columns by Bill Kim",
+       "f": 5,
+       "a": 262,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:36",
+       "s": "Add Bill Kim as Sports Editor with avatar",
+       "f": 2,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "17:40",
+       "s": "Add Bill Kim to the team page",
+       "f": 1,
+       "a": 6,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 177,
+     "from": "09:48",
+     "to": "18:18",
+     "files": 177,
+     "types": [
+      [
+       ".png",
+       131
+      ],
+      [
+       ".jpg",
+       31
+      ],
+      [
+       ".md",
+       13
+      ],
+      [
+       ".html",
+       1
+      ],
+      [
+       ".mjs",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "화요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 1,
+    "projects": 1,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": "10:36",
+    "last": "10:36",
+    "unpushed": 1
+   },
+   "effort": {
+    "minutes": 60,
+    "hours": 1.0,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
+   },
+   "times": [
+    "10:36"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "10:36",
+     "to": "10:36",
+     "files": 0,
+     "added": 0,
+     "removed": 0,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "10:36",
+       "s": "Merge e1d4122 (live on senecaai.app) into w11/site for the public site deploy",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      }
      ]
     }
    ]
