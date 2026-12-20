@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-19 21:39",
+ "generated": "2026-12-20 20:55",
  "days": [
   {
    "date": "2026-08-07",
@@ -51334,19 +51334,19 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 33,
-    "projects": 6,
-    "files": 298,
+    "commits": 43,
+    "projects": 7,
+    "files": 341,
     "file_work_dirs": 5,
-    "added": 6105,
-    "removed": 1598,
+    "added": 643700,
+    "removed": 1823,
     "first": "00:17",
-    "last": "21:38",
-    "unpushed": 28
+    "last": "23:59",
+    "unpushed": 8
    },
    "effort": {
-    "minutes": 524,
-    "hours": 8.7,
+    "minutes": 665,
+    "hours": 11.1,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
@@ -51552,7 +51552,6 @@ window.REPORT = {
     "16:16",
     "16:21",
     "16:22",
-    "16:23",
     "16:32",
     "16:32",
     "16:32",
@@ -51578,9 +51577,44 @@ window.REPORT = {
     "21:34",
     "21:38",
     "21:38",
-    "21:38",
-    "21:38",
-    "21:38"
+    "21:43",
+    "21:46",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "21:50",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:11",
+    "22:29",
+    "22:41",
+    "22:42",
+    "22:42",
+    "22:42",
+    "22:42",
+    "22:43",
+    "22:43",
+    "22:50",
+    "23:06",
+    "23:13",
+    "23:24",
+    "23:36",
+    "23:42",
+    "23:59",
+    "23:59",
+    "23:59",
+    "23:59"
    ],
    "projects": [
     {
@@ -51590,13 +51624,13 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 33,
+     "count": 42,
      "from": "00:17",
-     "to": "16:49",
-     "files": 103,
-     "added": 6105,
-     "removed": 1598,
-     "unpushed": 28,
+     "to": "23:59",
+     "files": 111,
+     "added": 7105,
+     "removed": 1823,
+     "unpushed": 8,
      "tech": [
       {
        "t": "00:17",
@@ -51604,7 +51638,7 @@ window.REPORT = {
        "f": 22,
        "a": 753,
        "r": 51,
-       "p": false
+       "p": true
       },
       {
        "t": "00:23",
@@ -51628,7 +51662,7 @@ window.REPORT = {
        "f": 22,
        "a": 51,
        "r": 753,
-       "p": false
+       "p": true
       },
       {
        "t": "09:37",
@@ -51644,7 +51678,7 @@ window.REPORT = {
        "f": 20,
        "a": 647,
        "r": 24,
-       "p": false
+       "p": true
       },
       {
        "t": "12:57",
@@ -51668,7 +51702,7 @@ window.REPORT = {
        "f": 27,
        "a": 846,
        "r": 40,
-       "p": false
+       "p": true
       },
       {
        "t": "14:06",
@@ -51676,7 +51710,7 @@ window.REPORT = {
        "f": 3,
        "a": 14,
        "r": 3,
-       "p": false
+       "p": true
       },
       {
        "t": "14:11",
@@ -51684,7 +51718,7 @@ window.REPORT = {
        "f": 16,
        "a": 579,
        "r": 93,
-       "p": false
+       "p": true
       },
       {
        "t": "14:12",
@@ -51692,7 +51726,7 @@ window.REPORT = {
        "f": 5,
        "a": 123,
        "r": 5,
-       "p": false
+       "p": true
       },
       {
        "t": "14:13",
@@ -51700,7 +51734,7 @@ window.REPORT = {
        "f": 3,
        "a": 93,
        "r": 13,
-       "p": false
+       "p": true
       },
       {
        "t": "14:13",
@@ -51708,7 +51742,7 @@ window.REPORT = {
        "f": 4,
        "a": 86,
        "r": 11,
-       "p": false
+       "p": true
       },
       {
        "t": "14:15",
@@ -51716,7 +51750,7 @@ window.REPORT = {
        "f": 11,
        "a": 233,
        "r": 64,
-       "p": false
+       "p": true
       },
       {
        "t": "14:16",
@@ -51724,7 +51758,7 @@ window.REPORT = {
        "f": 4,
        "a": 21,
        "r": 10,
-       "p": false
+       "p": true
       },
       {
        "t": "14:16",
@@ -51732,7 +51766,7 @@ window.REPORT = {
        "f": 4,
        "a": 41,
        "r": 21,
-       "p": false
+       "p": true
       },
       {
        "t": "14:22",
@@ -51756,7 +51790,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "14:45",
@@ -51796,7 +51830,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "15:59",
@@ -51804,7 +51838,7 @@ window.REPORT = {
        "f": 3,
        "a": 69,
        "r": 2,
-       "p": false
+       "p": true
       },
       {
        "t": "16:03",
@@ -51812,7 +51846,7 @@ window.REPORT = {
        "f": 22,
        "a": 353,
        "r": 206,
-       "p": false
+       "p": true
       },
       {
        "t": "16:09",
@@ -51820,7 +51854,7 @@ window.REPORT = {
        "f": 6,
        "a": 143,
        "r": 65,
-       "p": false
+       "p": true
       },
       {
        "t": "16:15",
@@ -51828,7 +51862,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "16:21",
@@ -51836,7 +51870,7 @@ window.REPORT = {
        "f": 1,
        "a": 2,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "16:22",
@@ -51844,7 +51878,7 @@ window.REPORT = {
        "f": 6,
        "a": 70,
        "r": 3,
-       "p": false
+       "p": true
       },
       {
        "t": "16:37",
@@ -51852,7 +51886,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "16:49",
@@ -51860,8 +51894,143 @@ window.REPORT = {
        "f": 4,
        "a": 220,
        "r": 30,
+       "p": true
+      },
+      {
+       "t": "21:50",
+       "s": "Send back missing ad notices and offers to search; replace short non-Korean scraps; accept 오를",
+       "f": 7,
+       "a": 54,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "21:50",
+       "s": "Landing page at full scale: colour hero, ink band with the Korean film, rewritten words",
+       "f": 9,
+       "a": 139,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "22:29",
+       "s": "Call practice: a purpose and model lines for each kind of call; a calendar of dated client notes, always one of the phone's floating buttons",
+       "f": 7,
+       "a": 263,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "22:41",
+       "s": "Calendar: a list for today (birthdays, check-ins, due notes); birthday, status and check-in interval on a client",
+       "f": 7,
+       "a": 146,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "23:06",
+       "s": "Phone: the microphone keeps listening through pauses; larger, clearer call practice and client notes",
+       "f": 3,
+       "a": 76,
+       "r": 29,
+       "p": true
+      },
+      {
+       "t": "23:13",
+       "s": "Client notes: a speak button beside the call text, the memo field and the calendar's to-do field",
+       "f": 3,
+       "a": 28,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:36",
+       "s": "Call practice: model lines that sell, without asking permission to talk",
+       "f": 4,
+       "a": 134,
+       "r": 100,
+       "p": true
+      },
+      {
+       "t": "23:59",
+       "s": "Client notes: ask the Scout across every client (who fits a new product, who to contact)",
+       "f": 6,
+       "a": 86,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "23:59",
+       "s": "Home screen: the month and the picked day's notes under the cards",
+       "f": 4,
+       "a": 74,
+       "r": 26,
        "p": false
       }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "hanwha-library",
+     "ko": "hanwha-library",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "23:42",
+     "to": "23:42",
+     "files": 12,
+     "added": 636595,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "23:42",
+       "s": "한화손해보험 public documents for a Seneca AI firm Library",
+       "f": 2186,
+       "a": 636595,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 68,
+     "from": "12:55",
+     "to": "23:59",
+     "files": 68,
+     "types": [
+      [
+       ".png",
+       22
+      ],
+      [
+       ".md",
+       17
+      ],
+      [
+       ".py",
+       11
+      ],
+      [
+       ".mp4",
+       6
+      ],
+      [
+       ".cjs",
+       4
+      ],
+      [
+       ".sh",
+       2
+      ]
      ]
     },
     {
@@ -51905,44 +52074,6 @@ window.REPORT = {
       [
        ".py",
        3
-      ]
-     ]
-    },
-    {
-     "kind": "files",
-     "repo": "reports",
-     "ko": "학생 리포트",
-     "note": "",
-     "summary": "",
-     "bullets": [],
-     "count": 44,
-     "from": "12:55",
-     "to": "21:38",
-     "files": 44,
-     "types": [
-      [
-       ".md",
-       15
-      ],
-      [
-       ".png",
-       12
-      ],
-      [
-       ".py",
-       7
-      ],
-      [
-       ".mp4",
-       5
-      ],
-      [
-       ".txt",
-       1
-      ],
-      [
-       ".sh",
-       1
       ]
      ]
     },
@@ -51994,6 +52125,287 @@ window.REPORT = {
       ],
       [
        ".png",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 21,
+    "projects": 3,
+    "files": 52,
+    "file_work_dirs": 1,
+    "added": 2862,
+    "removed": 434,
+    "first": "00:06",
+    "last": "11:29",
+    "unpushed": 11
+   },
+   "effort": {
+    "minutes": 402,
+    "hours": 6.7,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
+   },
+   "times": [
+    "00:06",
+    "00:06",
+    "00:06",
+    "00:10",
+    "00:18",
+    "00:18",
+    "00:18",
+    "00:33",
+    "00:38",
+    "00:39",
+    "00:44",
+    "00:46",
+    "00:46",
+    "00:46",
+    "00:47",
+    "00:49",
+    "01:07",
+    "01:08",
+    "01:12",
+    "02:12",
+    "02:49",
+    "02:54",
+    "03:01",
+    "09:42",
+    "09:50",
+    "10:43",
+    "11:10",
+    "11:29"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 19,
+     "from": "00:06",
+     "to": "11:10",
+     "files": 38,
+     "added": 2684,
+     "removed": 428,
+     "unpushed": 11,
+     "tech": [
+      {
+       "t": "00:06",
+       "s": "Home calendar: tick a note done and add one, shared with the Calendar page",
+       "f": 3,
+       "a": 47,
+       "r": 37,
+       "p": false
+      },
+      {
+       "t": "00:10",
+       "s": "Calendar: this week's numbers beside last week's, for the person alone; drop the extra ask box on client notes",
+       "f": 5,
+       "a": 47,
+       "r": 32,
+       "p": true
+      },
+      {
+       "t": "00:18",
+       "s": "First visit: the Scout shows the home screen one thing at a time",
+       "f": 4,
+       "a": 79,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "00:38",
+       "s": "W-19: read a range of lines, prompt caching, stub earlier reads",
+       "f": 7,
+       "a": 213,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "00:39",
+       "s": "Client notes: contracts and files kept on a client, read only by their planner and their Scout",
+       "f": 11,
+       "a": 144,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "00:44",
+       "s": "W-24 Discovery: privacy page and AI reply reports for the Play release [skip ci]",
+       "f": 1,
+       "a": 144,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "00:46",
+       "s": "Look around: Client notes and the Calendar get their own, and nothing hides behind the sheet on a phone",
+       "f": 4,
+       "a": 51,
+       "r": 14,
+       "p": false
+      },
+      {
+       "t": "00:47",
+       "s": "W-19: keep an open ask's final answer compact",
+       "f": 4,
+       "a": 17,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:49",
+       "s": "[skip ci] W-19: run 5 (length rule + hw00idx0) in the Discovery table",
+       "f": 2,
+       "a": 4,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "01:07",
+       "s": "Play release, website side: public privacy page, reply reports, Android files",
+       "f": 29,
+       "a": 1082,
+       "r": 237,
+       "p": false
+      },
+      {
+       "t": "01:08",
+       "s": "W-19: open asks think at low effort; record thinking tokens",
+       "f": 5,
+       "a": 40,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "01:12",
+       "s": "Privacy policy: Kevin's answers D1, D4-D6, D9, D10, D12; ElevenLabs zero retention when set",
+       "f": 9,
+       "a": 72,
+       "r": 20,
+       "p": false
+      },
+      {
+       "t": "02:12",
+       "s": "Deletion requests, deleting a seat or a firm, and the whole record in Download (D4, D5, D8)",
+       "f": 22,
+       "a": 533,
+       "r": 27,
+       "p": false
+      },
+      {
+       "t": "02:49",
+       "s": "Merge branch 'refs/heads/w23/home-calendar' into w24/play-release",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "02:54",
+       "s": "Merge w22/practice-calendar: client files, asks across clients, calendar numbers",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "03:01",
+       "s": "W-19 Option E: an open ask reads the firm's documents in Postgres",
+       "f": 8,
+       "a": 160,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "09:50",
+       "s": "W-19 Option E: read_document takes a code that is in exactly one title",
+       "f": 5,
+       "a": 50,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "10:43",
+       "s": "Release 2026-12-20: live b89e47d + w19/doc-speed (PR #8: line ranges, caching, Postgres document reads, codes in read_document)",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:10",
+       "s": "Naver Search Advisor site verification tag",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "hanwha-library",
+     "ko": "hanwha-library",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "00:33",
+     "to": "09:42",
+     "files": 7,
+     "added": 178,
+     "removed": 6,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:33",
+       "s": "상품 고르기 (hw00idx0): products by 가입나이 and cover, built by code",
+       "f": 5,
+       "a": 129,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "09:42",
+       "s": "SQL import of the library into one firm's 자료실 (scripts/sql.mjs)",
+       "f": 2,
+       "a": 49,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 7,
+     "from": "00:06",
+     "to": "11:29",
+     "files": 7,
+     "types": [
+      [
+       ".png",
+       6
+      ],
+      [
+       ".md",
        1
       ]
      ]
