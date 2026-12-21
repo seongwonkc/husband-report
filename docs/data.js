@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-20 20:55",
+ "generated": "2026-12-21 20:21",
  "days": [
   {
    "date": "2026-08-07",
@@ -52137,23 +52137,23 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 21,
+    "commits": 43,
     "projects": 3,
-    "files": 52,
+    "files": 104,
     "file_work_dirs": 1,
-    "added": 2862,
-    "removed": 434,
+    "added": 461472,
+    "removed": 1321,
     "first": "00:06",
-    "last": "11:29",
-    "unpushed": 11
+    "last": "23:58",
+    "unpushed": 8
    },
    "effort": {
-    "minutes": 402,
-    "hours": 6.7,
-    "level": 3,
-    "name": "아주 많이",
-    "blurb": "하루를 통째로",
-    "sessions": 2
+    "minutes": 638,
+    "hours": 10.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
    },
    "times": [
     "00:06",
@@ -52183,7 +52183,30 @@ window.REPORT = {
     "09:50",
     "10:43",
     "11:10",
-    "11:29"
+    "11:29",
+    "21:02",
+    "21:10",
+    "21:14",
+    "21:34",
+    "21:34",
+    "22:14",
+    "22:14",
+    "22:31",
+    "22:54",
+    "22:55",
+    "23:00",
+    "23:09",
+    "23:10",
+    "23:10",
+    "23:32",
+    "23:37",
+    "23:41",
+    "23:42",
+    "23:42",
+    "23:42",
+    "23:42",
+    "23:53",
+    "23:58"
    ],
    "projects": [
     {
@@ -52193,13 +52216,13 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 19,
+     "count": 39,
      "from": "00:06",
-     "to": "11:10",
-     "files": 38,
-     "added": 2684,
-     "removed": 428,
-     "unpushed": 11,
+     "to": "23:58",
+     "files": 73,
+     "added": 7448,
+     "removed": 569,
+     "unpushed": 8,
      "tech": [
       {
        "t": "00:06",
@@ -52207,7 +52230,7 @@ window.REPORT = {
        "f": 3,
        "a": 47,
        "r": 37,
-       "p": false
+       "p": true
       },
       {
        "t": "00:10",
@@ -52223,7 +52246,7 @@ window.REPORT = {
        "f": 4,
        "a": 79,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "00:38",
@@ -52255,7 +52278,7 @@ window.REPORT = {
        "f": 4,
        "a": 51,
        "r": 14,
-       "p": false
+       "p": true
       },
       {
        "t": "00:47",
@@ -52343,7 +52366,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "11:10",
@@ -52351,7 +52374,167 @@ window.REPORT = {
        "f": 1,
        "a": 1,
        "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:02",
+       "s": "W-25 Step 0: insurance design discovery and schema draft [skip ci]",
+       "f": 2,
+       "a": 526,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:10",
+       "s": "W-25 Step 1: insurance design schema (sql file for Kevin to apply) and its tests",
+       "f": 5,
+       "a": 165,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "21:14",
+       "s": "W-25 Step 2: rider catalog read by code from the 상품요약서, as a draft-rows .sql for Kevin",
+       "f": 4,
+       "a": 367,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:34",
+       "s": "W-25 Steps 5, 6, 7, 9, 10: design by code from a client's conditions, held reply, edits, proposals",
+       "f": 11,
+       "a": 867,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "21:34",
+       "s": "W-25: build log in the Discovery note [skip ci]",
+       "f": 1,
+       "a": 19,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "22:14",
+       "s": "W-25 Step 2 widened: every 특약 of hw01-hw14 read by code, each field held to its line",
+       "f": 5,
+       "a": 756,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:31",
+       "s": "W-25: the Scout asks the 설계사 what the documents leave blank, and offers ideas",
+       "f": 11,
+       "a": 409,
+       "r": 20,
+       "p": true
+      },
+      {
+       "t": "22:54",
+       "s": "W-25: the clause catalog feeds the design engine for every product; 지급 rows over page breaks",
+       "f": 5,
+       "a": 161,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "23:00",
+       "s": "W-25: load-catalog asks for the database, then the tenant id, and loads every product's riders as drafts",
+       "f": 1,
+       "a": 61,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:10",
+       "s": "Merge branch 'refs/heads/w24/play-release' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
        "p": false
+      },
+      {
+       "t": "23:10",
+       "s": "Merge branch 'refs/heads/w25/insurance-design' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "23:32",
+       "s": "W-26: stock, shifts, calendar dates, industry news and the medicine stop, each a firm switch; pharmacy preset",
+       "f": 15,
+       "a": 895,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "23:37",
+       "s": "W-25: 가입 terms from the official 사업방법서 and the 납입면제 rows beside a tall names cell",
+       "f": 6,
+       "a": 56,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "23:41",
+       "s": "People: call practice counts and asks in 30 days, by name, for a training lead",
+       "f": 6,
+       "a": 70,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "23:42",
+       "s": "Merge branch 'refs/heads/w23/home-calendar' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:42",
+       "s": "Merge branch 'refs/heads/w22/practice-calendar' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:42",
+       "s": "Merge branch 'refs/heads/w25/insurance-design' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:42",
+       "s": "W-26: screens for stock, shifts, industry news and the calendar's own dates; feeds named",
+       "f": 5,
+       "a": 362,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "23:53",
+       "s": "W-25: a 체증 rate or 감액없음 is not a 감액 (load stopped on hw09's 2x riders)",
+       "f": 3,
+       "a": 11,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "23:58",
+       "s": "W-26: review fixes: narrower medicine stop with its misses tested, prices in 원, impossible dates, shelf names as the table keys them, no onBlur",
+       "f": 8,
+       "a": 39,
+       "r": 26,
+       "p": true
       }
      ]
     },
@@ -52362,12 +52545,12 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 2,
+     "count": 4,
      "from": "00:33",
-     "to": "09:42",
-     "files": 7,
-     "added": 178,
-     "removed": 6,
+     "to": "22:55",
+     "files": 24,
+     "added": 454024,
+     "removed": 752,
      "unpushed": 0,
      "tech": [
       {
@@ -52385,6 +52568,22 @@ window.REPORT = {
        "a": 49,
        "r": 0,
        "p": true
+      },
+      {
+       "t": "22:14",
+       "s": "특약 catalog of hw01-hw14 from seneca_work PR #9 (80fb129): fields held to source lines, reviews, coverage",
+       "f": 58,
+       "a": 448338,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:55",
+       "s": "특약 catalog refresh from seneca_work PR #9 (02ad166): 갱신형포함, 지급 over page breaks, re-spot-check",
+       "f": 12,
+       "a": 5508,
+       "r": 746,
+       "p": true
       }
      ]
     },
@@ -52395,10 +52594,10 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 7,
+     "count": 8,
      "from": "00:06",
-     "to": "11:29",
-     "files": 7,
+     "to": "23:09",
+     "files": 8,
      "types": [
       [
        ".png",
@@ -52406,6 +52605,293 @@ window.REPORT = {
       ],
       [
        ".md",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 22,
+    "projects": 3,
+    "files": 64,
+    "file_work_dirs": 1,
+    "added": 529324,
+    "removed": 169240,
+    "first": "00:33",
+    "last": "18:08",
+    "unpushed": 2
+   },
+   "effort": {
+    "minutes": 661,
+    "hours": 11.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:33",
+    "00:37",
+    "01:28",
+    "02:19",
+    "02:20",
+    "09:37",
+    "09:37",
+    "09:37",
+    "09:56",
+    "10:10",
+    "11:52",
+    "12:17",
+    "12:26",
+    "12:29",
+    "13:53",
+    "13:55",
+    "16:10",
+    "16:16",
+    "16:22",
+    "17:37",
+    "17:37",
+    "17:43",
+    "17:59",
+    "18:01",
+    "18:01",
+    "18:08"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 20,
+     "from": "00:33",
+     "to": "18:08",
+     "files": 46,
+     "added": 2123,
+     "removed": 501,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "00:33",
+       "s": "Merge branch 'refs/heads/w26/pharmacy-1221' into release/2026-12-21",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:37",
+       "s": "design-on: turn insurance design on for one firm and one checked product",
+       "f": 2,
+       "a": 89,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:28",
+       "s": "Design: a rider a fetus may also join is not fetus-only; count Lessons opens; local run loads a catalog with design on",
+       "f": 4,
+       "a": 29,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "02:19",
+       "s": "W-25: 가입 terms read from the 상품요약서 PDFs, first; 3,024 of 3,091 riders usable (was 1,656)",
+       "f": 7,
+       "a": 105,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "09:56",
+       "s": "W-25: every rider's 가입 terms read from the PDF; page breaks, (자녀) covers and comma names fixed",
+       "f": 3,
+       "a": 17,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "11:52",
+       "s": "Library: folders, documents, then sections; the Scouts' maps show only in Set-up",
+       "f": 6,
+       "a": 145,
+       "r": 33,
+       "p": true
+      },
+      {
+       "t": "12:17",
+       "s": "W-25: 지급 lines read from the PDFs, blank riders filled, misprints marked",
+       "f": 8,
+       "a": 234,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "12:29",
+       "s": "Flyers: one large headline and a card a point, in place of icons and small lists; the ad check catches care-insurance ads; designs read larger",
+       "f": 12,
+       "a": 87,
+       "r": 72,
+       "p": true
+      },
+      {
+       "t": "13:53",
+       "s": "W-25 Step 8: the proposal sheet and design card; riders open before birth fit a child; pasted secrets hidden",
+       "f": 17,
+       "a": 443,
+       "r": 262,
+       "p": true
+      },
+      {
+       "t": "13:55",
+       "s": "Put back tests/ask.test.mjs; the hidden-paste test in its own file",
+       "f": 2,
+       "a": 249,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "16:10",
+       "s": "Merge PR #9 (25b7a61) into the 2026-12-21 release: 가입 and 지급 terms read from the PDFs; keeps the fetus-only fix",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:16",
+       "s": "Merge PR #9 (523f9ea) into the 2026-12-21 release: the design card and proposal sheet",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:22",
+       "s": "W-25: the insurance design screens in Set-up: switch, checking riders, rules, planners' answers",
+       "f": 8,
+       "a": 379,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "17:37",
+       "s": "W-25: the recording notice for insurance design, drafted in English and Korean; My record holds designs, premiums and answers",
+       "f": 4,
+       "a": 69,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "17:37",
+       "s": "My record and the compliance export hold insurance designs and entered premiums; Korean notice draft",
+       "f": 4,
+       "a": 93,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "17:43",
+       "s": "Demo firms: planners with believable learned skills; --supervisor-email lets the first team's supervisor sign in",
+       "f": 5,
+       "a": 132,
+       "r": 16,
+       "p": false
+      },
+      {
+       "t": "17:59",
+       "s": "Merge PR #9 (70d27a6) into the 2026-12-21 release: the 특약 설계 screens in Set-up, one notice draft",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:01",
+       "s": "Demo firms: practice calls for the planners, so the supervisor's page shows training by name",
+       "f": 2,
+       "a": 27,
+       "r": 12,
+       "p": false
+      },
+      {
+       "t": "18:01",
+       "s": "My record: client notes, waiting mail and call texts, and saved items are in the person's own copy",
+       "f": 7,
+       "a": 25,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "18:08",
+       "s": "Merge PR #9 (144595f) into the 2026-12-21 release: client notes, waiting mail and saved items in My record",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "hanwha-library",
+     "ko": "hanwha-library",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "02:20",
+     "to": "12:26",
+     "files": 14,
+     "added": 527201,
+     "removed": 168739,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "02:20",
+       "s": "가입 terms read from the 상품요약서 PDFs (seneca_work PR #9 a90f1d0): pdf_tables.py, catalog refresh",
+       "f": 48,
+       "a": 380444,
+       "r": 78360,
+       "p": true
+      },
+      {
+       "t": "12:26",
+       "s": "지급 lines read from the 상품요약서 PDFs, blank riders filled, misprints marked (seneca_work PR #9 25b7a61)",
+       "f": 67,
+       "a": 146757,
+       "r": 90379,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "09:37",
+     "to": "10:10",
+     "files": 4,
+     "types": [
+      [
+       ".md",
+       3
+      ],
+      [
+       ".csv",
        1
       ]
      ]
