@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-21 20:21",
+ "generated": "2026-12-22 21:47",
  "days": [
   {
    "date": "2026-08-07",
@@ -52617,23 +52617,23 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 22,
+    "commits": 45,
     "projects": 3,
-    "files": 64,
+    "files": 112,
     "file_work_dirs": 1,
-    "added": 529324,
-    "removed": 169240,
+    "added": 530874,
+    "removed": 169507,
     "first": "00:33",
-    "last": "18:08",
-    "unpushed": 2
+    "last": "23:18",
+    "unpushed": 25
    },
    "effort": {
-    "minutes": 661,
-    "hours": 11.0,
+    "minutes": 886,
+    "hours": 14.8,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
-    "sessions": 3
+    "sessions": 4
    },
    "times": [
     "00:33",
@@ -52661,7 +52661,55 @@ window.REPORT = {
     "17:59",
     "18:01",
     "18:01",
-    "18:08"
+    "18:08",
+    "20:33",
+    "20:38",
+    "20:41",
+    "20:43",
+    "20:47",
+    "20:55",
+    "21:00",
+    "21:00",
+    "21:00",
+    "21:03",
+    "21:14",
+    "21:14",
+    "21:20",
+    "21:20",
+    "21:25",
+    "21:42",
+    "21:44",
+    "21:57",
+    "21:59",
+    "22:01",
+    "22:04",
+    "22:05",
+    "22:15",
+    "22:19",
+    "22:21",
+    "22:21",
+    "22:21",
+    "22:21",
+    "22:22",
+    "22:28",
+    "22:28",
+    "22:28",
+    "22:28",
+    "22:29",
+    "22:34",
+    "22:37",
+    "22:37",
+    "22:37",
+    "22:42",
+    "22:44",
+    "22:46",
+    "22:46",
+    "22:54",
+    "22:57",
+    "22:58",
+    "23:01",
+    "23:06",
+    "23:18"
    ],
    "projects": [
     {
@@ -52671,13 +52719,13 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 20,
+     "count": 43,
      "from": "00:33",
-     "to": "18:08",
-     "files": 46,
-     "added": 2123,
-     "removed": 501,
-     "unpushed": 2,
+     "to": "23:06",
+     "files": 69,
+     "added": 3673,
+     "removed": 768,
+     "unpushed": 25,
      "tech": [
       {
        "t": "00:33",
@@ -52838,6 +52886,190 @@ window.REPORT = {
        "a": 0,
        "r": 0,
        "p": true
+      },
+      {
+       "t": "20:33",
+       "s": "Recording notice 2026-12-21.1: insurance design, approved by Kevin",
+       "f": 2,
+       "a": 9,
+       "r": 9,
+       "p": false
+      },
+      {
+       "t": "20:38",
+       "s": "Notice 2026-12-21.1: the CEO's approval recorded [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "20:55",
+       "s": "Merge branch 'release/2026-12-21b' into w30/ad-red-team",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "21:00",
+       "s": "English public pages: serif headlines in one ink, set from the left",
+       "f": 4,
+       "a": 108,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "21:03",
+       "s": "Merge w19/ads into the newest release: ads checked twice, drafts marked, review with the 심의필",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "21:20",
+       "s": "English public pages: body text in the serif too; product screens keep the product's typeface",
+       "f": 2,
+       "a": 12,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "21:42",
+       "s": "Ad check: red team by department, urgency wording, check as is",
+       "f": 11,
+       "a": 208,
+       "r": 39,
+       "p": false
+      },
+      {
+       "t": "21:44",
+       "s": "Pharmacy demo firm (demo-firm.mjs --demo pharmacy); stock prices are never cut short; no finance example for a firm with stock",
+       "f": 8,
+       "a": 260,
+       "r": 26,
+       "p": false
+      },
+      {
+       "t": "21:59",
+       "s": "Admin screens: firm limits and terms, seats and plan, industry presets at set-up, catalog load from a file",
+       "f": 14,
+       "a": 498,
+       "r": 100,
+       "p": false
+      },
+      {
+       "t": "22:01",
+       "s": "Let a real firm run its Scouts on its own Claude account",
+       "f": 13,
+       "a": 234,
+       "r": 13,
+       "p": false
+      },
+      {
+       "t": "22:04",
+       "s": "Merge w28/admin-gaps: firm limits and terms, seats and plan, industry presets, catalog load from a file",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "22:05",
+       "s": "Merge w27/pharmacy-demo into the 2026-12-21 release: the pharmacy demo firm, stock prices never cut short",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "22:19",
+       "s": "Ad check: quote the ad when the Scout says none was given; face sizes",
+       "f": 3,
+       "a": 6,
+       "r": 3,
+       "p": false
+      },
+      {
+       "t": "22:21",
+       "s": "English landing page: warm night version, Scouts lit in their own colours",
+       "f": 2,
+       "a": 24,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "22:22",
+       "s": "Merge release/2026-12-21b (f10e088, live) into the ad red team",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "22:34",
+       "s": "English landing page: a day and night switch in the top bar, kept on the device",
+       "f": 3,
+       "a": 32,
+       "r": 19,
+       "p": false
+      },
+      {
+       "t": "22:37",
+       "s": "Notes: the 2026-12-21c release candidate and its live check [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "22:42",
+       "s": "Landing page: switches by line of work, four industries, results only",
+       "f": 4,
+       "a": 130,
+       "r": 27,
+       "p": false
+      },
+      {
+       "t": "22:44",
+       "s": "Note: Visual AI stays marked Coming [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "22:46",
+       "s": "Merge the live release (2026-12-21b) into the serif landing page work",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "22:57",
+       "s": "Client notes: a call with two clients gives notes for the named one alone",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "22:58",
+       "s": "Korean: drop a string the live release already has",
+       "f": 1,
+       "a": 0,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "23:06",
+       "s": "Korean landing page: night look and the day and night switch",
+       "f": 3,
+       "a": 22,
+       "r": 19,
+       "p": false
       }
      ]
     },
@@ -52881,17 +53113,260 @@ window.REPORT = {
      "note": "",
      "summary": "",
      "bullets": [],
-     "count": 4,
+     "count": 29,
      "from": "09:37",
-     "to": "10:10",
-     "files": 4,
+     "to": "23:18",
+     "files": 29,
      "types": [
+      [
+       ".png",
+       13
+      ],
+      [
+       ".md",
+       8
+      ],
+      [
+       ".sql",
+       2
+      ],
+      [
+       ".csv",
+       1
+      ],
+      [
+       ".ts",
+       1
+      ],
+      [
+       ".mjs",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "화요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 5,
+    "projects": 4,
+    "files": 94,
+    "file_work_dirs": 3,
+    "added": 3542,
+    "removed": 157,
+    "first": "09:44",
+    "last": "14:42",
+    "unpushed": 5
+   },
+   "effort": {
+    "minutes": 359,
+    "hours": 6.0,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 1
+   },
+   "times": [
+    "09:44",
+    "09:48",
+    "09:52",
+    "09:56",
+    "09:56",
+    "10:11",
+    "10:11",
+    "11:39",
+    "11:39",
+    "11:51",
+    "11:51",
+    "11:51",
+    "11:51",
+    "11:51",
+    "12:01",
+    "12:13",
+    "12:13",
+    "12:13",
+    "12:17",
+    "13:10",
+    "13:10",
+    "13:36",
+    "13:36",
+    "13:36",
+    "13:36",
+    "13:37",
+    "13:37",
+    "13:39",
+    "13:39",
+    "13:42",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "13:44",
+    "14:07",
+    "14:07",
+    "14:42"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 5,
+     "from": "09:52",
+     "to": "14:42",
+     "files": 32,
+     "added": 3542,
+     "removed": 157,
+     "unpushed": 5,
+     "tech": [
+      {
+       "t": "09:52",
+       "s": "Seneca Lab Android prototype: source, readable sizes, Scout icon",
+       "f": 53,
+       "a": 2810,
+       "r": 16,
+       "p": false
+      },
+      {
+       "t": "09:56",
+       "s": "Landing page: what a Scout does by field (insurance, pharmacy, clinic, real estate)",
+       "f": 3,
+       "a": 112,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:39",
+       "s": "Landing page fields: a band in each field's Scout colour, the names as the headline, asks played live",
+       "f": 3,
+       "a": 205,
+       "r": 81,
+       "p": false
+      },
+      {
+       "t": "12:13",
+       "s": "Web search for a person's own Scout: switch, daily cap, web passages as sources",
+       "f": 17,
+       "a": 275,
+       "r": 33,
+       "p": false
+      },
+      {
+       "t": "14:42",
+       "s": "Ad red team for a 학원 or a clinic: the firm picks who reads its ads",
+       "f": 8,
+       "a": 140,
+       "r": 27,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 57,
+     "from": "09:44",
+     "to": "13:44",
+     "files": 57,
+     "types": [
+      [
+       ".html",
+       29
+      ],
+      [
+       ".json",
+       9
+      ],
+      [
+       ".png",
+       4
+      ],
+      [
+       ".pdf",
+       3
+      ],
       [
        ".md",
        3
       ],
       [
-       ".csv",
+       ".mjs",
+       3
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "Daniel Lab - SSAT Middle Level Diagnostic",
+     "ko": "Daniel Lab - SSAT Middle Level Diagnostic",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "13:10",
+     "to": "14:07",
+     "files": 4,
+     "types": [
+      [
+       ".pdf",
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "_archive",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "13:42",
+     "to": "13:42",
+     "files": 1,
+     "types": [
+      [
+       ".md",
        1
       ]
      ]
