@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-22 21:47",
+ "generated": "2026-12-27 00:00",
  "days": [
   {
    "date": "2026-08-07",
@@ -53365,6 +53365,929 @@ window.REPORT = {
      "to": "13:42",
      "files": 1,
      "types": [
+      [
+       ".md",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "금요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 15,
+    "projects": 2,
+    "files": 112,
+    "file_work_dirs": 1,
+    "added": 3376,
+    "removed": 300,
+    "first": "00:19",
+    "last": "23:34",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 322,
+    "hours": 5.4,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
+   },
+   "times": [
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:19",
+    "00:21",
+    "00:23",
+    "00:23",
+    "00:24",
+    "00:26",
+    "00:28",
+    "00:28",
+    "00:30",
+    "00:30",
+    "00:31",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:32",
+    "00:35",
+    "00:35",
+    "00:36",
+    "00:36",
+    "00:36",
+    "00:36",
+    "00:36",
+    "00:36",
+    "00:36",
+    "00:37",
+    "00:37",
+    "00:37",
+    "00:37",
+    "00:38",
+    "00:39",
+    "00:41",
+    "00:42",
+    "00:43",
+    "00:47",
+    "00:47",
+    "00:47",
+    "00:48",
+    "04:15",
+    "04:15",
+    "04:17",
+    "04:17",
+    "04:17",
+    "04:17",
+    "04:17",
+    "04:20",
+    "04:21",
+    "21:46",
+    "21:48",
+    "21:52",
+    "21:52",
+    "22:10",
+    "22:15",
+    "22:17",
+    "22:22",
+    "22:23",
+    "22:25",
+    "22:27",
+    "22:37",
+    "22:47",
+    "23:24",
+    "23:34",
+    "23:34",
+    "23:34",
+    "23:34"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 15,
+     "from": "21:46",
+     "to": "23:34",
+     "files": 43,
+     "added": 3376,
+     "removed": 300,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "21:46",
+       "s": "Firm practice: team level and a count of use",
+       "f": 8,
+       "a": 274,
+       "r": 33,
+       "p": true
+      },
+      {
+       "t": "21:48",
+       "s": "Public page: how it works (/how, /ko/how)",
+       "f": 8,
+       "a": 510,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "21:52",
+       "s": "W-39: a connected AI reads its person's calendar and the week's shifts; each ask_scout question is checked first",
+       "f": 7,
+       "a": 105,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "21:52",
+       "s": "Measures on screen: a person's set tasks, and asks taken further after the first reply",
+       "f": 10,
+       "a": 176,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "22:10",
+       "s": "How it works: fixes from an independent review",
+       "f": 5,
+       "a": 94,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "22:15",
+       "s": "Firm practice: stored one-way scope, team-only removal, restore, fair cap",
+       "f": 7,
+       "a": 414,
+       "r": 57,
+       "p": true
+      },
+      {
+       "t": "22:17",
+       "s": "Measures on screen, after review: the share means what its heading says",
+       "f": 11,
+       "a": 457,
+       "r": 53,
+       "p": true
+      },
+      {
+       "t": "22:25",
+       "s": "How it works: how each number is made",
+       "f": 3,
+       "a": 93,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "22:27",
+       "s": "W-39: close the firewall gaps the review of 250094f found",
+       "f": 9,
+       "a": 683,
+       "r": 53,
+       "p": true
+      },
+      {
+       "t": "22:37",
+       "s": "W-39: a card beside other numbers is held; days, amounts and tables of codes are left alone",
+       "f": 3,
+       "a": 61,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "22:47",
+       "s": "Demo firm with the measures filled in, and hours and cost on the Dashboard",
+       "f": 13,
+       "a": 509,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "23:34",
+       "s": "Merge branch 'w45/how-page' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:34",
+       "s": "Merge branch 'w44/team-knowhow' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:34",
+       "s": "Merge branch 'w43/measure-gaps' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:34",
+       "s": "Merge branch 'w39/connector' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 69,
+     "from": "00:19",
+     "to": "23:24",
+     "files": 69,
+     "types": [
+      [
+       ".jsonl",
+       37
+      ],
+      [
+       ".mjs",
+       15
+      ],
+      [
+       ".md",
+       10
+      ],
+      [
+       ".txt",
+       7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 61,
+    "projects": 3,
+    "files": 109,
+    "file_work_dirs": 1,
+    "added": 13676,
+    "removed": 1254,
+    "first": "00:01",
+    "last": "18:05",
+    "unpushed": 9
+   },
+   "effort": {
+    "minutes": 816,
+    "hours": 13.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 2
+   },
+   "times": [
+    "00:01",
+    "00:36",
+    "00:40",
+    "00:45",
+    "01:00",
+    "01:14",
+    "01:17",
+    "01:18",
+    "01:28",
+    "01:28",
+    "01:35",
+    "01:37",
+    "01:47",
+    "01:53",
+    "01:55",
+    "01:55",
+    "01:55",
+    "01:58",
+    "02:00",
+    "02:01",
+    "02:02",
+    "02:21",
+    "02:57",
+    "03:00",
+    "03:07",
+    "03:08",
+    "03:18",
+    "03:25",
+    "03:31",
+    "03:32",
+    "03:33",
+    "03:33",
+    "03:40",
+    "04:11",
+    "04:16",
+    "04:21",
+    "04:26",
+    "04:26",
+    "04:28",
+    "04:44",
+    "04:46",
+    "05:13",
+    "05:16",
+    "05:27",
+    "05:28",
+    "05:38",
+    "06:17",
+    "06:25",
+    "06:54",
+    "07:31",
+    "13:59",
+    "13:59",
+    "14:00",
+    "14:02",
+    "15:49",
+    "16:03",
+    "16:04",
+    "16:06",
+    "16:09",
+    "16:41",
+    "17:27",
+    "17:45",
+    "17:50",
+    "18:04",
+    "18:04",
+    "18:05"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 59,
+     "from": "00:01",
+     "to": "18:05",
+     "files": 91,
+     "added": 12977,
+     "removed": 1229,
+     "unpushed": 9,
+     "tech": [
+      {
+       "t": "00:01",
+       "s": "After the merge: hourly cost saves with a button, the connector is on the How page's list",
+       "f": 4,
+       "a": 5,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:36",
+       "s": "Sealed pre-check at hand-off: seal, sort, serious-defect line, measures (server)",
+       "f": 6,
+       "a": 1241,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:40",
+       "s": "Cost per piece of work kept, and cost to the receiver",
+       "f": 12,
+       "a": 587,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "00:45",
+       "s": "Sealed pre-check: screens, Korean strings, demo firms, pure and demo tests",
+       "f": 10,
+       "a": 481,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "01:00",
+       "s": "Repeat tuition rate and the firm exam, on firm practice",
+       "f": 18,
+       "a": 1511,
+       "r": 26,
+       "p": true
+      },
+      {
+       "t": "01:14",
+       "s": "Sealed pre-check: fixes from the independent review and the full test run",
+       "f": 10,
+       "a": 115,
+       "r": 43,
+       "p": true
+      },
+      {
+       "t": "01:17",
+       "s": "Merge branch 'w46/repeat-tuition' into w51/measure-page",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:18",
+       "s": "Merge branch 'w48/sealed-precheck' into w51/measure-page",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:28",
+       "s": "Edit-direction test and override rate per firm practice line",
+       "f": 15,
+       "a": 928,
+       "r": 37,
+       "p": true
+      },
+      {
+       "t": "01:28",
+       "s": "Chain checks: answered-already questions and cost of agreement (server)",
+       "f": 9,
+       "a": 882,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:35",
+       "s": "Chain checks: screens, Korean, demo firms, pure tests",
+       "f": 13,
+       "a": 399,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "01:37",
+       "s": "Red-team fixes to cost per piece kept and cost to the receiver",
+       "f": 6,
+       "a": 229,
+       "r": 78,
+       "p": true
+      },
+      {
+       "t": "01:47",
+       "s": "Red-team fixes: figures by task type only, per-100 beside the share, 40% rule, 30-day retention; review fixes to the chain checks",
+       "f": 13,
+       "a": 312,
+       "r": 75,
+       "p": true
+      },
+      {
+       "t": "01:53",
+       "s": "Measurement: one page for the firm's measures, by kind of work",
+       "f": 15,
+       "a": 574,
+       "r": 92,
+       "p": true
+      },
+      {
+       "t": "01:58",
+       "s": "Measures: fixes after the red-team pass (repeats, exam fit, held-back set)",
+       "f": 22,
+       "a": 637,
+       "r": 123,
+       "p": true
+      },
+      {
+       "t": "02:00",
+       "s": "Merge branch 'w47/cost-kept' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:01",
+       "s": "Merge branch 'w49/edit-direction' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:02",
+       "s": "Merge branch 'w50/chain-checks' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:21",
+       "s": "Measurement page, second pass: simpler rows one tap down, builders' fields wired, demo reseeded",
+       "f": 11,
+       "a": 260,
+       "r": 59,
+       "p": true
+      },
+      {
+       "t": "02:57",
+       "s": "Real-model trial fixes: no thinking pass and room for the answer, cut-off answers retried once, missing condition narrowed, the stop limited to amounts and recipients",
+       "f": 6,
+       "a": 161,
+       "r": 30,
+       "p": true
+      },
+      {
+       "t": "03:00",
+       "s": "Measurement page, third pass: owner mode, defaults on, bold copy",
+       "f": 24,
+       "a": 304,
+       "r": 63,
+       "p": true
+      },
+      {
+       "t": "03:07",
+       "s": "Fix four full-suite failures: SQL transaction lines, no check on work without the Scout, rail test",
+       "f": 3,
+       "a": 10,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "03:08",
+       "s": "Merge w50/chain-checks (4053125) into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:18",
+       "s": "Sweep fixes: the 30-day removal no longer refuses itself (23514), the sender's line in the app's own words",
+       "f": 9,
+       "a": 89,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "03:25",
+       "s": "Sweep fixes: Reopen carries the draft, English ad check, no silent pages",
+       "f": 12,
+       "a": 114,
+       "r": 45,
+       "p": true
+      },
+      {
+       "t": "03:31",
+       "s": "Measures: fixes after the real-model trial and the end-to-end sweep",
+       "f": 13,
+       "a": 220,
+       "r": 55,
+       "p": true
+      },
+      {
+       "t": "03:32",
+       "s": "How page: the function map, four layers the way work moves through a firm",
+       "f": 4,
+       "a": 163,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "03:33",
+       "s": "Merge w50/chain-checks (a3716db) into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:33",
+       "s": "Merge w49/edit-direction (7db26f4) into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:40",
+       "s": "Measurement: the exam page reads notFinished, so an unfinished sitting never replaces the last score",
+       "f": 2,
+       "a": 4,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "04:11",
+       "s": "Stock page: hook moved above the loading return, so the page no longer blanks when the list arrives",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "04:16",
+       "s": "Firm exam: a sitting from the page finishes with a score on the real model",
+       "f": 6,
+       "a": 135,
+       "r": 71,
+       "p": true
+      },
+      {
+       "t": "04:21",
+       "s": "Sealed pre-check: read the ad's own text, decide a wrong amount in code; question rows under 5 people send no count",
+       "f": 5,
+       "a": 79,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "04:26",
+       "s": "Second sweep: Stock no longer blanks the app, a page guard, owner-mode routes need three reviewers",
+       "f": 15,
+       "a": 87,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "04:26",
+       "s": "Merge commit '19b6e0f' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:28",
+       "s": "Merge commit 'c8f2479' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:44",
+       "s": "A reply that declines is not submitted as the work; a held team row sends no counts",
+       "f": 10,
+       "a": 50,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "04:46",
+       "s": "Firm exam: the second try of a lost question has no timer",
+       "f": 1,
+       "a": 17,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "05:13",
+       "s": "Merge commit '75b1bbf' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "05:16",
+       "s": "Firm exam: each question asked three times, majority counts, score carries its re-run margin",
+       "f": 8,
+       "a": 130,
+       "r": 38,
+       "p": true
+      },
+      {
+       "t": "05:27",
+       "s": "Submit sends the last reply that carried work; Korean Reopen, client texts, the ad box, owner-mode teams",
+       "f": 7,
+       "a": 70,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "05:28",
+       "s": "Merge commit 'c286f16' into w52/measure-ui",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "05:38",
+       "s": "Exam tile: the margin of a sitting, a change only when the server calls it one",
+       "f": 3,
+       "a": 10,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "06:17",
+       "s": "Fourth sweep: a promise keeps the ad check, the mark never shows, the reviewer sees an overridden stop",
+       "f": 11,
+       "a": 65,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "06:25",
+       "s": "Ad rules: one table of claim kinds for both languages; a must-fix claim holds at Submit",
+       "f": 6,
+       "a": 97,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "06:54",
+       "s": "Typed-name rule: do not name the firm's documents to a firm that has none",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "07:31",
+       "s": "Fifth sweep: the claim hold stands, names every word, and is for client-facing pieces only",
+       "f": 9,
+       "a": 55,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "13:59",
+       "s": "Supervisor line: adds how many reviewed pieces were approved first time",
+       "f": 2,
+       "a": 22,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "13:59",
+       "s": "Merge w52/measure-ui: the second set of measures, the stop at Submit, owner mode, the function map",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:00",
+       "s": "How page: the second set of measures is marked live",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "14:02",
+       "s": "Firm practice: who taught each line, and which kinds of work rest on one person (admin only)",
+       "f": 8,
+       "a": 195,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "15:49",
+       "s": "Landing page: firms over 1,000 are pointed to an enterprise contact",
+       "f": 2,
+       "a": 2,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "16:09",
+       "s": "Landing page sells a service, and an Inquire page sends one email",
+       "f": 13,
+       "a": 446,
+       "r": 81,
+       "p": false
+      },
+      {
+       "t": "16:41",
+       "s": "Self-serve: a small office signs up alone on a 14-day capped trial",
+       "f": 20,
+       "a": 1058,
+       "r": 17,
+       "p": false
+      },
+      {
+       "t": "17:27",
+       "s": "Large PDFs: read in the browser, only the text is sent",
+       "f": 198,
+       "a": 978,
+       "r": 41,
+       "p": false
+      },
+      {
+       "t": "17:45",
+       "s": "Phone intake: one big button for screenshots, photos and PDFs into client notes",
+       "f": 14,
+       "a": 199,
+       "r": 32,
+       "p": false
+      },
+      {
+       "t": "17:50",
+       "s": "Phone intake: notes save to the picked client; scan line and wording in the ask",
+       "f": 4,
+       "a": 52,
+       "r": 20,
+       "p": false
+      },
+      {
+       "t": "18:04",
+       "s": "Merge w58/phone-intake: service landing, Inquire, self-serve trial, large PDFs, phone intake",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "18:05",
+       "s": "Merge w54/knowhow-origin: who taught a firm practice line, key-person view",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "16:06",
+     "to": "18:04",
+     "files": 13,
+     "added": 699,
+     "removed": 25,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "16:06",
+       "s": "Parent login, parent email on students, private own questions",
+       "f": 11,
+       "a": 624,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "18:04",
+       "s": "Fix saving questions in the Question Bank; parent page loading message",
+       "f": 3,
+       "a": 75,
+       "r": 10,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 5,
+     "from": "01:55",
+     "to": "16:04",
+     "files": 5,
+     "types": [
+      [
+       ".jpg",
+       3
+      ],
+      [
+       ".json",
+       1
+      ],
       [
        ".md",
        1
