@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-27 00:00",
+ "generated": "2026-12-27 22:13",
  "days": [
   {
    "date": "2026-08-07",
@@ -53667,7 +53667,7 @@ window.REPORT = {
     "removed": 1254,
     "first": "00:01",
     "last": "18:05",
-    "unpushed": 9
+    "unpushed": 0
    },
    "effort": {
     "minutes": 816,
@@ -53759,7 +53759,7 @@ window.REPORT = {
      "files": 91,
      "added": 12977,
      "removed": 1229,
-     "unpushed": 9,
+     "unpushed": 0,
      "tech": [
       {
        "t": "00:01",
@@ -54167,7 +54167,7 @@ window.REPORT = {
        "f": 8,
        "a": 195,
        "r": 8,
-       "p": false
+       "p": true
       },
       {
        "t": "15:49",
@@ -54175,7 +54175,7 @@ window.REPORT = {
        "f": 2,
        "a": 2,
        "r": 1,
-       "p": false
+       "p": true
       },
       {
        "t": "16:09",
@@ -54183,7 +54183,7 @@ window.REPORT = {
        "f": 13,
        "a": 446,
        "r": 81,
-       "p": false
+       "p": true
       },
       {
        "t": "16:41",
@@ -54191,7 +54191,7 @@ window.REPORT = {
        "f": 20,
        "a": 1058,
        "r": 17,
-       "p": false
+       "p": true
       },
       {
        "t": "17:27",
@@ -54199,7 +54199,7 @@ window.REPORT = {
        "f": 198,
        "a": 978,
        "r": 41,
-       "p": false
+       "p": true
       },
       {
        "t": "17:45",
@@ -54207,7 +54207,7 @@ window.REPORT = {
        "f": 14,
        "a": 199,
        "r": 32,
-       "p": false
+       "p": true
       },
       {
        "t": "17:50",
@@ -54215,7 +54215,7 @@ window.REPORT = {
        "f": 4,
        "a": 52,
        "r": 20,
-       "p": false
+       "p": true
       },
       {
        "t": "18:04",
@@ -54223,7 +54223,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "18:05",
@@ -54231,7 +54231,7 @@ window.REPORT = {
        "f": 0,
        "a": 0,
        "r": 0,
-       "p": false
+       "p": true
       }
      ]
     },
@@ -54292,6 +54292,87 @@ window.REPORT = {
        ".md",
        1
       ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "일요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 2,
+    "projects": 2,
+    "files": 11,
+    "file_work_dirs": 0,
+    "added": 1347,
+    "removed": 4,
+    "first": "00:10",
+    "last": "01:45",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 155,
+    "hours": 2.6,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
+   },
+   "times": [
+    "00:10",
+    "01:45"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "seneca_work",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "00:10",
+     "to": "00:10",
+     "files": 1,
+     "added": 2,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:10",
+       "s": "Test: a person's file is limited at 10 MB, as the new size rule sets",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "01:45",
+     "to": "01:45",
+     "files": 10,
+     "added": 1345,
+     "removed": 3,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:45",
+       "s": "Follow-up work from missed questions, run by Zipper (off until ZIPPER_AGENT_URL is set)",
+       "f": 10,
+       "a": 1345,
+       "r": 3,
+       "p": true
+      }
      ]
     }
    ]
