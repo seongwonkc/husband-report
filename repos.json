@@ -310,6 +310,306 @@
     "RideRelay": {
       "ko": "라이드릴레이",
       "note": "택시 앱 여러 개를 한 번에 (안드로이드 실험작)"
+    },
+    "zipper": {
+      "ko": "지퍼",
+      "note": "학습 공백을 메워 주는 수업 도구"
+    },
+    "nakseo": {
+      "ko": "낙서",
+      "note": "강의 필기 앱"
+    },
+    "seneca_work": {
+      "ko": "세네카 회사용",
+      "note": "회사에서 쓰는 AI 비서"
+    },
+    "mock_interview": {
+      "ko": "모의 면접",
+      "note": ""
+    },
+    "maro_interview": {
+      "ko": "마로 면접",
+      "note": ""
+    },
+    "naite": {
+      "ko": "나이테",
+      "note": "아이 성장 기록"
+    },
+    "forge-shorts": {
+      "ko": "포지 짧은 영상",
+      "note": ""
+    },
+    "research_notes": {
+      "ko": "연구 노트",
+      "note": ""
+    },
+    "vindica-game-studio": {
+      "ko": "교육용 게임",
+      "note": ""
+    },
+    "seneca_engine": {
+      "ko": "세네카 엔진",
+      "note": ""
+    },
+    "seneca_lookback": {
+      "ko": "세네카 복습 도구",
+      "note": ""
+    },
+    "crucible_quiz": {
+      "ko": "문학 퀴즈",
+      "note": ""
+    },
+    "laptop_lessons": {
+      "ko": "노트북 수업",
+      "note": ""
+    },
+    "letter_hunters": {
+      "ko": "글자 사냥꾼",
+      "note": ""
+    },
+    "hanwha-library": {
+      "ko": "보험 자료실",
+      "note": "공개 자료 정리"
+    },
+    "patrick-kim": {
+      "ko": "개인 자료 정리",
+      "note": ""
+    },
+    "seneca_competitive_review_2026-09-11": {
+      "ko": "시장 조사",
+      "note": ""
+    },
+    "_archive": {
+      "ko": "자료 보관함",
+      "note": "지난 작업 정리"
+    },
+    "violin_coach": {
+      "ko": "바이올린 연습 도구",
+      "note": ""
+    },
+    "marimba-simulator": {
+      "ko": "마림바 시뮬레이터",
+      "note": ""
+    },
+    "zipper-teacher-mock": {
+      "ko": "지퍼 교사 화면",
+      "note": ""
+    },
+    "daniellab-ssat-vocab-book": {
+      "ko": "SSAT 단어책",
+      "note": ""
+    },
+    "daniellab-ssat-upper-vocab-book": {
+      "ko": "SSAT 단어책 (상급)",
+      "note": ""
+    },
+    "AI Marketing Studio": {
+      "ko": "홍보 작업실",
+      "note": ""
+    },
+    "Daniel Lab - SSAT Middle Level Diagnostic": {
+      "ko": "SSAT 진단 시험",
+      "note": ""
+    },
+    "Daniel Lab - Upper Level SSAT Verbal and Essay": {
+      "ko": "SSAT 언어·에세이",
+      "note": ""
+    },
+    "Daniel Lab - Upper Level SSAT Vocabulary": {
+      "ko": "SSAT 어휘",
+      "note": ""
+    },
+    "_audit_w18_cdbeca5_1797603593554": {
+      "ko": "제품 점검 자료",
+      "note": ""
+    },
+    "cf-frontdoor": {
+      "ko": "사이트 연결 작업",
+      "note": ""
+    },
+    "classin-materials": {
+      "ko": "온라인 수업 자료",
+      "note": ""
+    },
+    "ella-factory": {
+      "ko": "학습 블로그",
+      "note": ""
+    },
+    "gleanway": {
+      "ko": "글린웨이",
+      "note": ""
+    },
+    "happiness-engineered": {
+      "ko": "광고 이야기 책",
+      "note": ""
+    },
+    "herbartkita": {
+      "ko": "출판사 사이트",
+      "note": ""
+    },
+    "invasivorism-book": {
+      "ko": "요리책 사이트",
+      "note": ""
+    },
+    "jellyfix": {
+      "ko": "해파리 게임",
+      "note": ""
+    },
+    "jeonju-hanok-cc": {
+      "ko": "한옥 자료",
+      "note": ""
+    },
+    "limits-integration-evidence": {
+      "ko": "극한 단원 점검 자료",
+      "note": ""
+    },
+    "meeting-research-nov24": {
+      "ko": "회의 준비 자료",
+      "note": ""
+    },
+    "mercer-boston": {
+      "ko": "보스턴 자료",
+      "note": ""
+    },
+    "readlands": {
+      "ko": "읽기 자료",
+      "note": ""
+    },
+    "rejoin": {
+      "ko": "리조인",
+      "note": ""
+    },
+    "tropica-eats": {
+      "ko": "트로피카 이츠",
+      "note": ""
+    },
+    "usagi-pet": {
+      "ko": "우사기 펫",
+      "note": ""
+    },
+    "worksheet-recovery-evidence": {
+      "ko": "학습지 점검 자료",
+      "note": ""
+    },
+    "tg_books": {
+      "ko": "교재 자료",
+      "note": ""
+    },
+    "zipper-data-validation-20261019": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "zipper-math-data-study-20261020": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "seneca-goal-ranking-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-assessment-experiment-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-external-ranking-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-diagnostic-benchmark-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-personalization-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "zipper-context-benchmark-20261020": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "seneca-ranking-v2-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-historical-interpretation-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-hidden-weakness-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "zipper-intervention-study-20261020": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "seneca-transition-ranking-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-data-scout-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-ranking-design-20261020": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-ny-expansion-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-repair-evidence-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-map-ranking-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-assignment-mvp-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-mvp-loop-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-unlock-trials-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "zipper-curriculum-release-notes": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "seneca-teaching-run-20261030": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "seneca-local-engine-20261021": {
+      "ko": "세네카 연구 자료",
+      "note": ""
+    },
+    "zipper-ela-materials": {
+      "ko": "지퍼 연구 자료",
+      "note": ""
+    },
+    "reports_tg_mt2": {
+      "ko": "학생 리포트",
+      "note": ""
+    },
+    "reports_tg_mt6": {
+      "ko": "학생 리포트",
+      "note": ""
+    },
+    "reports_tg_mt10": {
+      "ko": "학생 리포트",
+      "note": ""
+    },
+    "reports_tg_mt11": {
+      "ko": "학생 리포트",
+      "note": ""
     }
   }
 }

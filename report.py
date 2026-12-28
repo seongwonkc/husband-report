@@ -267,6 +267,7 @@ def cmd_collect(argv):
     names = cfg.get("names", {})
 
     groups = {}   # key -> {slug, paths[], commits{키: commit}}
+    logged = set()  # 워크트리는 브랜치를 전부 공유하므로 저장소마다 log 는 한 번이면 됩니다
     for path in find_repos(SCAN_ROOT):
         if os.path.abspath(path) == ROOT:
             continue
@@ -275,6 +276,10 @@ def cmd_collect(argv):
             continue
         g = groups.setdefault(key, {"slug": slug, "paths": [], "commits": {}})
         g["paths"].append(os.path.relpath(path, SCAN_ROOT).replace("\\", "/"))
+        common = git(path, "rev-parse", "--path-format=absolute", "--git-common-dir").strip().lower()
+        if common and common in logged:
+            continue
+        logged.add(common)
         for c in collect_repo(path, day):
             # 같은 작업이 여러 브랜치에 올라가 있으면 SHA 는 다르지만 내용은 같습니다
             # (예: daniellabsat 의 main / demo). 제목+시각으로 한 번 더 묶습니다.
@@ -392,6 +397,7 @@ def estimate_effort(iso_times):
         prev = t
     total += (prev - start).total_seconds() / 60 + LEAD_IN
 
+    total = min(total, 24 * 60)   # 시차가 있는 곳에서 일한 날은 하루가 24시간을 넘게 잡힙니다
     hours = total / 60
     for cutoff, lvl, name, blurb in EFFORT_LEVELS:
         if hours < cutoff:
@@ -509,7 +515,7 @@ def cmd_build(argv):
           + (f"  ({days[0]['date']} ~ {days[-1]['date']})" if days else ""))
     if missing:
         print(f"⚠ 한국어 설명이 아직 없는 항목 {len(missing)}개:")
-        for m in missing[:15]:
+        for m in missing:
             print(f"    {m}")
     return out
 

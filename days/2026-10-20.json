@@ -1,0 +1,72 @@
+{
+  "headline": "아침 9시부터 자정 가까이까지. 시험 연습을 중간에 나갔다 와도 이어지게 고치고, 보충 학습을 고르는 방법을 여러 갈래로 실험했어요.",
+  "note": "실험 폴더가 유난히 많이 생긴 날이에요.",
+  "projects": {
+    "ocean_vector": {
+      "summary": "실제로 써 본 사람이 알려 준 문제들을 고쳤어요. 한 문제를 풀고 나갔다가 돌아오면 저장된 게 없어 처음부터 다시 하게 되던 것을, 서버에 저장된 곳에서 이어지게 했어요.\n\n지문과 출처, 메모가 화면에서 뭉개져 보이던 것도 바로잡았어요.",
+      "bullets": [
+        "모의시험 이어 풀기",
+        "지문과 출처 줄 분리",
+        "메모와 문단 표시 오류 수정"
+      ]
+    },
+    "zipper": {
+      "summary": "비교에 쓸 모델을 정확히 고정하고, 어떤 개입이 어떤 결과를 냈는지 기록을 남기게 했어요."
+    },
+    "seneca_ai": {
+      "summary": "보충 학습을 고르는 AI 방식과 직접 만든 규칙을 비교했고, 방식을 갈아 끼울 수 있게 했어요."
+    },
+    "seneca_wiki": {
+      "summary": "수학 실수에 관한 데이터 추천과, 다음에 만들 것을 정리한 한국어 안내를 올렸어요."
+    },
+    "daniellabsat": {
+      "summary": "문제에서 단어가 두 번 겹쳐 보이는 오류를 자동 검사가 놓치던 것을 고쳤어요. 보기 길이를 따지는 검사가 멀쩡한 문제를 잘못 거르던 것도 손봤고요."
+    },
+    "zipper-math-data-study-20261020": {
+      "summary": "수학 학습 데이터를 조사한 자료를 정리했어요."
+    },
+    "seneca-goal-ranking-20261020": {
+      "summary": "목표에 맞춰 순서를 정하는 실험 자료를 만들었어요."
+    },
+    "seneca-assessment-experiment-20261020": {
+      "summary": "평가 방식을 시험한 자료를 정리했어요."
+    },
+    "seneca-external-ranking-20261020": {
+      "summary": "바깥 자료를 이용한 순위 실험 파일을 작업했어요."
+    },
+    "seneca-diagnostic-benchmark-20261020": {
+      "summary": "진단 정확도를 견줘 보는 자료를 만들었어요."
+    },
+    "seneca-personalization-20261020": {
+      "summary": "맞춤 학습 실험 자료를 정리했어요."
+    },
+    "zipper-context-benchmark-20261020": {
+      "summary": "앞뒤 맥락을 반영하는 방식을 견주는 자료를 만들었어요."
+    },
+    "seneca-ranking-v2-20261020": {
+      "summary": "순위 방식의 두 번째 시도 파일을 작업했어요."
+    },
+    "seneca-historical-interpretation-20261020": {
+      "summary": "지난 기록을 어떻게 해석할지에 관한 실험 자료를 정리했어요."
+    },
+    "seneca-hidden-weakness-20261020": {
+      "summary": "겉으로 안 드러나는 약점을 찾는 실험 자료를 정리했어요."
+    },
+    "zipper-intervention-study-20261020": {
+      "summary": "어떤 도움이 효과 있는지 살펴본 자료를 정리했어요."
+    },
+    "seneca-transition-ranking-20261020": {
+      "summary": "다음 단계로 넘어가는 순서에 관한 실험 파일을 작업했어요."
+    },
+    "seneca-data-scout-20261020": {
+      "summary": "쓸 만한 데이터를 찾아 모은 자료를 정리했어요."
+    },
+    "seneca-ranking-design-20261020": {
+      "summary": "순위 방식 설계 자료를 정리했어요."
+    },
+    "seneca_marketing_x": {
+      "summary": "홍보 자료 문서를 정리했어요."
+    }
+  },
+  "date": "2026-10-20"
+}

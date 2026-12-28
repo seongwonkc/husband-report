@@ -168,6 +168,33 @@
   }
   .stat b{color:var(--pink-deep); font-family:"Jua",sans-serif; font-size:14px}
 
+  /* ── 시간을 다른 걸로 바꿔 보기 ─────────────── */
+  .fun{
+    background:var(--card); border:2px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:18px 21px; margin-bottom:13px;
+  }
+  .fun h2{margin:0 0 8px; font-family:"Jua",sans-serif; font-weight:400; font-size:17.5px; color:var(--ink)}
+  .fun p{margin:0; font-size:15px; color:var(--ink2)}
+  .fun p b{color:var(--pink-deep)}
+  .fun .small{font-size:12.5px; color:var(--muted); margin-top:7px}
+  .road{position:relative; height:100px; margin:4px 40px 0; border-bottom:4px dotted var(--pink)}
+  .walker{
+    position:absolute; bottom:-3px; width:96px; height:96px; margin-left:-48px;
+    background:url(img/walk.png) 0 0; image-rendering:pixelated;
+    animation:walk .9s steps(8) infinite;
+  }
+  @keyframes walk{to{background-position:-768px 0}}
+  @media (prefers-reduced-motion:reduce){ .walker{animation:none} }
+  .ends{display:flex; justify-content:space-between; font-size:12.5px; color:var(--ink2); margin:7px 0 12px}
+  .made{display:flex; align-items:center; gap:16px}
+  .made img{width:84px; height:84px; flex:0 0 auto}
+  .swap{
+    margin-top:12px; min-height:44px; padding:0 18px; border-radius:999px; cursor:pointer;
+    border:2px solid var(--line); background:var(--pink-soft); color:var(--ink);
+    font-family:"Jua",sans-serif; font-size:14px;
+  }
+  .swap:hover{border-color:var(--pink)}
+
   /* ── 프로젝트 카드 ──────────────────────── */
   .sec{
     margin:28px 0 12px; text-align:center; font-family:"Jua",sans-serif;
@@ -357,6 +384,62 @@
     return '<div class="stats">' + out.join("") + '</div>';
   }
 
+  /* ── 시간을 다른 걸로 바꿔 보기 ──
+     걷기는 시속 4km, 거리는 도시 사이 직선거리입니다. 바다도 그냥 걸어서 건넙니다. */
+  var KMH = 4;
+  var ROUTE = [["서울",37.57,126.98],["대전",36.35,127.38],["대구",35.87,128.60],["부산",35.18,129.08],
+    ["후쿠오카",33.59,130.40],["히로시마",34.39,132.46],["오사카",34.69,135.50],["도쿄",35.68,139.69],
+    ["센다이",38.27,140.87],["삿포로",43.06,141.35],["캄차카",53.02,158.65],["앵커리지",61.22,-149.90],
+    ["밴쿠버",49.28,-123.12],["샌프란시스코",37.77,-122.42],["라스베이거스",36.17,-115.14],
+    ["뉴욕",40.71,-74.01],["런던",51.51,-0.13],["파리",48.86,2.35],["로마",41.90,12.50]];
+  // 서울역에서 직선거리로 가까운 순서
+  var NEARBY = [["경복궁",37.5796,126.9770],["여의도 한강공원",37.5284,126.9327],["강남역",37.4979,127.0276],
+    ["롯데월드타워",37.5126,127.1025],["남한산성",37.4787,127.1812],["수원화성",37.2870,127.0119],["에버랜드",37.2940,127.2026],
+    ["남이섬",37.7914,127.5255],["춘천",37.8813,127.7300],["천안",36.8151,127.1139],["속초",38.2070,128.5918]];
+  // [그림, 이름, 하나에 걸리는 시간(어림), 세는 말, 설명]
+  var MADE = [["scarf","손뜨개 목도리",12,"장","12시간"],["bear","손바느질 곰인형",8,"마리","8시간"],
+    ["cake","딸기 생크림 케이크",2,"판","2시간"],["gimbap","김밥",1/6,"줄","10분"],
+    ["crane","종이학",1/30,"마리","2분"],["snowman","눈사람",.5,"개","30분"],["ramen","컵라면",.05,"개","3분"]];
+  var swap = 0;
+
+  function km(a, b){
+    var r = Math.PI / 180, dy = (b[1] - a[1]) * r, dx = (b[2] - a[2]) * r;
+    var q = Math.pow(Math.sin(dy / 2), 2) + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.pow(Math.sin(dx / 2), 2);
+    return 12742 * Math.asin(Math.sqrt(q));
+  }
+  function n(x){ return Math.round(x).toLocaleString("ko-KR"); }
+  function few(x){ return x < 10 ? Math.round(x * 10) / 10 : n(x); }
+  function hoursUntil(i){
+    return DATA.slice(0, i + 1).reduce(function(t, d){ return t + (d.effort ? d.effort.hours : 0); }, 0);
+  }
+
+  function walkCard(today, total){
+    var left = total * KMH, i = 0, leg = km(ROUTE[0], ROUTE[1]);
+    while(left >= leg && i < ROUTE.length - 2){ left -= leg; i++; leg = km(ROUTE[i], ROUTE[i + 1]); }
+    var arrived = left >= leg, near = "";
+    NEARBY.forEach(function(p){ if(km(["서울역",37.5547,126.9707], p) <= today * KMH) near = p[0]; });
+    return '<section class="fun"><h2>일하는 대신 걸었다면</h2>' +
+      '<p>오늘은 <b>' + n(today * KMH) + 'km</b>를 걸었어요.' +
+      (near ? ' 서울역에서 출발하면 <b>' + near + '</b>까지 가고도 남아요.' : '') + '</p>' +
+      '<div class="road" aria-hidden="true"><i class="walker" style="left:' +
+        Math.min(100, left / leg * 100).toFixed(1) + '%"></i></div>' +
+      '<div class="ends"><span>' + ROUTE[i][0] + '</span><span>' + ROUTE[i + 1][0] + '</span></div>' +
+      '<p>' + shortDate(DATA[0].date) + '에 서울을 떠나 지금까지 ' + n(total * KMH) + 'km. ' +
+      (arrived ? '드디어 <b>' + ROUTE[i + 1][0] + '</b>에 도착했어요!'
+               : '<b>' + ROUTE[i][0] + '</b>에서 <b>' + ROUTE[i + 1][0] + '</b>까지 ' + n(leg - left) + 'km 남았어요.') + '</p>' +
+      '<p class="small">한 시간에 4km씩, 지도 위 직선으로 걸었어요. 바다는 물 위로 걸었고요.</p></section>';
+  }
+
+  function madeCard(today, total){
+    var m = MADE[(idx + swap) % MADE.length], c = today / m[2];
+    return '<section class="fun" id="made"><h2>그 시간에 이걸 만들었다면</h2><div class="made">' +
+      '<img class="px" src="img/' + m[0] + '.png" alt=""><div>' +
+      '<p>' + m[1] + ' <b>' + few(c) + m[3] + '</b>' +
+      (c < 1 ? '만큼' : '') + ' 만들었을 시간이에요.</p>' +
+      '<p class="small">하나에 ' + m[4] + '쯤 잡았어요. 지금까지 모으면 ' + few(total / m[2]) + m[3] + '.</p>' +
+      '</div></div><button class="swap" type="button">다른 걸로 바꿔 보기</button></section>';
+  }
+
   function projectCard(p){
     var h = '<article class="proj">';
     h += '<h2>' + esc(p.ko) +
@@ -433,6 +516,8 @@
     h += statChips(d.stats);
     h += '</section>';
 
+    var total = hoursUntil(idx);
+    h += '<div class="sec">오늘 일한 시간으로</div>' + walkCard(e.hours, total) + madeCard(e.hours, total);
     h += '<div class="sec">오늘 손댄 것들</div>';
     h += d.projects.map(projectCard).join("");
     main.innerHTML = h;
@@ -467,6 +552,12 @@
   document.addEventListener("keydown", function(e){
     if(e.key === "ArrowLeft")  show(idx - 1, true);
     if(e.key === "ArrowRight") show(idx + 1, true);
+  });
+  main.addEventListener("click", function(ev){
+    if(!ev.target.classList.contains("swap")) return;
+    swap++;
+    document.getElementById("made").outerHTML = madeCard(DATA[idx].effort.hours, hoursUntil(idx));
+    main.querySelector(".swap").focus();
   });
   window.addEventListener("hashchange", function(){ show(fromHash(), false); });
 

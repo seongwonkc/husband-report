@@ -1,0 +1,9 @@
+{
+  "headline": "자정 넘어 00시 13분부터 1시 40분까지. SAT 사이트를 새 서버로 옮길 자료를 손보고, 안전장치도 더 단단하게 했어요.",
+  "projects": {
+    "ocean_vector": { "summary": "SAT 학습 사이트의 안전장치를 더 단단하게 했어요." },
+    "reports": { "summary": "학생 리포트 자료를 정리했어요." },
+    "cf-migration-forge": { "summary": "SAT 사이트를 새 서버로 옮기기 위한 자료를 손봤어요." }
+  },
+  "date": "2026-12-03"
+}

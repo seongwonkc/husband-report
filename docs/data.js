@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-27 22:13",
+ "generated": "2026-12-28 17:20",
  "days": [
   {
    "date": "2026-08-07",
@@ -14792,7 +14792,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "SAT 학원 시스템에서 바깥에 보이는 화면들의 이름을 하나로 통일했어요.",
      "bullets": [],
      "count": 1,
      "from": "22:35",
@@ -14817,7 +14817,7 @@ window.REPORT = {
      "repo": "seneca_maro",
      "ko": "세네카 학습 앱",
      "note": "인적성 · 토익스피킹 · 글쓰기",
-     "summary": "",
+     "summary": "예전 토익 말하기 녹음을 올리는 부분의 안전장치를 더 단단하게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "22:35",
@@ -14906,7 +14906,7 @@ window.REPORT = {
   {
    "date": "2026-09-10",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "자정 넘어서부터 오후 2시 넘어까지. 학습자의 기록을 안전하게 지키는 장치를 챙기고, 시험 결과를 앞뒤 맥락과 함께 읽는 기능을 실제 서비스에 내놨어요.",
    "note": "",
    "stats": {
     "commits": 36,
@@ -15049,8 +15049,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "학습자의 권리와 관련된 기록이 사라지지 않도록, 잠가 둔 백업이 자동으로 만들어지고 확인되게 했어요. 다른 AI 서비스와 연결할 때는 검토한 내용을 복사해 넘기는 방식을 기본으로 삼았습니다.\n\n그리고 시험 결과를 점수 하나로 뭉뚱그리지 않고, 실제로 알려진 응시 정보와 영역별 점수만 비교해서 보여 주는 기능을 검증한 뒤 실제 서비스에 내놨어요. 모르는 것을 아는 척하지 않게 하려는 거예요.",
+     "bullets": [
+      "중요한 기록의 암호화 백업 자동화",
+      "다른 AI로 넘기는 기본 방식 정리",
+      "접근 권한을 더 좁게 조임",
+      "시험 결과를 맥락과 함께 읽는 기능 출시"
+     ],
      "count": 31,
      "from": "00:03",
      "to": "13:51",
@@ -15314,7 +15319,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "여러 앱이 함께 쓰는 부품에 시험 결과의 맥락을 담고 정해진 범위 안에서 조회하는 기능을 넣었어요.",
      "bullets": [],
      "count": 3,
      "from": "01:07",
@@ -15355,7 +15360,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "이번에 내놓은 기능과 그 바탕이 되는 내용을 한국어와 영어로 정리해 기록해 뒀어요.",
      "bullets": [],
      "count": 2,
      "from": "14:16",
@@ -15388,7 +15393,7 @@ window.REPORT = {
      "repo": "suneung_corpus",
      "ko": "수능 기출 자료",
      "note": "",
-     "summary": "",
+     "summary": "수능 기출 자료를 정리했어요.",
      "bullets": [],
      "count": 42,
      "from": "13:57",
@@ -15410,7 +15415,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 자료를 만지고 정리했어요.",
      "bullets": [],
      "count": 36,
      "from": "10:07",
@@ -15440,7 +15445,7 @@ window.REPORT = {
   {
    "date": "2026-09-11",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "자정 넘어서부터 밤 10시 반까지. 학습 기록을 교육 업계에서 널리 쓰는 형식으로도 주고받을 수 있는지 시험해 봤어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -15477,7 +15482,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "학습 기록을 업계에서 널리 쓰는 형식의 저장소로 보낼 수 있는 선택 기능을 넣었어요. 정해 둔 규칙을 통과한 것만 나가게 했습니다.",
      "bullets": [],
      "count": 1,
      "from": "01:14",
@@ -15502,7 +15507,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진짜 학생 기록이 아닌 연습용 가짜 자료로, 그 방식이 잘 돌아가는지 실험해 봤어요.",
      "bullets": [],
      "count": 1,
      "from": "01:15",
@@ -15525,9 +15530,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca_competitive_review_2026-09-11",
-     "ko": "seneca_competitive_review_2026-09-11",
+     "ko": "시장 조사",
      "note": "",
-     "summary": "",
+     "summary": "비슷한 서비스들을 살펴본 검토 문서를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "00:30",
@@ -15545,7 +15550,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 2,
      "from": "22:29",
@@ -15561,9 +15566,249 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-09-12",
+   "weekday": "토요일",
+   "headline": "오후 3시 35분부터 3시 48분까지. 회사 홈페이지가 검색에 잘 잡히도록 길 안내를 붙였어요.",
+   "note": "",
+   "stats": {
+    "commits": 2,
+    "projects": 1,
+    "files": 5,
+    "file_work_dirs": 0,
+    "added": 134,
+    "removed": 0,
+    "first": "15:35",
+    "last": "15:48",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 73,
+    "hours": 1.2,
+    "level": 1,
+    "name": "살짝",
+    "blurb": "짬짬이 조금",
+    "sessions": 1
+   },
+   "times": [
+    "15:35",
+    "15:48"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "회사 홈페이지는 열려 있었지만, 검색 엔진에게 어떤 페이지가 있는지 알려 주는 안내가 없었고 밖에서 들어오는 길도 없었어요. 그 안내 파일을 만들어 검색에서 찾아올 수 있게 손봤어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "15:35",
+     "to": "15:48",
+     "files": 5,
+     "added": 134,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "15:35",
+       "s": "Make the public site discoverable: robots.txt + sitemap.xml",
+       "f": 5,
+       "a": 134,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:48",
+       "s": "Merge pull request #16 from vindicainc/chore/seo-indexability",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "weekday": "일요일",
+   "headline": "오후 3시 33분부터 밤 11시 58분까지. 사업 전략 문서를 한글판까지 정리하고, 한 교육 단체의 홈페이지를 만들었어요.",
+   "note": "",
+   "stats": {
+    "commits": 4,
+    "projects": 4,
+    "files": 67,
+    "file_work_dirs": 1,
+    "added": 3093,
+    "removed": 66,
+    "first": "15:33",
+    "last": "23:58",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 212,
+    "hours": 3.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "15:33",
+    "16:03",
+    "16:30",
+    "16:47",
+    "16:47",
+    "16:49",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:53",
+    "16:54",
+    "16:54",
+    "16:54",
+    "16:54",
+    "17:03",
+    "17:05",
+    "23:58"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "사업 전략과 서비스 구조를 담은 문서를 최신 내용으로 다시 정리하고, 한글로 읽을 수 있는 짝 문서도 붙였어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "15:33",
+     "to": "16:03",
+     "files": 14,
+     "added": 506,
+     "removed": 12,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "15:33",
+       "s": "compile updated business strategy and architecture",
+       "f": 12,
+       "a": 356,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "16:03",
+       "s": "add Korean strategy and architecture companions",
+       "f": 6,
+       "a": 150,
+       "r": 2,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_maro",
+     "ko": "세네카 학습 앱",
+     "note": "인적성 · 토익스피킹 · 글쓰기",
+     "summary": "인적성 첫 화면에서 다른 서비스로 가는 안내가 얇은 띠라서 묻히고 있었어요. 화면 끝의 큰 상자 두 개로 바꾸고, 본문 글씨도 읽기 편하게 키웠어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "17:05",
+     "to": "17:05",
+     "files": 3,
+     "added": 170,
+     "removed": 54,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:05",
+       "s": "feat(aptitude): 랜딩 교차 배너를 끝의 큰 상자 두 개로 + 본문 가독성 상향 (성원 지시 260913)",
+       "f": 3,
+       "a": 170,
+       "r": 54,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "herbartkita",
+     "ko": "출판사 사이트",
+     "note": "",
+     "summary": "한 교육 단체의 홈페이지를 만들었어요. 첫 화면, 글 싣는 곳, 인턴 안내, 소개 페이지를 갖췄어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "23:58",
+     "to": "23:58",
+     "files": 12,
+     "added": 2417,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "23:58",
+       "s": "Herbart Kita website: home, publish, internships, about",
+       "f": 17,
+       "a": 2417,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "자료 보관함에 그림과 문서를 정리해 넣었어요.",
+     "bullets": [],
+     "count": 38,
+     "from": "16:30",
+     "to": "17:03",
+     "files": 38,
+     "types": [
+      [
+       ".png",
+       34
+      ],
+      [
+       ".md",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-09-14",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "자정 넘어서부터 밤 9시 반까지. 출판사 사이트에 책 소개 페이지를 만들고, 세네카를 열 장으로 설명하는 발표 자료를 공개했어요.",
    "note": "",
    "stats": {
     "commits": 8,
@@ -15601,10 +15846,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "herbartkita",
-     "ko": "herbartkita",
+     "ko": "출판사 사이트",
      "note": "",
-     "summary": "",
-     "bullets": [],
+     "summary": "출판사 사이트에 도서 목록과 책 소개 페이지를 만들었어요. 작가별로 책을 묶고 표지를 보여 주며, 만든 사람들 소개와 사업자 정보, 문의 안내와 인턴 모집 내용도 채웠습니다.",
+     "bullets": [
+      "작가별 도서 목록과 책 페이지",
+      "만든 사람들 소개와 사업자 정보",
+      "문의 안내와 인턴 모집 안내",
+      "출판 안내 내용 게시"
+     ],
      "count": 5,
      "from": "00:23",
      "to": "21:26",
@@ -15660,7 +15910,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "세네카를 소개하는 열 장짜리 발표 자료를 따로 만들어 사이트에 올렸어요.",
      "bullets": [],
      "count": 3,
      "from": "00:13",
@@ -15701,7 +15951,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 3,
      "from": "20:22",
@@ -15719,7 +15969,7 @@ window.REPORT = {
   {
    "date": "2026-09-15",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "오전 9시 40분부터 저녁 8시까지. 세네카를 소개하는 영상을 사이트에 올렸어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -15762,7 +16012,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "세네카를 소개하는 제품 영상을 공개했어요.",
      "bullets": [],
      "count": 2,
      "from": "09:41",
@@ -15795,7 +16045,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 자료를 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "19:50",
@@ -15821,7 +16071,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 자료를 만지고 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "19:56",
@@ -15849,9 +16099,455 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-09-16",
+   "weekday": "수요일",
+   "headline": "새벽 2시 18분부터 밤 11시 19분까지. 아이 학습 서비스의 로그인과 기록 보호를 다지고, 본체의 한글 연결 화면을 내놓았어요.",
+   "note": "",
+   "stats": {
+    "commits": 13,
+    "projects": 6,
+    "files": 139,
+    "file_work_dirs": 2,
+    "added": 9938,
+    "removed": 1679,
+    "first": "02:18",
+    "last": "23:19",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 412,
+    "hours": 6.9,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
+   },
+   "times": [
+    "02:18",
+    "02:19",
+    "02:21",
+    "02:21",
+    "02:32",
+    "02:32",
+    "02:33",
+    "02:45",
+    "02:48",
+    "02:50",
+    "02:50",
+    "02:50",
+    "02:50",
+    "02:51",
+    "02:59",
+    "03:00",
+    "03:00",
+    "03:00",
+    "03:01",
+    "03:04",
+    "03:05",
+    "03:06",
+    "03:12",
+    "03:12",
+    "03:16",
+    "03:16",
+    "03:20",
+    "03:20",
+    "03:20",
+    "03:21",
+    "03:21",
+    "03:25",
+    "03:25",
+    "03:49",
+    "03:51",
+    "04:19",
+    "04:19",
+    "04:19",
+    "04:26",
+    "04:27",
+    "14:48",
+    "14:49",
+    "14:51",
+    "15:00",
+    "15:01",
+    "21:49",
+    "21:51",
+    "21:51",
+    "21:54",
+    "22:49",
+    "22:51",
+    "22:51",
+    "22:52",
+    "22:52",
+    "22:52",
+    "22:52",
+    "22:52",
+    "22:52",
+    "22:52",
+    "22:58",
+    "22:58",
+    "22:58",
+    "22:58",
+    "23:14",
+    "23:14",
+    "23:14",
+    "23:17",
+    "23:19"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "naite",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "아이 학습 서비스에 구글과 카카오 로그인을 붙이고, 로그인이 실패하면 다시 시도할 수 있게 했어요.\n\n기록은 그 보호자 본인만 다룰 수 있게 하고, 지우다가 끊겨도 이어서 지울 수 있는 구조를 만들었어요. 아이의 학습 기록을 밖으로 보내는 기능은 아직 꺼 두었어요.",
+     "bullets": [
+      "구글·카카오 로그인",
+      "본인만 볼 수 있는 기록",
+      "중간에 끊겨도 이어지는 삭제",
+      "아이 기록 내보내기는 꺼 둠"
+     ],
+     "count": 6,
+     "from": "03:25",
+     "to": "04:27",
+     "files": 41,
+     "added": 7341,
+     "removed": 1064,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "03:25",
+       "s": "feat: shared Seneca auth config, Google/Kakao login, retryable callback",
+       "f": 12,
+       "a": 464,
+       "r": 37,
+       "p": true
+      },
+      {
+       "t": "04:19",
+       "s": "build: one vinext Worker build of the full app for the existing Sites project",
+       "f": 22,
+       "a": 4285,
+       "r": 659,
+       "p": true
+      },
+      {
+       "t": "04:19",
+       "s": "feat: Seneca child-evidence boundary (delivery off), hostname plan, deployment runbook",
+       "f": 9,
+       "a": 426,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "04:19",
+       "s": "feat: ownership-checked records, atomic extraction and resumable deletion",
+       "f": 44,
+       "a": 1911,
+       "r": 361,
+       "p": true
+      },
+      {
+       "t": "04:26",
+       "s": "docs: local Worker env lives in .dev.vars (ignored); dev server is localhost-only",
+       "f": 2,
+       "a": 4,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "04:27",
+       "s": "docs: Claude build results for Codex review",
+       "f": 1,
+       "a": 251,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "다른 도구에서 본인의 학습 요약을 읽으려 할 때 계속 거절되던 연결 문제를 고쳤어요. 첫 화면에 보이는 이용 현황 숫자에 내부 시험용 기록이 섞여 있던 것도 걸러서 바로잡았어요.\n\n카카오나 네이버로 로그인하는 학습자가 대부분인데 연결 화면이 영어뿐이라, 한글 동의 화면과 안내를 만들어 함께 내놓았어요.",
+     "bullets": [
+      "학습 요약 읽기 연결 고침",
+      "이용 현황 숫자 바로잡기",
+      "한글 동의·연결 화면",
+      "카카오·네이버 로그인"
+     ],
+     "count": 5,
+     "from": "23:14",
+     "to": "23:19",
+     "files": 27,
+     "added": 2338,
+     "removed": 143,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "23:14",
+       "s": "MCP: second connector address /mcp/record whose challenge asks for the summary read [wip]",
+       "f": 10,
+       "a": 456,
+       "r": 50,
+       "p": true
+      },
+      {
+       "t": "23:14",
+       "s": "Traction ticker: one internal rule for every instrument, backfill SQL, corrected fallbacks [wip]",
+       "f": 5,
+       "a": 529,
+       "r": 44,
+       "p": true
+      },
+      {
+       "t": "23:14",
+       "s": "Korean connect flow: consent preview, hub band, Kakao/Naver sign-in [wip]",
+       "f": 12,
+       "a": 1353,
+       "r": 49,
+       "p": true
+      },
+      {
+       "t": "23:17",
+       "s": "Ship corrected traction counts, the record connector, and the Korean connect flow",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:19",
+       "s": "Merge pull request #20 from vindicainc/next-0916-fixes",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "suneung_lab",
+     "ko": "수능 연구소",
+     "note": "수능 대비 사이트",
+     "summary": "수능 서비스의 공개 링크를 새 주소로 통일했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "02:50",
+     "to": "02:50",
+     "files": 6,
+     "added": 8,
+     "removed": 8,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "02:50",
+       "s": "Use suneung.marolab.kr for Suneung public links",
+       "f": 6,
+       "a": 8,
+       "r": 8,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "SAT 학원 서비스의 공개 홈페이지를 수업이 흘러가는 순서에 맞춰 새로 디자인했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "03:51",
+     "to": "03:51",
+     "files": 12,
+     "added": 251,
+     "removed": 464,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "03:51",
+       "s": "Redesign VindicaOS public site around the teaching workflow",
+       "f": 33,
+       "a": 251,
+       "r": 464,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "자료 보관함에 음성 파일과 작업 자료를 모아 두었어요.",
+     "bullets": [],
+     "count": 38,
+     "from": "02:18",
+     "to": "22:49",
+     "files": 38,
+     "types": [
+      [
+       ".mjs",
+       15
+      ],
+      [
+       ".wav",
+       6
+      ],
+      [
+       ".json",
+       4
+      ],
+      [
+       ".py",
+       3
+      ],
+      [
+       ".tsx",
+       3
+      ],
+      [
+       ".md",
+       3
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더에서 자료와 문서를 손봤어요.",
+     "bullets": [],
+     "count": 17,
+     "from": "21:49",
+     "to": "22:58",
+     "files": 17,
+     "types": [
+      [
+       ".json",
+       7
+      ],
+      [
+       ".md",
+       5
+      ],
+      [
+       ".js",
+       4
+      ],
+      [
+       ".sha256",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "weekday": "목요일",
+   "headline": "오후 4시 11분부터 5시 57분까지. 학생 리포트 자료를 다듬었어요.",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 1,
+    "files": 32,
+    "file_work_dirs": 1,
+    "added": 0,
+    "removed": 0,
+    "first": "16:11",
+    "last": "17:57",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 165,
+    "hours": 2.8,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
+   },
+   "times": [
+    "16:11",
+    "16:12",
+    "16:13",
+    "16:15",
+    "16:16",
+    "16:16",
+    "16:17",
+    "16:17",
+    "16:18",
+    "16:19",
+    "16:19",
+    "16:29",
+    "16:29",
+    "16:29",
+    "16:29",
+    "16:30",
+    "16:30",
+    "16:30",
+    "16:30",
+    "16:30",
+    "16:32",
+    "16:32",
+    "16:32",
+    "16:32",
+    "16:33",
+    "16:35",
+    "16:48",
+    "16:58",
+    "17:55",
+    "17:55",
+    "17:55",
+    "17:57"
+   ],
+   "projects": [
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트에 쓰는 문서와 자료 파일들을 손봤어요.",
+     "bullets": [],
+     "count": 32,
+     "from": "16:11",
+     "to": "17:57",
+     "files": 32,
+     "types": [
+      [
+       ".md",
+       12
+      ],
+      [
+       ".js",
+       5
+      ],
+      [
+       ".json",
+       5
+      ],
+      [
+       ".txt",
+       3
+      ],
+      [
+       ".docx",
+       3
+      ],
+      [
+       ".sha256",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-09-18",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "아침 8시부터 오전 10시 넘어까지. 보고서와 문서 자료를 정리한 날이에요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -15910,7 +16606,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고서 문서와 그림 자료를 정리했어요.",
      "bullets": [],
      "count": 29,
      "from": "08:01",
@@ -15944,7 +16640,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서 하나를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "08:03",
@@ -15962,7 +16658,7 @@ window.REPORT = {
   {
    "date": "2026-09-19",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "오후 1시쯤부터 5시 전까지. 토요일 오후에 보고 문서와 조사 노트를 정리했어요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -16012,7 +16708,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 문서들을 정리했어요.",
      "bullets": [],
      "count": 15,
      "from": "13:09",
@@ -16028,9 +16724,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사하며 적어 둔 노트를 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "12:52",
@@ -16048,8 +16744,8 @@ window.REPORT = {
   {
    "date": "2026-09-20",
    "weekday": "일요일",
-   "headline": "",
-   "note": "",
+   "headline": "자정 넘어서부터 밤 11시 40분까지. 일요일 하루 종일 학습자, 특히 어린 학습자의 정보를 지키는 안전장치를 단단하게 했어요.",
+   "note": "아이들 한글 쓰기 연습장과 강의 받아쓰기 앱도 같은 날 크게 나아갔어요.",
    "stats": {
     "commits": 41,
     "projects": 10,
@@ -16225,8 +16921,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "학습 기록을 지키는 장치를 여러 겹으로 보강했어요. 로그인과 연결 부분을 더 단단하게 하고, 어린 학습자의 기록은 다른 앱에 읽기 권한을 주지 않도록 했습니다. 나라마다 다른 동의 나이도 고려하게 했어요.\n\n연결된 앱에는 내부 번호 대신 앱마다 다른 표시를 주도록 바꿨고, 누가 언제 무엇을 했는지 남기는 기록도 암호를 걸어 매일 저장되게 했습니다.",
+     "bullets": [
+      "로그인과 연결 부분의 안전장치 강화",
+      "어린 학습자 기록 보호",
+      "연결된 앱에 넘기는 정보 최소화",
+      "점검용 기록을 암호화해 매일 보관"
+     ],
      "count": 21,
      "from": "00:42",
      "to": "17:19",
@@ -16408,10 +17109,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "아이의 배움이 나이테처럼 한 겹씩 쌓이는 앱에 '나이테'라는 이름을 붙였어요. 한글 쓰기 연습장을 인쇄할 수 있게 하고, 수학 단계는 초등 3학년까지 늘렸습니다. 사진으로 찍은 쓰기 연습도 같은 방식으로 읽게 했고, 실제 휴대폰에서 안 되던 것들도 고쳤어요.",
+     "bullets": [
+      "인쇄용 한글 쓰기 연습장",
+      "초등 3학년까지 단계 확장과 심화 과제",
+      "아이폰과 안드로이드에서 생기던 문제 수정",
+      "제품 이름을 '나이테'로 결정"
+     ],
      "count": 7,
      "from": "16:40",
      "to": "23:43",
@@ -16481,10 +17187,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "강의를 들으며 표시해 두고 나중에 복습하는 앱 '낙서'의 첫 모습을 만들었어요. 원하는 경우에만 강의를 녹음하고, 표시한 순간과 녹음 위치를 솔직하게 맞춰 주도록 했습니다.",
+     "bullets": [
+      "강의용 작업 공간 초안",
+      "선택해서 켜는 녹음 기능",
+      "실제 브라우저에서 녹음 동작 확인"
+     ],
      "count": 7,
      "from": "17:34",
      "to": "23:39",
@@ -16556,7 +17266,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "학습 기록에 관한 법 내용과 그날 보강한 안전장치를 기록실에 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "00:10",
@@ -16605,7 +17315,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "여러 앱이 함께 쓰는 부품이 실제 서비스와 맞지 않던 부분을 바로잡았어요.",
      "bullets": [],
      "count": 2,
      "from": "03:01",
@@ -16636,9 +17346,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상에 쓸 그림과 소리 자료를 만들었어요.",
      "bullets": [],
      "count": 45,
      "from": "16:48",
@@ -16676,7 +17386,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 자료를 만지고 정리했어요.",
      "bullets": [],
      "count": 35,
      "from": "00:12",
@@ -16704,9 +17414,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 노트를 정리했어요.",
      "bullets": [],
      "count": 16,
      "from": "16:35",
@@ -16736,7 +17446,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 문서를 정리했어요.",
      "bullets": [],
      "count": 9,
      "from": "00:11",
@@ -16754,7 +17464,7 @@ window.REPORT = {
      "repo": "vindicaos-gtm",
      "ko": "VindicaOS 영업 준비",
      "note": "학원 리스트 조사",
-     "summary": "",
+     "summary": "학원 운영 시스템을 알리기 위한 준비 자료를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "12:00",
@@ -16776,7 +17486,7 @@ window.REPORT = {
   {
    "date": "2026-09-21",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "자정 넘어서부터 오후 5시쯤까지. 강의 녹음을 글로 옮기는 기능을 만들고, 처음 쓰는 부모가 막히는 곳들을 하나씩 고쳤어요.",
    "note": "",
    "stats": {
     "commits": 46,
@@ -16855,10 +17565,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "낙서에 녹음한 강의를 글로 옮기고 다시 볼 부분을 골라 주는 화면을 만들었어요. 작업이 중간에 끊겨도 결과가 사라지지 않고, 비용도 정해 둔 한도를 넘지 않게 했습니다.\n\n실제 음성으로 돌려 보니 영어 문장 하나가 통째로 빠지는 일이 있었어요. 그래서 말소리는 있는데 글이 비어 있을 수 있는 구간을 표시해 주고 직접 들어 볼 수 있게 했습니다. 잘 안 되는 것을 숨기지 않으려는 거예요.",
+     "bullets": [
+      "녹음과 받아쓰기, 복습 화면 연결",
+      "표시한 순간에서 해당 글로 바로 이동",
+      "끊겨도 결과가 남고 비용 한도 지키기",
+      "빠졌을 수 있는 구간을 알려 주기"
+     ],
      "count": 26,
      "from": "00:08",
      "to": "15:36",
@@ -17080,10 +17795,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "처음 쓰는 부모 입장에서 처음부터 끝까지 따라가 보며 막히는 곳을 고쳤어요. 눌러도 반응 없던 링크를 살리고, 올리는 사진에서는 집 위치 정보를 지우게 했습니다. 인쇄해서 쓰는 연습지도 늘렸고, 우리 계정의 새 자리에 앱을 올렸어요.\n\n화면은 읽을 것과 고를 것을 줄였고, 리포트는 있었던 일만 말하도록 바꿨습니다.",
+     "bullets": [
+      "눌러도 안 되던 링크 전부 수정",
+      "사진의 위치 정보 제거",
+      "단계별 인쇄 연습지",
+      "첫 사진 전에도 쓸 수 있게 시작 질문 추가",
+      "화면을 더 단순하게"
+     ],
      "count": 19,
      "from": "00:32",
      "to": "16:53",
@@ -17251,7 +17972,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "동료가 이어서 볼 수 있도록 작업 안내 문서를 하나 남겼어요.",
      "bullets": [],
      "count": 1,
      "from": "12:37",
@@ -17274,9 +17995,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 노트를 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "15:37",
@@ -17298,8 +18019,8 @@ window.REPORT = {
   {
    "date": "2026-09-22",
    "weekday": "화요일",
-   "headline": "",
-   "note": "",
+   "headline": "새벽 0시 40분부터 저녁 8시 반까지. 학습자가 무엇에 동의하는지 분명히 알 수 있게 하고, 아이 연습 앱에는 한자까지 담았어요.",
+   "note": "손댄 곳이 가장 많았던 축에 드는 긴 하루였어요.",
    "stats": {
     "commits": 83,
     "projects": 6,
@@ -17487,8 +18208,14 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "동의 화면과 개인정보 안내를 크게 손봤어요. 어떤 정보를 누구에게 왜 주는지 항목별로 보여 주고, 해외로 보내는 것은 따로 동의를 받게 했습니다. 누가 무엇에 동의했는지는 지우지 않고 쌓이는 기록으로 남게 했어요.\n\n또 학교 프로그램의 자료는 그 프로그램이 허용한 경우에만 AI가 처리하도록 문을 달았습니다. 참여 안내 문서의 초안도 다듬었어요.",
+     "bullets": [
+      "동의 내용을 항목별로 분명하게",
+      "해외 전송은 별도 동의",
+      "동의 기록을 차곡차곡 보관",
+      "자료를 AI가 처리할 수 있는 경우를 제한",
+      "참여 안내 문서 초안 정리"
+     ],
      "count": 45,
      "from": "01:01",
      "to": "15:59",
@@ -17862,10 +18589,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "산수는 AI가 판단하지 않고 정해진 규칙으로 채점하게 했고, 이메일로 받은 번호로 로그인할 수 있게 했어요. 그리고 한자 급수 글자, 사자성어, 사자소학까지 따라 쓰고 풀어 보는 연습지를 넣었습니다.\n\n앱의 얼굴이 될 나이테 그림도 여러 번 다듬었고, 모든 연습지를 인쇄용 파일로 바로 휴대폰에서 꺼낼 수 있게 했어요.",
+     "bullets": [
+      "산수 채점은 규칙으로 정확하게",
+      "이메일 번호 로그인",
+      "한자, 사자성어, 사자소학 연습지",
+      "나이테 그림 다듬기",
+      "이번 주 연습지 묶음"
+     ],
      "count": 21,
      "from": "00:39",
      "to": "20:24",
@@ -18047,10 +18780,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "강의 내용을 바탕으로 요약, 핵심 용어, 암기 카드, 퀴즈, 생각 지도를 만들어 주는 복습 묶음을 넣었어요. 강의 자료 파일을 함께 읽고, 그 강의에 대해서만 답하는 도우미와 실시간 자막도 만들었습니다.",
+     "bullets": [
+      "강의 하나로 만드는 복습 묶음",
+      "강의 자료와 받아쓴 글 맞춰 보기",
+      "강의 내용만 답하는 도우미",
+      "선택해서 켜는 실시간 자막"
+     ],
      "count": 17,
      "from": "01:57",
      "to": "16:07",
@@ -18200,9 +18938,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "AI Marketing Studio",
-     "ko": "AI Marketing Studio",
+     "ko": "홍보 작업실",
      "note": "",
-     "summary": "",
+     "summary": "홍보물을 만드는 도구의 자료와 코드 파일을 정리했어요.",
      "bullets": [],
      "count": 73,
      "from": "01:00",
@@ -18240,7 +18978,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "01:38",
@@ -18258,7 +18996,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 2,
      "from": "20:16",
@@ -18276,7 +19014,7 @@ window.REPORT = {
   {
    "date": "2026-09-23",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "오후 3시부터 밤 11시 45분까지. 아이의 기록을 부모가 앨범과 리포트로 간직하고 가져갈 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 14,
@@ -18708,10 +19446,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "일기와 독후감을 쓰는 연습을 새로 넣었어요. 점수를 매기지 않고 아이가 쓴 말을 그대로 읽어 주고 이야기를 건네는 방식이에요. 사자소학 풀이는 아이에게 읽어 주기 좋게 우리 말로 다시 썼습니다.\n\n또 앨범과 리포트를 파일로 내려받고 할머니 할아버지께 보낼 링크를 만들 수 있게 했어요. 인쇄한 연습지도 아이의 기록에 남습니다.",
+     "bullets": [
+      "일기와 독후감 쓰기, 점수 대신 한마디",
+      "사자소학 풀이를 우리 말로 새로 쓰기",
+      "앨범과 리포트 내려받기",
+      "가족에게 보내는 링크"
+     ],
      "count": 8,
      "from": "15:16",
      "to": "17:53",
@@ -18789,9 +19532,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "지금까지 만든 것과 남은 일을 정리해 문서를 새로 맞추고, 실시간 자막을 한 시간 동안 계속 돌려 보는 시험도 했어요.",
      "bullets": [],
      "count": 5,
      "from": "16:23",
@@ -18848,7 +19591,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "낙서를 만든 첫 나흘의 이야기를 동료가 읽을 수 있게 한국어로 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "16:33",
@@ -18873,7 +19616,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 자료를 많이 정리했어요.",
      "bullets": [],
      "count": 342,
      "from": "23:18",
@@ -18909,9 +19652,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "모의 면접에 쓰는 음성 자료를 정리했어요.",
      "bullets": [],
      "count": 34,
      "from": "15:06",
@@ -18949,7 +19692,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 자료를 만지고 정리했어요.",
      "bullets": [],
      "count": 15,
      "from": "20:10",
@@ -18977,9 +19720,222 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-09-24",
+   "weekday": "목요일",
+   "headline": "오전 9시 53분부터 밤 9시 55분까지. 강의 녹음 공부 앱을 처음 실제로 돌려 보고, 잘리던 결과와 잘못 들은 이름을 손봤어요.",
+   "note": "",
+   "stats": {
+    "commits": 7,
+    "projects": 5,
+    "files": 46,
+    "file_work_dirs": 2,
+    "added": 787,
+    "removed": 86,
+    "first": "09:53",
+    "last": "21:55",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 315,
+    "hours": 5.3,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
+   },
+   "times": [
+    "09:53",
+    "10:00",
+    "10:29",
+    "10:32",
+    "10:32",
+    "10:32",
+    "10:32",
+    "10:32",
+    "10:34",
+    "10:53",
+    "10:54",
+    "11:13",
+    "11:21",
+    "20:07",
+    "21:52",
+    "21:55"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "nakseo",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "강의를 정리해 주는 앱을 처음 실제로 돌려 보니 결과가 중간에 잘려서, 길이 한도를 늘렸어요.\n\n받아쓰기가 사람 이름 같은 고유한 말을 엉뚱하게 적는 것은 용어 목록을 보고 바른 철자를 제안하게 했어요. 품질과 비용을 견줘 보고 평소에는 가벼운 모델을 쓰기로 했어요.",
+     "bullets": [
+      "잘리던 정리 결과 해결",
+      "잘못 들은 이름 바로잡기 제안",
+      "단어마다 시간 표시",
+      "알맞은 모델로 변경"
+     ],
+     "count": 4,
+     "from": "10:29",
+     "to": "11:21",
+     "files": 21,
+     "added": 282,
+     "removed": 40,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:29",
+       "s": "First real Gemini runs: raise output caps for thinking tokens; tutor default to 3.1-flash-lite",
+       "f": 7,
+       "a": 19,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "10:54",
+       "s": "GEN_MODEL: study packs and slide reads on the cheapest tier by default",
+       "f": 4,
+       "a": 28,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "11:13",
+       "s": "Merge pull request #14 from vindicainc/claude/study-pack-output-cap",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:21",
+       "s": "Glossary pass over the whole transcript; word timestamps on by default",
+       "f": 13,
+       "a": 235,
+       "r": 18,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "naite",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "어디서 시작할지 알 수 있는 수준 확인 시험지와 틀린 문제 다시 풀기를 만들었어요. 인쇄용 파일은 꼭 필요한 글자만 담도록 가볍게 했어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "10:34",
+     "to": "10:53",
+     "files": 13,
+     "added": 495,
+     "removed": 42,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:34",
+       "s": "feat: the level test, 오답 다시 풀기, and PDFs that carry only the glyphs they use",
+       "f": 24,
+       "a": 494,
+       "r": 41,
+       "p": true
+      },
+      {
+       "t": "10:53",
+       "s": "docs: migration 0010 applied to production",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "미국의 13세 미만 어린이에게는 서비스를 제공하지 않는다는 내용을 개인정보 안내문에 분명히 적었어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "10:00",
+     "to": "10:00",
+     "files": 3,
+     "added": 10,
+     "removed": 4,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:00",
+       "s": "Privacy notice: children under 13 in the United States (notice 2026-09-24.1) [skip]",
+       "f": 3,
+       "a": 10,
+       "r": 4,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더에 영상과 그림, 문서를 정리했어요.",
+     "bullets": [],
+     "count": 6,
+     "from": "09:53",
+     "to": "10:32",
+     "files": 6,
+     "types": [
+      [
+       ".md",
+       1
+      ],
+      [
+       ".mp4",
+       1
+      ],
+      [
+       ".png",
+       1
+      ],
+      [
+       ".html",
+       1
+      ],
+      [
+       ".mjs",
+       1
+      ],
+      [
+       ".txt",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 문서 몇 개를 손봤어요.",
+     "bullets": [],
+     "count": 3,
+     "from": "20:07",
+     "to": "21:55",
+     "files": 3,
+     "types": [
+      [
+       ".md",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-09-25",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "오전 11시 반부터 오후 3시 전까지. 낙서를 실제 강의에 처음 써 보고 나온 아쉬운 점을 바로 고쳤어요.",
    "note": "",
    "stats": {
     "commits": 4,
@@ -19564,9 +20520,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "첫 강의에 써 보니 받아쓰기가 사람 이름 같은 것을 엉뚱하게 적는 일이 있었어요. 아직 확정하지 않은 맞춤법 제안까지 도우미가 참고하게 해서, 그런 이름도 찾을 수 있게 했습니다.",
      "bullets": [],
      "count": 3,
      "from": "11:26",
@@ -19607,7 +20563,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "첫 실제 강의에서 있었던 일을 기록해 뒀어요.",
      "bullets": [],
      "count": 1,
      "from": "13:50",
@@ -19630,9 +20586,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "letter_hunters",
-     "ko": "letter_hunters",
+     "ko": "글자 사냥꾼",
      "note": "",
-     "summary": "",
+     "summary": "소리와 그림 자료를 정리했어요.",
      "bullets": [],
      "count": 500,
      "from": "13:50",
@@ -19652,9 +20608,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "jeonju-hanok-cc",
-     "ko": "jeonju-hanok-cc",
+     "ko": "한옥 자료",
      "note": "",
-     "summary": "",
+     "summary": "소리와 그림 자료를 정리했어요.",
      "bullets": [],
      "count": 54,
      "from": "12:08",
@@ -19692,7 +20648,7 @@ window.REPORT = {
   {
    "date": "2026-09-26",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "오후 2시 전부터 저녁 8시까지. 토요일에 한국어 압박 면접을 연습하는 앱을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -19726,9 +20682,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "maro_interview",
-     "ko": "maro_interview",
+     "ko": "마로 면접",
      "note": "",
-     "summary": "",
+     "summary": "면접관의 압박 질문을 미리 겪어 볼 수 있는 한국어 면접 연습 앱을 따로 만들었어요. 더듬거나 머뭇거리는 말까지 받아 적어 말하는 방식도 살펴보고, 압박하는 방법이 한 가지로 쏠리지 않게 섞었습니다.",
      "bullets": [],
      "count": 2,
      "from": "19:45",
@@ -19759,9 +20715,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "laptop_lessons",
-     "ko": "laptop_lessons",
+     "ko": "노트북 수업",
      "note": "",
-     "summary": "",
+     "summary": "노트북 수업 관련 자료를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "13:47",
@@ -19789,9 +20745,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "모의 면접 도구의 파일 하나를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "14:20",
@@ -19807,9 +20763,752 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-09-27",
+   "weekday": "일요일",
+   "headline": "자정 무렵인 0시 6분부터 밤 11시 54분까지. 강의 정리 앱의 검토에서 나온 문제를 고치고, 홈페이지 한글판과 아이용 만들기 읽기책을 내놓았어요.",
+   "note": "",
+   "stats": {
+    "commits": 47,
+    "projects": 6,
+    "files": 279,
+    "file_work_dirs": 2,
+    "added": 50906,
+    "removed": 4392,
+    "first": "00:06",
+    "last": "23:54",
+    "unpushed": 6
+   },
+   "effort": {
+    "minutes": 689,
+    "hours": 11.5,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
+   },
+   "times": [
+    "00:06",
+    "00:08",
+    "00:10",
+    "00:11",
+    "00:14",
+    "00:15",
+    "00:16",
+    "01:44",
+    "01:46",
+    "01:47",
+    "03:07",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "06:47",
+    "14:50",
+    "15:00",
+    "15:22",
+    "15:24",
+    "15:33",
+    "15:44",
+    "15:44",
+    "15:45",
+    "15:45",
+    "15:45",
+    "15:45",
+    "15:45",
+    "15:45",
+    "15:45",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:49",
+    "15:49",
+    "15:49",
+    "15:49",
+    "15:49",
+    "15:49",
+    "15:51",
+    "15:51",
+    "15:51",
+    "15:54",
+    "15:54",
+    "15:56",
+    "15:58",
+    "15:59",
+    "16:01",
+    "16:17",
+    "16:17",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:23",
+    "16:24",
+    "16:24",
+    "16:24",
+    "16:31",
+    "16:41",
+    "16:43",
+    "17:26",
+    "22:01",
+    "22:02",
+    "22:06",
+    "22:06",
+    "22:06",
+    "22:07",
+    "22:07",
+    "22:07",
+    "22:07",
+    "22:07",
+    "22:07",
+    "22:07",
+    "22:20",
+    "22:20",
+    "22:29",
+    "22:39",
+    "22:41",
+    "22:48",
+    "22:49",
+    "22:52",
+    "22:52",
+    "22:54",
+    "23:03",
+    "23:03",
+    "23:05",
+    "23:07",
+    "23:08",
+    "23:09",
+    "23:10",
+    "23:11",
+    "23:12",
+    "23:13",
+    "23:13",
+    "23:18",
+    "23:21",
+    "23:22",
+    "23:25",
+    "23:33",
+    "23:33",
+    "23:46",
+    "23:46",
+    "23:46",
+    "23:51",
+    "23:54",
+    "23:54"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "홈페이지에 한글판을 만들어 영어와 오갈 수 있게 했어요. 개발자 안내 페이지에는 직접 눌러 볼 수 있는 체험판과 설명 영상도 올렸어요.\n\n배우는 사람이 남의 기록을 볼 수 없는지 확인하는 점검을 더하고 안전장치를 더 단단하게 했어요.",
+     "bullets": [
+      "한글 홈페이지",
+      "체험판과 설명 영상",
+      "본인 기록만 보이는지 점검",
+      "신뢰 안내 페이지 바로잡기"
+     ],
+     "count": 28,
+     "from": "00:06",
+     "to": "23:51",
+     "files": 57,
+     "added": 25731,
+     "removed": 1950,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:06",
+       "s": "Merge pull request #41 from vindicainc/fix/delete-storage-manifest",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:08",
+       "s": "Port manifest pagination and partial-progress tests for deleteUserStorage",
+       "f": 1,
+       "a": 166,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:10",
+       "s": "Classify _sdk/maintenanceAuth.js as core_shared in the boundary manifest",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:11",
+       "s": "Merge pull request #40 from vindicainc/security/hardening-port",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:14",
+       "s": "ARCHIVE: snapshot of seneca_ai-opus-hardening-20260924 worktree (e24298b + Codex's uncommitted partner/Gmail tree + Opus hardening edits). Not for merge; kept so no uncommitted work is lost.",
+       "f": 136,
+       "a": 19979,
+       "r": 1871,
+       "p": true
+      },
+      {
+       "t": "15:22",
+       "s": "Add the interactive Seneca demo to /developers",
+       "f": 7,
+       "a": 1427,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "15:33",
+       "s": "Merge pull request #42 from vindicainc/feat/developers-demo",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "Add the pixel-art demo video to /developers",
+       "f": 3,
+       "a": 5,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "16:01",
+       "s": "Merge pull request #43 from vindicainc/feat/developers-pixel-video",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:23",
+       "s": "test: pin the clock in the deleteUserData rate-limit subtest",
+       "f": 1,
+       "a": 18,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "16:41",
+       "s": "Replace the pixel demo video with the narrated version",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "16:43",
+       "s": "Merge pull request #45 from vindicainc/feat/developers-voiced-video",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:01",
+       "s": "Merge main into claude/fix-ratelimit-test-clock (branch must be current to merge) [skip]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:02",
+       "s": "Merge pull request #44 from vindicainc/claude/fix-ratelimit-test-clock [skip]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:39",
+       "s": "Add Korean versions of the public site with an EN/한국어 toggle",
+       "f": 24,
+       "a": 2307,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "22:41",
+       "s": "Merge pull request #46 from vindicainc/feat/korean-site",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:49",
+       "s": "First-party loopback write clients and a study_behavior evidence basis [skip]",
+       "f": 6,
+       "a": 173,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "22:52",
+       "s": "Point Korean home links, canonical and sitemap at /ko/",
+       "f": 11,
+       "a": 18,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "22:54",
+       "s": "Merge pull request #48 from vindicainc/fix/ko-trailing-slash",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:08",
+       "s": "Merge origin/main into feat/nakseo-first-party-client [skip]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:09",
+       "s": "Fix Supabase entity and stale review dates on trust pages",
+       "f": 6,
+       "a": 8,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "23:10",
+       "s": "Merge pull request #47 from vindicainc/feat/nakseo-first-party-client",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:11",
+       "s": "Merge origin/main into fix/trust-page-facts [skip]",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:13",
+       "s": "Merge pull request #49 from vindicainc/fix/trust-page-facts",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:22",
+       "s": "Security page: leaked-password protection is on",
+       "f": 2,
+       "a": 6,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "23:25",
+       "s": "Merge pull request #50 from vindicainc/fix/security-leaked-password",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:33",
+       "s": "Add RLS access tests: learner isolation + catalog gate",
+       "f": 11,
+       "a": 1463,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:51",
+       "s": "Guard seneca_users.is_internal; stop dl_students public insert binding identity/consent",
+       "f": 4,
+       "a": 158,
+       "r": 8,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "nakseo",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "강의 정리는 먼저 목차를 잡고 주제마다 따로 쓰게 바꿨어요. 한꺼번에 시키면 빠지는 주제가 있었거든요.\n\n검토에서 나온 문제도 고쳐서, 일부만 성공하면 그렇다고 알려 주고 실패한 부분만 다시 시도해요. 원하는 사람은 본체 계정과 연결해 공부 기록을 남길 수도 있어요.",
+     "bullets": [
+      "주제별로 빠짐없이 정리",
+      "실패한 부분만 다시 시도",
+      "보낸 만큼만 정확히 계산",
+      "본체 계정 연결은 선택"
+     ],
+     "count": 10,
+     "from": "00:15",
+     "to": "23:07",
+     "files": 44,
+     "added": 4191,
+     "removed": 268,
+     "unpushed": 3,
+     "tech": [
+      {
+       "t": "00:15",
+       "s": "Study pack: two-pass generation by default (outline, then one request per topic)",
+       "f": 6,
+       "a": 200,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "00:16",
+       "s": "Merge pull request #17 from vindicainc/claude/study-pack-two-pass",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:47",
+       "s": "Review main through PR 17 with reproducible findings and Claude fix brief",
+       "f": 3,
+       "a": 368,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:00",
+       "s": "Fix paid-operation contract and source fidelity on the server (review F2-F8, F11, F12)",
+       "f": 6,
+       "a": 510,
+       "r": 77,
+       "p": true
+      },
+      {
+       "t": "15:24",
+       "s": "Page, CLI and docs for the main-through-17 review (F1, F3, F7-F10)",
+       "f": 16,
+       "a": 701,
+       "r": 98,
+       "p": true
+      },
+      {
+       "t": "15:58",
+       "s": "Review PR18 fixes with acceptance checks and remaining edge reproductions",
+       "f": 5,
+       "a": 526,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "16:17",
+       "s": "Make two timing-dependent tests deterministic",
+       "f": 2,
+       "a": 20,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "16:17",
+       "s": "Fix PR #18 verification findings N1-N6",
+       "f": 17,
+       "a": 564,
+       "r": 71,
+       "p": true
+      },
+      {
+       "t": "16:31",
+       "s": "Reverify PR18 fixes and document reason-only outline retry gap",
+       "f": 6,
+       "a": 499,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "23:07",
+       "s": "Connect 낙서 to Seneca: account link, opt-in study events, record read",
+       "f": 11,
+       "a": 803,
+       "r": 9,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "naite",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "A4 한 장을 접어 만드는 비문학 작은 책 열두 권을 만들었어요. 달, 색 섞기, 개미, 화산 같은 이야기를 유치원부터 3학년까지 단계별로 담았어요.\n\n책마다 오리고 접어 붙이는 만들기를 하나씩 붙이고, 종이 시계와 분수 원처럼 수학·한글 연습용 만들기도 더했어요.",
+     "bullets": [
+      "작은 책 열두 권",
+      "모든 책이 같은 모양새",
+      "책마다 만들기 하나",
+      "시계·분수·한글 만들기"
+     ],
+     "count": 6,
+     "from": "03:07",
+     "to": "22:48",
+     "files": 23,
+     "added": 5059,
+     "removed": 799,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "03:07",
+       "s": "feat: 나이테 readers — twelve nonfiction mini books, folded from one A4 sheet",
+       "f": 115,
+       "a": 1251,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "14:50",
+       "s": "docs: migration 0011 applied to production",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "15:56",
+       "s": "feat: 접어 만들기 — a moon lander and a volcano to cut, fold and glue",
+       "f": 19,
+       "a": 2324,
+       "r": 332,
+       "p": true
+      },
+      {
+       "t": "17:26",
+       "s": "feat: one template for every reader, a series voice, and five more crafts",
+       "f": 22,
+       "a": 1121,
+       "r": 441,
+       "p": true
+      },
+      {
+       "t": "22:29",
+       "s": "feat: a craft for every reader — colour spinners, a pinwheel, a stethoscope, the Great Wave, a glider",
+       "f": 1,
+       "a": 180,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "22:48",
+       "s": "feat: crafts for the ladder — a paper clock, fraction circles, 3D shapes, a 한글 wheel",
+       "f": 3,
+       "a": 182,
+       "r": 7,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "maro_interview",
+     "ko": "마로 면접",
+     "note": "",
+     "summary": "면접 연습에 1분 자기소개, 약점 질문, 지원 동기 같은 집중 연습과 다시 답하기, 진척 확인을 넣었어요. 18세 이상만 쓰게 했어요.\n\n면접관 목소리를 더 어울리는 것으로 바꾸고, 채점이 기대를 벗어나면 걸러지는 자동 점검도 만들었어요.",
+     "bullets": [
+      "집중 연습과 다시 답하기",
+      "면접관 목소리 교체",
+      "채점 자동 점검"
+     ],
+     "count": 3,
+     "from": "22:52",
+     "to": "23:33",
+     "files": 28,
+     "added": 15925,
+     "removed": 1375,
+     "unpushed": 3,
+     "tech": [
+      {
+       "t": "22:52",
+       "s": "Drills, 다시 답하기, progress; Worker pinned to Seoul; 18+",
+       "f": 16,
+       "a": 386,
+       "r": 59,
+       "p": false
+      },
+      {
+       "t": "23:21",
+       "s": "Add promptfoo regression evals for the grading prompt",
+       "f": 13,
+       "a": 15471,
+       "r": 1274,
+       "p": false
+      },
+      {
+       "t": "23:33",
+       "s": "Interviewer voices: Brian + 당찬 여성, seats random per session; Gemini timeout",
+       "f": 6,
+       "a": 68,
+       "r": 42,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더에서 그림과 음성, 문서를 정리했어요.",
+     "bullets": [],
+     "count": 105,
+     "from": "01:44",
+     "to": "16:24",
+     "files": 105,
+     "types": [
+      [
+       ".png",
+       82
+      ],
+      [
+       ".mp3",
+       15
+      ],
+      [
+       ".md",
+       2
+      ],
+      [
+       ".py",
+       2
+      ],
+      [
+       ".wav",
+       2
+      ],
+      [
+       ".json",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함에 그림과 작업 문서를 모아 두었어요.",
+     "bullets": [],
+     "count": 23,
+     "from": "22:06",
+     "to": "23:54",
+     "files": 23,
+     "types": [
+      [
+       ".png",
+       7
+      ],
+      [
+       ".mjs",
+       5
+      ],
+      [
+       ".md",
+       4
+      ],
+      [
+       ".py",
+       3
+      ],
+      [
+       ".html",
+       2
+      ],
+      [
+       ".tsx",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-09-28",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "자정부터 밤 12시 가까이까지. 다른 교육 서비스가 세네카를 직접 시험해 볼 수 있는 안내 꾸러미를 만들고, 면접 연습 앱에서 답변이 날아가지 않게 고쳤어요.",
    "note": "",
    "stats": {
     "commits": 19,
@@ -19904,8 +21603,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "교육 서비스를 만드는 팀이 혼자서도 '한 곳에서 쌓인 학습 증거가 다음 서비스의 첫 수업을 어떻게 돕는지' 볼 수 있는 시작 꾸러미를 한국어와 영어로 만들었어요. 자기 자료를 맞춰 넣어 보는 기능도 있습니다. 접근 권한 설정도 더 단단하게 했어요.",
+     "bullets": [
+      "쉬운 설명판과 기술판, 한국어와 영어",
+      "자기 자료를 맞춰 읽는 기능",
+      "시범 적용 점검표와 예시",
+      "접근 권한 안전장치 강화"
+     ],
      "count": 9,
      "from": "00:07",
      "to": "11:43",
@@ -19991,10 +21695,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "maro_interview",
-     "ko": "maro_interview",
+     "ko": "마로 면접",
      "note": "",
-     "summary": "",
-     "bullets": [],
+     "summary": "점검에서 나온 문제를 급한 것부터 고쳤어요. 답변 전송이 실패해도 녹음이 남아 다시 보낼 수 있고, 도중에 나가려 하면 먼저 물어봅니다. 첫 화면은 직무와 자기소개서를 고르고 바로 시작할 수 있게 줄였어요. 새 주소로도 접속할 수 있게 했습니다.",
+     "bullets": [
+      "실패한 답변을 잃지 않고 다시 보내기",
+      "마이크 도움말과 휴대폰 동의 화면 수정",
+      "바로 시작하는 첫 화면",
+      "결과 리포트를 읽기 쉽게"
+     ],
      "count": 6,
      "from": "00:07",
      "to": "23:58",
@@ -20056,9 +21765,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "시계, 도형, 입체, 각도를 종이에 연습하는 그림 문제와 가나다 표를 넣고, 읽을거리도 단계마다 두 권씩 늘렸어요.",
      "bullets": [],
      "count": 2,
      "from": "11:45",
@@ -20091,7 +21800,7 @@ window.REPORT = {
      "repo": "seneca_maro",
      "ko": "세네카 학습 앱",
      "note": "인적성 · 토익스피킹 · 글쓰기",
-     "summary": "",
+     "summary": "토익과 인적성 사이트에 새 면접 연습 시범 운영을 알리는 안내를 달았어요.",
      "bullets": [],
      "count": 1,
      "from": "11:48",
@@ -20114,9 +21823,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "강의 받아쓰기를 빠른 외부 컴퓨터에서 돌릴 수 있게 준비했어요.",
      "bullets": [],
      "count": 1,
      "from": "11:49",
@@ -20139,9 +21848,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상에 쓸 그림과 소리 자료를 만들었어요.",
      "bullets": [],
      "count": 43,
      "from": "00:00",
@@ -20175,7 +21884,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 4,
      "from": "21:03",
@@ -20193,8 +21902,8 @@ window.REPORT = {
   {
    "date": "2026-09-29",
    "weekday": "화요일",
-   "headline": "",
-   "note": "",
+   "headline": "새벽 1시 20분부터 밤 9시 45분까지. 세네카 소개 사이트를 교육 서비스 만드는 분들이 알아보기 쉽게 다시 정리했어요.",
+   "note": "면접 연습, 시험 공부 앱까지 여러 곳을 한꺼번에 손본 긴 하루였어요.",
    "stats": {
     "commits": 67,
     "projects": 14,
@@ -20557,8 +22266,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "공개 사이트를 교육 서비스 파트너 중심으로 다시 짰어요. 모든 페이지의 위아래 메뉴를 하나로 맞추고, 첫 문장은 '새 학습자를 실제 이력에서 시작하게 해 준다'는 이점이 먼저 보이게 바꿨습니다. 지키기로 확정하지 않은 약속 문구는 뺐어요.\n\n시작 꾸러미도 접근하기 편하게 다듬고, 누구인지 알 수 없는 방문 횟수만 세도록 한 뒤 개인정보 안내에 그대로 적었습니다.",
+     "bullets": [
+      "사이트 구조와 메뉴 통일",
+      "첫 문장을 이해하기 쉽게",
+      "시작 꾸러미 사용성 개선과 인쇄용 요약",
+      "이름 없는 방문 횟수만 세고 안내에 명시"
+     ],
      "count": 17,
      "from": "01:19",
      "to": "10:28",
@@ -20708,10 +22422,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "maro_interview",
-     "ko": "maro_interview",
+     "ko": "마로 면접",
      "note": "",
-     "summary": "",
-     "bullets": [],
+     "summary": "면접 화면을 새로 꾸미고 가상의 면접관 얼굴을 넣었어요. 채점과 꼬리 질문이 엉뚱한 말을 하지 않는지 시험하는 장치를 만들고, 자기소개서에 안 적힌 것을 약점이라고 하던 버릇도 고쳤습니다. 원하는 사람만 연습 활동을 세네카 기록에 남길 수 있게 했어요.",
+     "bullets": [
+      "면접 화면과 결과 리포트 새 디자인",
+      "가상 면접관 인물",
+      "AI의 질문과 평가를 시험하는 장치",
+      "원할 때만 세네카와 연결"
+     ],
      "count": 12,
      "from": "01:42",
      "to": "21:41",
@@ -20823,7 +22542,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "SAT 문법 게임에서 긴 보기가 칸 밖으로 넘치거나 정답이 비쳐 보이던 문제를 고치고, 고쳐진 문제에 맞춰 해설들도 새로 맞췄어요.",
      "bullets": [],
      "count": 11,
      "from": "02:03",
@@ -20926,9 +22645,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "세네카 연결에서 동의와 해제가 제대로 지켜지도록 다시 검토해 고쳤고, 녹음이 어디로 가서 글이 되는지 화면에 분명히 알려 줍니다. 공부한 만큼 자라는 작은 낙서 마을도 만들었어요.",
      "bullets": [],
      "count": 7,
      "from": "01:44",
@@ -21001,7 +22720,7 @@ window.REPORT = {
      "repo": "suneung_lab",
      "ko": "수능 연구소",
      "note": "수능 대비 사이트",
-     "summary": "",
+     "summary": "수능 문제 해설에 기호가 그대로 보이던 것을 고치고, 검색과 문제 화면이 엉뚱한 결과를 돌려주던 문제도 바로잡았어요. 영어 지문의 빈칸과 보기를 읽어 들이는 방식도 손봤습니다.",
      "bullets": [],
      "count": 6,
      "from": "09:39",
@@ -21064,9 +22783,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "영어 모의 면접 도구에도 학생이 원할 때 세네카 기록과 연결하는 기능을 넣었어요.",
      "bullets": [],
      "count": 4,
      "from": "02:10",
@@ -21115,7 +22834,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "SSAT 시험을 화면과 종이 두 방식으로 연습하는 기능을 만들기 시작했어요.",
      "bullets": [],
      "count": 3,
      "from": "01:42",
@@ -21156,7 +22875,7 @@ window.REPORT = {
      "repo": "seneca_maro",
      "ko": "세네카 학습 앱",
      "note": "인적성 · 토익스피킹 · 글쓰기",
-     "summary": "",
+     "summary": "휴대폰에서 첫 화면이 옆으로 밀리던 것을 고치고, 화면 아래에 세네카 연결 링크를 달았어요.",
      "bullets": [],
      "count": 3,
      "from": "10:24",
@@ -21197,7 +22916,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "낙서와 세네카가 연결된 과정, 동료를 위한 검토 문서를 기록해 뒀어요.",
      "bullets": [],
      "count": 2,
      "from": "01:37",
@@ -21228,9 +22947,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "바깥 개발자가 시험해 볼 수 있는 비공개 연습 공간을 마련했어요.",
      "bullets": [],
      "count": 2,
      "from": "01:47",
@@ -21261,9 +22980,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상에 쓸 자료를 많이 만들었어요.",
      "bullets": [],
      "count": 247,
      "from": "01:31",
@@ -21301,7 +23020,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "보고 문서와 자료를 정리했어요.",
      "bullets": [],
      "count": 16,
      "from": "01:45",
@@ -21339,7 +23058,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 4,
      "from": "20:03",
@@ -21357,7 +23076,7 @@ window.REPORT = {
      "repo": "marolab",
      "ko": "마로랩 브랜드 작업",
      "note": "",
-     "summary": "",
+     "summary": "마로랩 브랜드 작업 파일 하나를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "10:39",
@@ -21375,7 +23094,7 @@ window.REPORT = {
   {
    "date": "2026-09-30",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "새벽 1시부터 저녁 8시 넘어까지. 같이 공부해서 마을을 키우는 '반 마을'을 만들고, 면접 연습의 질문을 더 자연스럽게 다듬었어요.",
    "note": "",
    "stats": {
     "commits": 21,
@@ -21535,10 +23254,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "초대 번호로 들어와 함께 마을을 짓는 '반 마을'을 만들었어요. 진짜로 공부한 시간만 쌓이도록 검토에서 나온 허점들을 막고, 우선 만든 사람만 쓰는 시범으로 열었습니다.",
+     "bullets": [
+      "초대 번호로 참여하는 반 마을",
+      "별명으로 보는 주간 게시판",
+      "실제 공부만 인정하도록 보강"
+     ],
      "count": 7,
      "from": "01:10",
      "to": "03:19",
@@ -21608,9 +23331,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "maro_interview",
-     "ko": "maro_interview",
+     "ko": "마로 면접",
      "note": "",
-     "summary": "",
+     "summary": "평범한 말인데 민감한 질문으로 잘못 걸러지던 것을 고쳤어요. 압박이 가장 센 단계의 꼬리 질문은 짧은 한 문장이 되도록 정하고, 너무 길면 한 번 더 만들게 했습니다.",
      "bullets": [],
      "count": 6,
      "from": "00:58",
@@ -21675,7 +23398,7 @@ window.REPORT = {
      "repo": "suneung_lab",
      "ko": "수능 연구소",
      "note": "수능 대비 사이트",
-     "summary": "",
+     "summary": "예전 형식의 수능 영어 문제에서 유형을 헷갈리거나 빈칸과 밑줄이 제대로 안 보이던 것을 고쳤어요.",
      "bullets": [],
      "count": 3,
      "from": "01:36",
@@ -21716,7 +23439,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "SAT 문법 게임에서 틀렸을 때 무엇이 왜 틀렸는지 그 보기에 맞게 알려 주도록 했어요.",
      "bullets": [],
      "count": 2,
      "from": "01:55",
@@ -21747,9 +23470,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "영어 모의 면접에서 면접관이 매번 같은 대꾸를 하던 것을, 학생의 답에 짧게 반응하고 다음 질문으로 넘어가게 바꿨어요. 학교별로 꼭 물어보는 질문도 반영했습니다.",
      "bullets": [],
      "count": 2,
      "from": "11:13",
@@ -21782,7 +23505,7 @@ window.REPORT = {
      "repo": "coya-poc",
      "ko": "코야",
      "note": "인생 시뮬레이션 게임 (개인 실험작)",
-     "summary": "",
+     "summary": "인생 게임을 열네 살부터 은퇴까지 시기마다 선택해 나가는 흐름으로 다시 만들었어요.",
      "bullets": [],
      "count": 1,
      "from": "02:30",
@@ -21805,9 +23528,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상에 쓸 자료를 만들었어요.",
      "bullets": [],
      "count": 73,
      "from": "03:14",
@@ -21841,7 +23564,7 @@ window.REPORT = {
      "repo": "suneung_corpus",
      "ko": "수능 기출 자료",
      "note": "",
-     "summary": "",
+     "summary": "수능 기출 자료를 정리했어요.",
      "bullets": [],
      "count": 35,
      "from": "02:04",
@@ -21859,7 +23582,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "세네카 홍보 문서를 손봤어요.",
      "bullets": [],
      "count": 4,
      "from": "20:13",
@@ -21877,7 +23600,7 @@ window.REPORT = {
   {
    "date": "2026-10-01",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "새벽 3시 반부터 저녁 8시까지. 학생들이 할 게임에서 AI 목소리 해설을 빼고, 글만으로도 똑같이 즐길 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 1,
@@ -21998,7 +23721,7 @@ window.REPORT = {
      "repo": "coya-poc",
      "ko": "코야",
      "note": "인생 시뮬레이션 게임 (개인 실험작)",
-     "summary": "",
+     "summary": "게임에서 AI가 읽어 주던 해설을 없앴어요. 글로 적힌 내용만으로 충분하고, 학생들이 할 게임이라 바깥 AI를 불러 쓰는 부분을 덜어 낸 거예요.",
      "bullets": [],
      "count": 1,
      "from": "03:56",
@@ -22021,9 +23744,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상을 만드는 폴더에서 그림과 글꼴 등 작업 파일을 손봤어요.",
      "bullets": [],
      "count": 86,
      "from": "03:39",
@@ -22061,7 +23784,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 5,
      "from": "20:03",
@@ -22079,7 +23802,7 @@ window.REPORT = {
   {
    "date": "2026-10-02",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "오후 4시 40분부터 저녁 6시 조금 전까지. 선생님이 링크 하나로 부모님께 모의 면접 녹음과 피드백을 보여 드릴 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 5,
@@ -22176,10 +23899,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
-     "bullets": [],
+     "summary": "모의 면접 결과를 부모님과 나누는 링크를 만들었어요. 선생님이 결과 화면에서 링크를 복사해 보내면, 부모님은 로그인 없이 답변을 하나씩 듣고 피드백을 읽을 수 있어요. 선생님이 원하면 언제든 공유를 멈출 수 있고요.\n\n링크 복사를 더 간편하게 하고, 빠르게 두 번 누르면 안 열리는 링크가 나가던 문제도 고쳤어요.",
+     "bullets": [
+      "로그인 없이 보는 부모님용 링크",
+      "면접 목록과 결과 화면에서 한 번에 복사",
+      "두 번 눌렀을 때 생기던 끊긴 링크 해결"
+     ],
      "count": 3,
      "from": "16:42",
      "to": "17:13",
@@ -22219,7 +23946,7 @@ window.REPORT = {
      "repo": "coya-poc",
      "ko": "코야",
      "note": "인생 시뮬레이션 게임 (개인 실험작)",
-     "summary": "",
+     "summary": "게임에서 결정을 내리는 카드마다 판단에 필요한 상황과 각 선택의 대가를 함께 보여 주게 했어요. 예전 버전에서 저장한 게임이 이어 할 때 멈추던 문제도 고쳤고요.",
      "bullets": [],
      "count": 2,
      "from": "17:27",
@@ -22250,9 +23977,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상 제작에 쓰는 그림과 화면 파일을 작업했어요.",
      "bullets": [],
      "count": 65,
      "from": "16:48",
@@ -22284,9 +24011,252 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-10-03",
+   "weekday": "토요일",
+   "headline": "낮 12시 10분부터 오후 1시 34분까지. 인스타그램을 보고 온 사람이 어느 서비스까지 이어지는지 알 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 4,
+    "projects": 5,
+    "files": 89,
+    "file_work_dirs": 1,
+    "added": 650,
+    "removed": 10,
+    "first": "12:10",
+    "last": "13:34",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 145,
+    "hours": 2.4,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 1
+   },
+   "times": [
+    "12:10",
+    "12:10",
+    "12:10",
+    "12:10",
+    "12:12",
+    "12:14",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:27",
+    "12:28",
+    "12:28",
+    "12:28",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:29",
+    "12:30",
+    "12:30",
+    "12:30",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:31",
+    "12:32",
+    "12:32",
+    "12:34",
+    "12:35",
+    "12:35",
+    "12:35",
+    "12:35",
+    "12:35",
+    "12:35",
+    "12:42",
+    "12:49",
+    "12:49",
+    "12:50",
+    "12:50",
+    "13:34"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "ocean_vector",
+     "ko": "포지 SAT",
+     "note": "학생용 무료 SAT 사이트 · forgesat.com",
+     "summary": "인스타그램에서 처음 들어온 사람이 SAT 서비스 가입까지 이어지는지 확인할 수 있게 했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "12:10",
+     "to": "12:10",
+     "files": 3,
+     "added": 157,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:10",
+       "s": "Track Instagram first-touch through Forge signup",
+       "f": 3,
+       "a": 157,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "suneung_lab",
+     "ko": "수능 연구소",
+     "note": "수능 대비 사이트",
+     "summary": "수능 서비스에도 인스타그램 방문이 실제 이용 시작으로 이어지는지 보는 장치를 붙였어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "12:10",
+     "to": "12:10",
+     "files": 4,
+     "added": 105,
+     "removed": 2,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:10",
+       "s": "Track Instagram attribution through Suneung activation",
+       "f": 4,
+       "a": 105,
+       "r": 2,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_maro",
+     "ko": "세네카 학습 앱",
+     "note": "인적성 · 토익스피킹 · 글쓰기",
+     "summary": "여러 학습 서비스에 걸쳐 인스타그램에서 온 흐름을 같은 방식으로 확인하게 했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "12:12",
+     "to": "12:12",
+     "files": 9,
+     "added": 287,
+     "removed": 6,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:12",
+       "s": "Track Instagram attribution across Maro products",
+       "f": 9,
+       "a": 287,
+       "r": 6,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "인스타그램에서 눌러 들어오면 원하는 서비스를 고를 수 있는 안내 페이지를 만들었어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "12:14",
+     "to": "12:14",
+     "files": 2,
+     "added": 101,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:14",
+       "s": "Add tracked Instagram product chooser (#58)",
+       "f": 2,
+       "a": 101,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함에 그림과 글꼴 같은 작업 자료를 정리했어요.",
+     "bullets": [],
+     "count": 72,
+     "from": "12:10",
+     "to": "13:34",
+     "files": 72,
+     "types": [
+      [
+       ".png",
+       30
+      ],
+      [
+       ".woff2",
+       20
+      ],
+      [
+       ".mjs",
+       10
+      ],
+      [
+       ".tsx",
+       7
+      ],
+      [
+       ".md",
+       2
+      ],
+      [
+       ".ps1",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-10-04",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "저녁 7시부터 10시까지. 학습 사이트의 문의 양식이 가짜 신청을 더 잘 가려내도록 손봤어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -22387,7 +24357,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "설명 요청 양식을 브라우저에서만 확인하지 않고 받는 쪽에서도 한 번 더 살펴 표시하게 했어요. 제대로 작성한 요청은 빠짐없이 전달돼요.",
      "bullets": [],
      "count": 2,
      "from": "19:12",
@@ -22418,9 +24388,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상용 그림과 화면 파일을 작업했어요.",
      "bullets": [],
      "count": 66,
      "from": "19:10",
@@ -22450,7 +24420,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "20:05",
@@ -22468,7 +24438,7 @@ window.REPORT = {
   {
    "date": "2026-10-05",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "저녁 7시 40분부터 8시까지. 짧은 강의로 공부 자료를 만들 때 실패하던 문제를 고쳤어요.",
    "note": "",
    "stats": {
     "commits": 1,
@@ -22528,9 +24498,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "짧은 강의를 문단마다 다른 주제로 나누면 주제가 모두 빠져 버려 자료가 안 만들어지던 것을 고쳤어요. 학생에게 줄 자료를 준비하다가 발견한 문제예요.",
      "bullets": [],
      "count": 1,
      "from": "19:45",
@@ -22553,9 +24523,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드 파일을 손봤어요.",
      "bullets": [],
      "count": 32,
      "from": "19:41",
@@ -22593,7 +24563,7 @@ window.REPORT = {
   {
    "date": "2026-10-06",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "새벽 2시 전부터 오후 4시 50분까지. 아이 읽기 공부에 소리 규칙부터 차근차근 배우는 과정을 새로 넣었어요.",
    "note": "",
    "stats": {
     "commits": 5,
@@ -22992,10 +24962,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "영어 읽기를 소리 규칙 순서대로 배우는 과정을 만들었어요. 단계별 수업지와, 배운 글자만으로 읽을 수 있는 작은 책들, 부모님이 읽어 주며 하는 소리 놀이, 1분 읽기까지 담았어요.\n\n사진을 여러 장 한꺼번에 올리면 중간에 끊기던 문제도 한 장씩 읽도록 바꿔서 해결했어요.",
+     "bullets": [
+      "소리 규칙을 차례로 배우는 9단계",
+      "배운 글자로만 읽는 작은 책",
+      "부모님과 하는 소리 놀이와 1분 읽기",
+      "여러 장 올릴 때 끊기던 문제 해결"
+     ],
      "count": 3,
      "from": "01:55",
      "to": "10:35",
@@ -23033,9 +25008,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "온라인 버전을 검토에서 나온 문제대로 고치고, 처음 온 사람이 헤매지 않도록 첫 화면과 버튼, 문구를 쉽게 다듬었어요. 한 기기에서 계정을 바꿔도 이전 사람의 자료가 남지 않게 안전장치도 더했어요.",
      "bullets": [],
      "count": 2,
      "from": "02:13",
@@ -23066,9 +25041,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상용 화면과 소리 파일을 많이 작업했어요.",
      "bullets": [],
      "count": 330,
      "from": "02:13",
@@ -23104,9 +25079,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드 파일을 손봤어요.",
      "bullets": [],
      "count": 37,
      "from": "01:54",
@@ -23144,7 +25119,7 @@ window.REPORT = {
   {
    "date": "2026-10-07",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "자정 넘어서부터 오후 4시 반까지. 강의 정리 서비스의 안전장치를 검토하고 고치기를 여러 번 반복하며 단단하게 만들었어요.",
    "note": "",
    "stats": {
     "commits": 16,
@@ -23258,10 +25233,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "계정 삭제나 연결 해제처럼 확실해야 하는 동작이 어떤 순간에도 제대로 끝나는지 따져 보고, 검토에서 나온 빈틈을 고친 뒤 다시 확인하는 일을 거듭했어요.\n\n메뉴에서 창을 닫으면 원래 자리로 돌아오게 하는 것 같은 사용 편의도 손봤어요.",
+     "bullets": [
+      "계정 삭제가 남김없이 끝나도록",
+      "연결 해제와 로그인이 겹쳐도 안전하게",
+      "검토, 수정, 재검토 반복",
+      "메뉴와 녹음 화면 사용성 개선"
+     ],
      "count": 12,
      "from": "01:48",
      "to": "16:30",
@@ -23371,9 +25351,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "연습지가 메뉴에서 잘 안 보이던 것을 고쳤어요. 위쪽 메뉴에 연습지를 넣고, 과목별로 나눠 보이게 하고, 연습할 것이 먼저 나오도록 순서를 바꿨어요.",
      "bullets": [],
      "count": 3,
      "from": "01:29",
@@ -23414,7 +25394,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "첫 화면을 누구에게나 열었어요. 한국어로 고정돼 있던 것을 보는 사람의 브라우저 언어에 맞추도록 바꿨어요.",
      "bullets": [],
      "count": 1,
      "from": "16:26",
@@ -23437,9 +25417,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드와 문서를 손봤어요.",
      "bullets": [],
      "count": 51,
      "from": "01:35",
@@ -23475,9 +25455,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상용 파일을 작업했어요.",
      "bullets": [],
      "count": 14,
      "from": "00:12",
@@ -23507,7 +25487,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "00:13",
@@ -23525,7 +25505,7 @@ window.REPORT = {
   {
    "date": "2026-10-08",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "밤 9시부터 10시 가까이까지. 짧은 영상과 홍보 자료 파일을 손본 날이에요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -23564,9 +25544,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상용 그림과 화면 파일을 작업했어요.",
      "bullets": [],
      "count": 11,
      "from": "21:07",
@@ -23596,7 +25576,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "21:13",
@@ -23614,7 +25594,7 @@ window.REPORT = {
   {
    "date": "2026-10-09",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "오후 2시 40분부터 밤 10시 15분까지. 모의 면접이 학생 본인 이야기만 읽도록 고치고, 여러 학습 도구의 기록을 이어 주는 연결을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 3,
@@ -23684,9 +25664,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "지원서를 읽을 때 상담 선생님 양식에 들어 있던 예시 답안까지 학생 것으로 읽어서, 하지도 않는 활동을 묻던 문제를 고쳤어요.",
      "bullets": [],
      "count": 1,
      "from": "14:51",
@@ -23711,7 +25691,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "배우는 사람이 여러 도구에서 쌓은 학습 흔적을 연결된 서비스가 이어서 읽을 수 있는 통로를 만들었어요. 본인이 어떤 도구와 연결돼 있는지도 볼 수 있어요. 아직은 내부에서만 만들고 시험한 단계예요.",
      "bullets": [],
      "count": 1,
      "from": "22:13",
@@ -23736,7 +25716,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "다른 학습 서비스가 세네카에 기록을 보내고 읽어 올 때 쓰는 연결 부품을 만들었어요.",
      "bullets": [],
      "count": 1,
      "from": "22:13",
@@ -23759,9 +25739,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드와 문서를 손봤어요.",
      "bullets": [],
      "count": 31,
      "from": "14:40",
@@ -23797,9 +25777,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "forge-shorts",
-     "ko": "forge-shorts",
+     "ko": "포지 짧은 영상",
      "note": "",
-     "summary": "",
+     "summary": "짧은 영상 화면 파일을 손봤어요.",
      "bullets": [],
      "count": 6,
      "from": "15:27",
@@ -23817,7 +25797,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 3,
      "from": "15:00",
@@ -23835,7 +25815,7 @@ window.REPORT = {
   {
    "date": "2026-10-10",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "오전 10시부터 오후 5시 반까지. 어제 만든 학습 기록 연결을 검토 의견대로 바로잡았어요.",
    "note": "",
    "stats": {
     "commits": 4,
@@ -23914,7 +25894,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "이름이 같은 두 앱을 하나로 착각하지 않도록 하는 등, 검토에서 지적된 문제들을 고쳤어요.",
      "bullets": [],
      "count": 3,
      "from": "10:03",
@@ -23955,7 +25935,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "그동안 따로 만들던 연결 부품 작업을 본래 버전과 합쳤어요.",
      "bullets": [],
      "count": 1,
      "from": "10:04",
@@ -23978,9 +25958,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드와 문서를 손봤어요.",
      "bullets": [],
      "count": 46,
      "from": "14:11",
@@ -24010,7 +25990,7 @@ window.REPORT = {
   {
    "date": "2026-10-11",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "저녁 6시 전부터 밤 10시 20분까지. 수학 학습 앱을 함께 개발할 수 있도록 공용 저장소를 열고 인수인계를 정리했어요.",
    "note": "",
    "stats": {
     "commits": 11,
@@ -24094,9 +26074,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "수학 학습 앱의 지금 모습을 함께 개발할 곳에 처음 올렸어요. 고칠 때마다 자동으로 검사가 돌게 하고, 같이 일할 사람이 바로 시작할 수 있게 안내를 정리했어요.",
      "bullets": [],
      "count": 11,
      "from": "21:04",
@@ -24199,9 +26179,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 코드와 문서를 손봤어요.",
      "bullets": [],
      "count": 44,
      "from": "17:54",
@@ -24235,7 +26215,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "21:11",
@@ -24251,9 +26231,149 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-10-12",
+   "weekday": "월요일",
+   "headline": "오후 3시 55분부터 밤 11시 26분까지. 수학 서비스가 공통 개발 도구를 정해진 버전으로 받아 쓰도록 맞췄어요.",
+   "note": "",
+   "stats": {
+    "commits": 5,
+    "projects": 2,
+    "files": 25,
+    "file_work_dirs": 1,
+    "added": 37,
+    "removed": 58,
+    "first": "15:55",
+    "last": "23:26",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 177,
+    "hours": 3.0,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "15:55",
+    "15:59",
+    "16:00",
+    "16:01",
+    "16:02",
+    "22:35",
+    "23:03",
+    "23:03",
+    "23:03",
+    "23:03",
+    "23:03",
+    "23:03",
+    "23:04",
+    "23:04",
+    "23:07",
+    "23:07",
+    "23:14",
+    "23:14",
+    "23:17",
+    "23:17",
+    "23:17",
+    "23:17",
+    "23:24",
+    "23:26"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "내 컴퓨터에 있는 복사본 대신, 정해 둔 버전의 공통 도구를 받아 쓰게 바꿨어요. 자동 점검에서도 문제없이 받아지도록 여러 번 손봤어요.",
+     "bullets": [],
+     "count": 5,
+     "from": "15:55",
+     "to": "16:02",
+     "files": 6,
+     "added": 37,
+     "removed": 58,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "15:55",
+       "s": "SDK: pin @seneca/sdk to a git commit instead of a local path",
+       "f": 6,
+       "a": 26,
+       "r": 53,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "SDK: resolve the pinned commit over https; CI authenticates with a credential helper",
+       "f": 1,
+       "a": 5,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "16:00",
+       "s": "CI: do not persist the checkout token so the SDK read token is used",
+       "f": 1,
+       "a": 3,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:01",
+       "s": "CI: expose the SDK read token to the whole job so npm's git calls can use it",
+       "f": 1,
+       "a": 3,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "16:02",
+       "s": "Merge pull request #6 from vindicainc/sdk-git-ref",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 작업 파일과 문서를 손봤어요.",
+     "bullets": [],
+     "count": 19,
+     "from": "22:35",
+     "to": "23:26",
+     "files": 19,
+     "types": [
+      [
+       ".tsx",
+       11
+      ],
+      [
+       ".ts",
+       5
+      ],
+      [
+       ".md",
+       2
+      ],
+      [
+       ".css",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-10-13",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "아침 8시 40분부터 저녁 6시 15분까지. 수학의 빈 기초를 찾아 메워 주는 방식을 설계하고, 둘러보기 화면을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 8,
@@ -24290,7 +26410,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "어느 수학 개념이 어느 개념 위에 쌓이는지 지도를 그리고, 막힌 곳을 진단해 고쳐 주는 방식을 함께 개발하는 분께 넘길 문서로 정리했어요.",
      "bullets": [],
      "count": 3,
      "from": "15:37",
@@ -24329,9 +26449,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "가상의 학생이 숙제를 하다 도움을 받고, 나중에 다시 확인받는 과정을 따라가 볼 수 있는 안내형 체험 화면을 합쳤어요.",
      "bullets": [],
      "count": 2,
      "from": "08:44",
@@ -24362,9 +26482,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "crucible_quiz",
-     "ko": "crucible_quiz",
+     "ko": "문학 퀴즈",
      "note": "",
-     "summary": "",
+     "summary": "희곡의 3막과 4막 인용문을 맞히는 퀴즈 사이트를 만들고, 한 문제 뒤에 터치가 안 먹던 것을 고쳤어요.",
      "bullets": [],
      "count": 2,
      "from": "08:54",
@@ -24395,9 +26515,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "면접마다 안 들어 본 질문이 먼저 나오게 하고, 질문 수를 크게 늘렸어요.",
      "bullets": [],
      "count": 1,
      "from": "14:56",
@@ -24422,7 +26542,7 @@ window.REPORT = {
   {
    "date": "2026-10-14",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "아침 8시부터 밤 11시 35분까지. 종이에 푼 수학 풀이를 사진으로 찍으면 처음 어긋난 줄을 짚어 주는 흐름을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 18,
@@ -24472,10 +26592,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "사진에 적힌 것을 그대로 옮겨 적는 일과, 맞고 틀림을 판단하는 일을 따로 나눴어요. 잘 안 보이는 부분은 사람에게 확인받고, 확인이 끝나면 처음으로 근거가 부족한 줄을 표시해 줘요.\n\n한번 틀린 것은 새로운 문제를 끝까지 풀어 통과해야 해결된 것으로 보도록 기준도 엄격하게 잡았어요.",
+     "bullets": [
+      "풀이 사진 읽기와 판단을 분리",
+      "흐릿한 부분은 직접 확인",
+      "처음 어긋난 줄 표시와 부모님용 메모",
+      "새 문제를 통과해야 해결로 인정"
+     ],
      "count": 9,
      "from": "15:46",
      "to": "17:42",
@@ -24561,9 +26686,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "시험 운영을 초대받은 사람만, 그리고 성인만 들어올 수 있게 준비하고, 검토하며 나온 문제를 확인했어요.",
      "bullets": [],
      "count": 5,
      "from": "17:33",
@@ -24618,9 +26743,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "시험 운영을 앞두고 하루 사진 수 제한과 개인정보 안내 화면을 만들고, 한글을 소리 원리대로 떼는 과정도 새로 넣었어요.",
      "bullets": [],
      "count": 2,
      "from": "17:48",
@@ -24651,9 +26776,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "crucible_quiz",
-     "ko": "crucible_quiz",
+     "ko": "문학 퀴즈",
      "note": "",
-     "summary": "",
+     "summary": "시험 범위 인용문만 골라 공부하는 방식을 추가했어요.",
      "bullets": [],
      "count": 1,
      "from": "08:07",
@@ -24678,7 +26803,7 @@ window.REPORT = {
      "repo": "seneca_maro",
      "ko": "세네카 학습 앱",
      "note": "인적성 · 토익스피킹 · 글쓰기",
-     "summary": "",
+     "summary": "같은 희곡으로 시간을 재고 글쓰기를 연습하는 안내 화면을 만들었어요.",
      "bullets": [],
      "count": 1,
      "from": "11:54",
@@ -24703,7 +26828,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "11:03",
@@ -24719,9 +26844,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "rejoin",
-     "ko": "rejoin",
+     "ko": "리조인",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 문서를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "15:23",
@@ -24739,7 +26864,7 @@ window.REPORT = {
   {
    "date": "2026-10-15",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "오전 9시 반부터 저녁 7시 가까이까지. 시험 운영 전에 지켜야 할 규칙을 살피고, 검토를 마친 것만 학생에게 나가도록 문을 걸었어요.",
    "note": "",
    "stats": {
     "commits": 22,
@@ -24788,10 +26913,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "아이들 정보와 접근성 같은 법과 정책 문제를 지금 만든 것에 비춰 정리했어요. 확인된 것과 아직 모르는 것을 구분해 두었고, 법률 자문이 필요한 부분은 그렇게 남겼어요.\n\n배포는 검사를 통과한 버전 하나를 정확히 지정해야만 나가게 했고, 검토 전인 수업 내용이 이어하기를 통해 새어 나가던 빈틈도 막았어요.",
+     "bullets": [
+      "법과 정책 쟁점 정리",
+      "검증된 버전만 배포",
+      "검토 전 내용은 학생에게 안 나가게"
+     ],
      "count": 14,
      "from": "09:33",
      "to": "18:52",
@@ -24917,9 +27046,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "부모님이 표시한 읽기 학습지가 제대로 저장되지 않던 것을 고치고, 한글 1분 읽기를 넣었어요. 처음 써 보는 가정을 위한 한 장짜리 안내지도 만들었어요.",
      "bullets": [],
      "count": 4,
      "from": "09:36",
@@ -24966,9 +27095,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "초대 제한이 잘못 설정돼도 문이 열리지 않고 닫히도록 하고, 문제가 생기면 안전하게 사이트를 잠깐 닫는 방법을 마련했어요. 거듭 확인한 뒤 통과시켰어요.",
      "bullets": [],
      "count": 4,
      "from": "09:36",
@@ -25017,7 +27146,7 @@ window.REPORT = {
   {
    "date": "2026-10-16",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "오전 10시부터 오후 5시 가까이까지. 희곡 시험 공부 사이트에 글쓰기 연습과 모범 개요를 더했어요.",
    "note": "",
    "stats": {
     "commits": 4,
@@ -25050,9 +27179,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "crucible_quiz",
-     "ko": "crucible_quiz",
+     "ko": "문학 퀴즈",
      "note": "",
-     "summary": "",
+     "summary": "에세이 주제 연습, 주장 문장에 대한 피드백, 근거 정리 틀을 넣고, 모범 개요 16편을 모아 뒀어요.",
      "bullets": [],
      "count": 3,
      "from": "10:12",
@@ -25091,9 +27220,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "선생님이 학생의 지원서를 직접 올릴 수 있게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "16:47",
@@ -25118,7 +27247,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "11:06",
@@ -25136,7 +27265,7 @@ window.REPORT = {
   {
    "date": "2026-10-17",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "아침 7시쯤 홍보 자료 문서를 손봤어요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -25167,7 +27296,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "07:09",
@@ -25185,7 +27314,7 @@ window.REPORT = {
   {
    "date": "2026-10-18",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "오전 11시 20분쯤. 모의 면접에 두 학교를 더 넣었어요.",
    "note": "",
    "stats": {
     "commits": 1,
@@ -25213,9 +27342,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "면접 연습 대상에 학교 두 곳을 추가했어요. 각 학교 공식 사이트에서 사실을 확인하고 넣었어요.",
      "bullets": [],
      "count": 1,
      "from": "11:20",
@@ -25240,7 +27369,7 @@ window.REPORT = {
   {
    "date": "2026-10-19",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "새벽 1시부터 오전 10시 15분까지. 틀린 학생에게 다음에 무엇을 가르칠지 정하는 방법을 조용히 비교해 보기 시작했어요.",
    "note": "",
    "stats": {
     "commits": 3,
@@ -25325,7 +27454,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "에세이를 다루는 연구 모델들을 살펴 정리하고, 보충 학습을 고르는 규칙을 학생에게는 영향 없이 뒤에서 시험해 보게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "01:09",
@@ -25348,9 +27477,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "두 가지 순위 방식을 뒤에서 나란히 비교하는 기능을 작은 범위로 넣었어요.",
      "bullets": [],
      "count": 1,
      "from": "01:09",
@@ -25375,7 +27504,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "공개 데이터 하나와 한국어 개발 안내를 기록실에 공유했어요.",
      "bullets": [],
      "count": 1,
      "from": "01:34",
@@ -25398,9 +27527,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-data-validation-20261019",
-     "ko": "zipper-data-validation-20261019",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "학습 데이터를 검증하는 자료를 정리했어요.",
      "bullets": [],
      "count": 51,
      "from": "01:26",
@@ -25432,9 +27561,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "patrick-kim",
-     "ko": "patrick-kim",
+     "ko": "개인 자료 정리",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 웹 문서 파일을 손봤어요.",
      "bullets": [],
      "count": 2,
      "from": "10:16",
@@ -25456,8 +27585,8 @@ window.REPORT = {
   {
    "date": "2026-10-20",
    "weekday": "화요일",
-   "headline": "",
-   "note": "",
+   "headline": "아침 9시부터 자정 가까이까지. 시험 연습을 중간에 나갔다 와도 이어지게 고치고, 보충 학습을 고르는 방법을 여러 갈래로 실험했어요.",
+   "note": "실험 폴더가 유난히 많이 생긴 날이에요.",
    "stats": {
     "commits": 16,
     "projects": 20,
@@ -28180,8 +30309,12 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
-     "bullets": [],
+     "summary": "실제로 써 본 사람이 알려 준 문제들을 고쳤어요. 한 문제를 풀고 나갔다가 돌아오면 저장된 게 없어 처음부터 다시 하게 되던 것을, 서버에 저장된 곳에서 이어지게 했어요.\n\n지문과 출처, 메모가 화면에서 뭉개져 보이던 것도 바로잡았어요.",
+     "bullets": [
+      "모의시험 이어 풀기",
+      "지문과 출처 줄 분리",
+      "메모와 문단 표시 오류 수정"
+     ],
      "count": 7,
      "from": "23:05",
      "to": "23:29",
@@ -28251,9 +30384,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "비교에 쓸 모델을 정확히 고정하고, 어떤 개입이 어떤 결과를 냈는지 기록을 남기게 했어요.",
      "bullets": [],
      "count": 3,
      "from": "09:25",
@@ -28294,7 +30427,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "보충 학습을 고르는 AI 방식과 직접 만든 규칙을 비교했고, 방식을 갈아 끼울 수 있게 했어요.",
      "bullets": [],
      "count": 2,
      "from": "09:25",
@@ -28327,7 +30460,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "수학 실수에 관한 데이터 추천과, 다음에 만들 것을 정리한 한국어 안내를 올렸어요.",
      "bullets": [],
      "count": 2,
      "from": "10:14",
@@ -28360,7 +30493,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "문제에서 단어가 두 번 겹쳐 보이는 오류를 자동 검사가 놓치던 것을 고쳤어요. 보기 길이를 따지는 검사가 멀쩡한 문제를 잘못 거르던 것도 손봤고요.",
      "bullets": [],
      "count": 2,
      "from": "23:32",
@@ -28391,9 +30524,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-math-data-study-20261020",
-     "ko": "zipper-math-data-study-20261020",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "수학 학습 데이터를 조사한 자료를 정리했어요.",
      "bullets": [],
      "count": 500,
      "from": "10:04",
@@ -28429,9 +30562,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-goal-ranking-20261020",
-     "ko": "seneca-goal-ranking-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "목표에 맞춰 순서를 정하는 실험 자료를 만들었어요.",
      "bullets": [],
      "count": 500,
      "from": "17:10",
@@ -28455,9 +30588,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-assessment-experiment-20261020",
-     "ko": "seneca-assessment-experiment-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "평가 방식을 시험한 자료를 정리했어요.",
      "bullets": [],
      "count": 482,
      "from": "17:10",
@@ -28485,9 +30618,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-external-ranking-20261020",
-     "ko": "seneca-external-ranking-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "바깥 자료를 이용한 순위 실험 파일을 작업했어요.",
      "bullets": [],
      "count": 370,
      "from": "19:57",
@@ -28523,9 +30656,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-diagnostic-benchmark-20261020",
-     "ko": "seneca-diagnostic-benchmark-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "진단 정확도를 견줘 보는 자료를 만들었어요.",
      "bullets": [],
      "count": 332,
      "from": "16:24",
@@ -28557,9 +30690,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-personalization-20261020",
-     "ko": "seneca-personalization-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "맞춤 학습 실험 자료를 정리했어요.",
      "bullets": [],
      "count": 111,
      "from": "21:37",
@@ -28591,9 +30724,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-context-benchmark-20261020",
-     "ko": "zipper-context-benchmark-20261020",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "앞뒤 맥락을 반영하는 방식을 견주는 자료를 만들었어요.",
      "bullets": [],
      "count": 110,
      "from": "15:53",
@@ -28629,9 +30762,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-ranking-v2-20261020",
-     "ko": "seneca-ranking-v2-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "순위 방식의 두 번째 시도 파일을 작업했어요.",
      "bullets": [],
      "count": 92,
      "from": "19:27",
@@ -28663,9 +30796,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-historical-interpretation-20261020",
-     "ko": "seneca-historical-interpretation-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "지난 기록을 어떻게 해석할지에 관한 실험 자료를 정리했어요.",
      "bullets": [],
      "count": 63,
      "from": "23:27",
@@ -28697,9 +30830,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-hidden-weakness-20261020",
-     "ko": "seneca-hidden-weakness-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "겉으로 안 드러나는 약점을 찾는 실험 자료를 정리했어요.",
      "bullets": [],
      "count": 43,
      "from": "23:00",
@@ -28731,9 +30864,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-intervention-study-20261020",
-     "ko": "zipper-intervention-study-20261020",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "어떤 도움이 효과 있는지 살펴본 자료를 정리했어요.",
      "bullets": [],
      "count": 25,
      "from": "12:03",
@@ -28769,9 +30902,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-transition-ranking-20261020",
-     "ko": "seneca-transition-ranking-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "다음 단계로 넘어가는 순서에 관한 실험 파일을 작업했어요.",
      "bullets": [],
      "count": 20,
      "from": "18:56",
@@ -28807,9 +30940,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-data-scout-20261020",
-     "ko": "seneca-data-scout-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "쓸 만한 데이터를 찾아 모은 자료를 정리했어요.",
      "bullets": [],
      "count": 17,
      "from": "18:22",
@@ -28833,9 +30966,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-ranking-design-20261020",
-     "ko": "seneca-ranking-design-20261020",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "순위 방식 설계 자료를 정리했어요.",
      "bullets": [],
      "count": 12,
      "from": "18:42",
@@ -28853,7 +30986,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "09:09",
@@ -28871,7 +31004,7 @@ window.REPORT = {
   {
    "date": "2026-10-21",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "오전 9시 반부터 저녁 8시 가까이까지. 모의시험 수학 화면에 공식표와 계산기를 갖춰 줬어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -28951,9 +31084,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "한 학교의 면접 질문 세 개를 일반 질문 모음에도 넣되, 같은 면접에서 두 번 묻지 않게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "09:31",
@@ -28978,7 +31111,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "써 본 사람의 의견대로 수학 영역에 공식표 버튼과 주관식 답 입력 안내를 넣고, 계산기를 옆에 붙여 쓸 수 있게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "15:51",
@@ -29001,9 +31134,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-ny-expansion-20261021",
-     "ko": "seneca-ny-expansion-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "뉴욕 쪽으로 넓히는 작업 자료를 정리했어요.",
      "bullets": [],
      "count": 15,
      "from": "18:57",
@@ -29027,9 +31160,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-repair-evidence-20261021",
-     "ko": "seneca-repair-evidence-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "틀린 것을 고친 근거에 관한 자료를 정리했어요.",
      "bullets": [],
      "count": 11,
      "from": "17:41",
@@ -29045,9 +31178,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-map-ranking-20261021",
-     "ko": "seneca-map-ranking-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "개념 지도를 이용한 순위 실험 파일을 작업했어요.",
      "bullets": [],
      "count": 10,
      "from": "15:41",
@@ -29067,9 +31200,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-assignment-mvp-20261021",
-     "ko": "seneca-assignment-mvp-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "과제 기능 초기 버전 자료를 만들었어요.",
      "bullets": [],
      "count": 7,
      "from": "18:37",
@@ -29093,9 +31226,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-mvp-loop-20261021",
-     "ko": "seneca-mvp-loop-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "초기 버전의 학습 흐름을 확인한 자료를 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "18:02",
@@ -29115,9 +31248,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-unlock-trials-20261021",
-     "ko": "seneca-unlock-trials-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "다음 단계를 여는 조건을 시험한 파일을 작업했어요.",
      "bullets": [],
      "count": 2,
      "from": "09:38",
@@ -29137,9 +31270,818 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-10-22",
+   "weekday": "목요일",
+   "headline": "새벽 0시 8분부터 밤 11시 43분까지. 선생님이 학습지를 올리면 문제를 읽고 다시 짚을 길을 보여 주는 미리보기를 만들었어요.",
+   "note": "",
+   "stats": {
+    "commits": 47,
+    "projects": 7,
+    "files": 370,
+    "file_work_dirs": 1,
+    "added": 49441,
+    "removed": 579,
+    "first": "00:08",
+    "last": "23:43",
+    "unpushed": 22
+   },
+   "effort": {
+    "minutes": 1013,
+    "hours": 16.9,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
+   },
+   "times": [
+    "00:08",
+    "00:10",
+    "00:13",
+    "00:16",
+    "00:17",
+    "00:18",
+    "00:32",
+    "00:33",
+    "00:37",
+    "00:40",
+    "00:42",
+    "00:44",
+    "02:04",
+    "02:05",
+    "08:37",
+    "08:38",
+    "08:38",
+    "08:39",
+    "08:39",
+    "08:39",
+    "08:41",
+    "08:41",
+    "08:43",
+    "08:43",
+    "08:43",
+    "08:43",
+    "08:43",
+    "08:43",
+    "08:47",
+    "08:47",
+    "08:47",
+    "08:47",
+    "08:47",
+    "08:47",
+    "08:47",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:48",
+    "08:49",
+    "08:49",
+    "08:51",
+    "08:51",
+    "08:51",
+    "08:51",
+    "08:51",
+    "08:51",
+    "08:52",
+    "08:54",
+    "08:54",
+    "08:54",
+    "08:54",
+    "08:54",
+    "08:54",
+    "08:54",
+    "10:46",
+    "10:46",
+    "10:46",
+    "10:49",
+    "10:49",
+    "10:49",
+    "10:50",
+    "10:50",
+    "10:50",
+    "10:50",
+    "10:51",
+    "10:53",
+    "10:53",
+    "10:56",
+    "10:56",
+    "10:56",
+    "10:56",
+    "10:56",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:57",
+    "10:58",
+    "10:58",
+    "10:58",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "10:59",
+    "11:02",
+    "11:02",
+    "11:02",
+    "11:02",
+    "11:02",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:03",
+    "11:04",
+    "11:04",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:05",
+    "11:08",
+    "11:08",
+    "11:08",
+    "11:09",
+    "11:09",
+    "11:09",
+    "11:38",
+    "11:38",
+    "11:38",
+    "11:38",
+    "11:39",
+    "13:13",
+    "13:14",
+    "14:17",
+    "14:21",
+    "14:25",
+    "14:26",
+    "14:26",
+    "14:28",
+    "14:28",
+    "14:30",
+    "14:31",
+    "14:31",
+    "14:34",
+    "14:35",
+    "14:37",
+    "14:37",
+    "14:39",
+    "14:41",
+    "14:45",
+    "14:46",
+    "14:57",
+    "14:58",
+    "15:05",
+    "15:05",
+    "15:09",
+    "15:37",
+    "15:37",
+    "15:39",
+    "15:41",
+    "15:44",
+    "15:44",
+    "15:44",
+    "15:44",
+    "15:45",
+    "15:45",
+    "15:47",
+    "15:47",
+    "15:48",
+    "17:52",
+    "17:52",
+    "17:53",
+    "17:57",
+    "18:05",
+    "18:09",
+    "18:09",
+    "18:12",
+    "18:13",
+    "18:17",
+    "18:18",
+    "18:21",
+    "18:24",
+    "18:24",
+    "18:30",
+    "18:49",
+    "18:49",
+    "18:49",
+    "18:49",
+    "18:49",
+    "18:49",
+    "18:49",
+    "18:50",
+    "18:51",
+    "18:52",
+    "18:54",
+    "18:54",
+    "18:54",
+    "19:53",
+    "19:53",
+    "19:53",
+    "19:53",
+    "19:54",
+    "19:55",
+    "19:55",
+    "19:55",
+    "19:56",
+    "19:57",
+    "19:57",
+    "19:57",
+    "19:58",
+    "19:58",
+    "20:11",
+    "20:12",
+    "20:22",
+    "20:24",
+    "20:24",
+    "20:25",
+    "20:27",
+    "20:30",
+    "20:34",
+    "20:35",
+    "20:35",
+    "20:36",
+    "22:43",
+    "22:44",
+    "23:16",
+    "23:16",
+    "23:17",
+    "23:20",
+    "23:21",
+    "23:21",
+    "23:23",
+    "23:24",
+    "23:25",
+    "23:27",
+    "23:32",
+    "23:37",
+    "23:37",
+    "23:37",
+    "23:43"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "선생님용 미리보기에 스캔한 학습지나 사진을 올리면, 문제를 읽어 교육 과정 기준에 맞는 보충 순서를 보여 줘요. 미국 여섯 개 주의 교육 과정과도 연결했어요.\n\n하던 학습지는 나중에 이어서 할 수 있고, 새 마스코트 디자인을 입혔어요. 혼자 공부하는 사람이 본체 계정으로 기록을 이어 가는 길도 열었어요.",
+     "bullets": [
+      "학습지 사진 읽기",
+      "여섯 개 주 교육 과정 연결",
+      "이어서 풀기",
+      "새 마스코트 디자인",
+      "실제 화면에서 확인"
+     ],
+     "count": 35,
+     "from": "00:08",
+     "to": "23:23",
+     "files": 88,
+     "added": 27766,
+     "removed": 465,
+     "unpushed": 20,
+     "tech": [
+      {
+       "t": "00:08",
+       "s": "Connect teacher sample preview to the private Modal ranker",
+       "f": 46,
+       "a": 4156,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "00:10",
+       "s": "Connect teacher sample preview to the private Modal ranker (#19)",
+       "f": 46,
+       "a": 4156,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "00:16",
+       "s": "Record teacher preview Modal release fb4be3b",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "00:18",
+       "s": "Record teacher preview Modal release fb4be3b (#20)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:32",
+       "s": "Apply Zippy brand kit to homepage and teacher preview",
+       "f": 11,
+       "a": 1310,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "00:33",
+       "s": "Keep step markers compact on phone layouts",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "00:37",
+       "s": "Apply Zippy branding to Zipper homepage and teacher preview (#21)",
+       "f": 11,
+       "a": 1310,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "00:40",
+       "s": "Record Zippy branding production release",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "00:42",
+       "s": "Record Zippy branding production release (#22)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:04",
+       "s": "Prototype advanced target planning on the shared learning engine",
+       "f": 5,
+       "a": 543,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:14",
+       "s": "Connect local learning routes to shared state curriculum graph",
+       "f": 15,
+       "a": 2036,
+       "r": 9,
+       "p": false
+      },
+      {
+       "t": "14:28",
+       "s": "Integrate state curriculum routes into the public teacher preview",
+       "f": 9,
+       "a": 294,
+       "r": 95,
+       "p": false
+      },
+      {
+       "t": "14:31",
+       "s": "Connect the teacher preview to six state curriculum routes (#24)",
+       "f": 28,
+       "a": 2872,
+       "r": 103,
+       "p": true
+      },
+      {
+       "t": "14:35",
+       "s": "Record curriculum preview production release and verification",
+       "f": 2,
+       "a": 63,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "14:37",
+       "s": "Preserve older preview records when another state task was opened first",
+       "f": 4,
+       "a": 39,
+       "r": 3,
+       "p": false
+      },
+      {
+       "t": "14:37",
+       "s": "Record curriculum preview production release and verification (#25)",
+       "f": 2,
+       "a": 63,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:39",
+       "s": "Merge remote-tracking branch 'origin/main' into codex/curriculum-legacy-resume",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "14:41",
+       "s": "Preserve older preview records when another state task was opened first (#26)",
+       "f": 4,
+       "a": 39,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "14:46",
+       "s": "Record final curriculum release and live verification",
+       "f": 2,
+       "a": 11,
+       "r": 10,
+       "p": false
+      },
+      {
+       "t": "15:05",
+       "s": "Add local worksheet reading and original-assignment intake contract",
+       "f": 11,
+       "a": 851,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:37",
+       "s": "Connect local worksheet OCR to the teacher learning preview",
+       "f": 27,
+       "a": 1200,
+       "r": 37,
+       "p": false
+      },
+      {
+       "t": "15:39",
+       "s": "Make worksheet selection visible at the preview entrance",
+       "f": 4,
+       "a": 2,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "15:41",
+       "s": "Let teachers use scanned worksheets and photos in the learning preview (#28)",
+       "f": 31,
+       "a": 2018,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "15:45",
+       "s": "Merge remote-tracking branch 'origin/main' into codex/curriculum-final-release-record",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:47",
+       "s": "Record live worksheet OCR release and complete-flow verification",
+       "f": 4,
+       "a": 151,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "15:48",
+       "s": "Record curriculum and worksheet OCR production releases (#27)",
+       "f": 5,
+       "a": 162,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "18:09",
+       "s": "Connect uploaded worksheet questions to standards-guided repair routes",
+       "f": 13,
+       "a": 373,
+       "r": 35,
+       "p": false
+      },
+      {
+       "t": "18:12",
+       "s": "Connect uploaded worksheet questions to standards-guided repair routes (#29)",
+       "f": 13,
+       "a": 373,
+       "r": 35,
+       "p": true
+      },
+      {
+       "t": "18:21",
+       "s": "Record worksheet standards route release and live verification",
+       "f": 3,
+       "a": 125,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "18:24",
+       "s": "Record worksheet standards route release and live verification (#30)",
+       "f": 3,
+       "a": 125,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "20:24",
+       "s": "Make worksheet assignments resumable and preserve replayed evidence",
+       "f": 22,
+       "a": 2325,
+       "r": 27,
+       "p": false
+      },
+      {
+       "t": "20:27",
+       "s": "Make worksheet assignments resumable and preserve replayed evidence (#31)",
+       "f": 22,
+       "a": 2325,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "20:35",
+       "s": "docs: record worksheet learning loop production verification",
+       "f": 2,
+       "a": 55,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "20:36",
+       "s": "docs: record worksheet learning loop production verification (#32)",
+       "f": 2,
+       "a": 55,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:23",
+       "s": "Connect self learner accounts and resume worksheet evidence through Seneca",
+       "f": 23,
+       "a": 729,
+       "r": 46,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "수학 서비스의 공개 내용과 다음 설계 계획, 역할 인계 사항을 문서로 남겼어요.",
+     "bullets": [],
+     "count": 4,
+     "from": "00:17",
+     "to": "23:43",
+     "files": 23,
+     "added": 3883,
+     "removed": 54,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:17",
+       "s": "Record live Modal model and teacher preview with active budget caps",
+       "f": 9,
+       "a": 232,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "00:44",
+       "s": "Record Zippy release and UI UX ownership handoff",
+       "f": 4,
+       "a": 42,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:05",
+       "s": "Record engine v2 plan and advanced learning prototype",
+       "f": 4,
+       "a": 126,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:43",
+       "s": "docs: reconcile Zipper routing and math judge integration handoff",
+       "f": 24,
+       "a": 3483,
+       "r": 30,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "스스로 동의한 학습자의 공부 기록이 다른 서비스에서도 꾸준히 이어지도록 연결했어요.",
+     "bullets": [],
+     "count": 3,
+     "from": "23:16",
+     "to": "23:27",
+     "files": 13,
+     "added": 1153,
+     "removed": 13,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "23:16",
+       "s": "Connect self-authorized learners to durable partner evidence",
+       "f": 16,
+       "a": 568,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "23:17",
+       "s": "Exercise binding authority migration in the database CI gate",
+       "f": 2,
+       "a": 9,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "23:27",
+       "s": "Connect authorized self learners to durable partner evidence (#62)",
+       "f": 17,
+       "a": 576,
+       "r": 6,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_sdk",
+     "ko": "세네카 개발 도구",
+     "note": "다른 앱들이 갖다 쓰는 공용 부품",
+     "summary": "여러 주가 함께 쓸 수 있는 수학 교육 과정 지도와, 혼자 공부하는 사람을 연결하는 기능을 공통 도구에 더했어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "13:13",
+     "to": "23:16",
+     "files": 24,
+     "added": 15245,
+     "removed": 34,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "13:13",
+       "s": "Add shared multi-state math curriculum graph and provenance",
+       "f": 49,
+       "a": 15046,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "23:16",
+       "s": "Add self-learner binding and fresh status to partner evidence client",
+       "f": 29,
+       "a": 199,
+       "r": 25,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "mock_interview",
+     "ko": "모의 면접",
+     "note": "",
+     "summary": "면접 연습에 여러 학교의 정보를 각 학교 공식 홈페이지로 확인해 넣었어요. 10학년에 들어가는 학생에게도 맞도록 질문을 고쳤어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "17:52",
+     "to": "17:53",
+     "files": 1,
+     "added": 1082,
+     "removed": 4,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "17:52",
+       "s": "Add Governor's, Portsmouth Abbey, Avon Old Farms, Westminster, Berkshire, Pomfret, Kent (facts verified on each school's own site, 2026-10-22)",
+       "f": 1,
+       "a": 1078,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "17:53",
+       "s": "School questions no longer assume a four-year stay (10th-grade entrants)",
+       "f": 1,
+       "a": 4,
+       "r": 4,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "herbartkita",
+     "ko": "출판사 사이트",
+     "note": "",
+     "summary": "단체 홈페이지에 청소년 글쓰기 상, 수상자, 글쓰기 워크숍, 모의 유엔 안내 페이지를 더했어요. 아직 안 정해진 내용은 미정으로 표시해 뒀어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "18:24",
+     "to": "18:24",
+     "files": 11,
+     "added": 312,
+     "removed": 9,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "18:24",
+       "s": "Add Young Writers Prize, Winners, Young Writer's Workshop, Hybrid MUN pages",
+       "f": 11,
+       "a": 312,
+       "r": 9,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 작업 자료를 많이 정리했어요.",
+     "bullets": [],
+     "count": 211,
+     "from": "00:13",
+     "to": "23:37",
+     "files": 211,
+     "types": [
+      [
+       ".json",
+       91
+      ],
+      [
+       ".py",
+       56
+      ],
+      [
+       ".txt",
+       20
+      ],
+      [
+       ".html",
+       14
+      ],
+      [
+       ".md",
+       8
+      ],
+      [
+       ".png",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-10-23",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "자정 조금 지나서부터 저녁 6시 반까지. 식 풀이에서 막힌 학생을 필요한 연습으로 잠깐 돌려보내 주는 수업 흐름을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 7,
@@ -29187,10 +32129,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "전개를 확인하는 도구를 학습지 확인 과정에 붙이고, 학생 답에 따라 달라지는 수업 반복 흐름을 만들었어요. 방정식을 풀다 곱셈이나 전개에서 막히면 그 부분을 먼저 배우고 돌아와요.\n\n어떤 가르침을 다음에 할지 고르는 작은 모델도 학습시켜 연결했어요.",
+     "bullets": [
+      "전개 확인과 학습지 연결",
+      "답에 따라 달라지는 수업",
+      "곱셈과 전개 보충 후 복귀",
+      "선생님 미리보기 화면"
+     ],
      "count": 6,
      "from": "00:23",
      "to": "18:33",
@@ -29252,9 +32199,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "해외 서버를 거치면 AI가 채점을 거절하던 문제를 서울에서 처리하도록 고정해 해결했어요.",
      "bullets": [],
      "count": 1,
      "from": "18:23",
@@ -29277,9 +32224,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-curriculum-release-notes",
-     "ko": "zipper-curriculum-release-notes",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "교육과정 배포 기록을 정리했어요.",
      "bullets": [],
      "count": 12,
      "from": "00:05",
@@ -29305,7 +32252,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "18:07",
@@ -29323,7 +32270,7 @@ window.REPORT = {
   {
    "date": "2026-10-24",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "오전 9시부터 낮 12시까지. 학생이 학습지를 올려 배우다가 나중에 이어서 할 수 있게 만들어 실제로 내보냈어요.",
    "note": "",
    "stats": {
     "commits": 21,
@@ -29419,10 +32366,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "올린 학습지로 배우는 내용이 계정에 저장돼 다시 이어지게 했어요. 인터넷이 끊겨 저장이 멈추면 되살리고, 저장에 실패하면 화면에 분명히 알려 줘요.\n\n과제를 다른 사람에게 비공개로 넘겨 이어 하게 하는 기능과 로그인 문제 수정도 반영했어요.",
+     "bullets": [
+      "학습지 수업 이어 하기",
+      "저장 실패를 화면에 표시",
+      "비공개 과제 넘겨주기",
+      "로그인 연결 오류 수정"
+     ],
      "count": 20,
      "from": "09:39",
      "to": "12:04",
@@ -29598,7 +32550,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "세네카 배포와 승인 상태를 기록해 뒀어요.",
      "bullets": [],
      "count": 1,
      "from": "09:09",
@@ -29621,9 +32573,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-curriculum-release-notes",
-     "ko": "zipper-curriculum-release-notes",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "교육과정 배포 기록을 정리했어요.",
      "bullets": [],
      "count": 47,
      "from": "09:07",
@@ -29661,7 +32613,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "09:05",
@@ -29679,7 +32631,7 @@ window.REPORT = {
   {
    "date": "2026-10-25",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "밤 10시쯤 홍보 자료 문서를 하나 손봤어요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -29709,7 +32661,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "22:07",
@@ -29727,7 +32679,7 @@ window.REPORT = {
   {
    "date": "2026-10-26",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "오전 10시부터 밤 11시 15분까지. 온라인 신문에 수업용 학습지 묶음을 내놓고, 모의 면접이 아이패드에서도 멈추지 않게 고쳤어요.",
    "note": "",
    "stats": {
     "commits": 9,
@@ -29805,7 +32757,7 @@ window.REPORT = {
      "repo": "argosyfinal",
      "ko": "아르고시 (최종본)",
      "note": "",
-     "summary": "",
+     "summary": "겹쳐 올라온 글을 정리하고, 신문으로 수업하는 학습지 21장과 책자를 공개했어요. 9월과 10월 기사 27편도 새로 실었어요.",
      "bullets": [],
      "count": 4,
      "from": "12:28",
@@ -29852,9 +32804,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "아이패드에서 면접관 목소리가 안 나오고 화면이 멈추던 문제를 고쳤어요. 녹음이나 업로드가 너무 오래 걸려도 화면이 붙잡히지 않게 했고요.",
      "bullets": [],
      "count": 2,
      "from": "10:12",
@@ -29887,7 +32839,7 @@ window.REPORT = {
      "repo": "jellyfishtracker",
      "ko": "해파리 추적기",
      "note": "",
-     "summary": "",
+     "summary": "첫 화면에 57초짜리 소개 영상과 영어 자막을 넣고, 논문을 '출판'이 아니라 '발표'했다고 정확하게 바로잡았어요.",
      "bullets": [],
      "count": 2,
      "from": "18:05",
@@ -29918,9 +32870,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "herbartkita",
-     "ko": "herbartkita",
+     "ko": "출판사 사이트",
      "note": "",
-     "summary": "",
+     "summary": "홈과 소개 화면에 신문의 무료 수업 자료를 안내했어요.",
      "bullets": [],
      "count": 1,
      "from": "13:03",
@@ -29943,9 +32895,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "jellyfix",
-     "ko": "jellyfix",
+     "ko": "해파리 게임",
      "note": "",
-     "summary": "",
+     "summary": "해파리 관련 폴더에서 그림과 자료 파일을 작업했어요.",
      "bullets": [],
      "count": 31,
      "from": "12:19",
@@ -29981,9 +32933,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "laptop_lessons",
-     "ko": "laptop_lessons",
+     "ko": "노트북 수업",
      "note": "",
-     "summary": "",
+     "summary": "수업 자료 화면 파일을 손봤어요.",
      "bullets": [],
      "count": 6,
      "from": "16:33",
@@ -30013,7 +32965,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 3,
      "from": "22:15",
@@ -30031,7 +32983,7 @@ window.REPORT = {
   {
    "date": "2026-10-27",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "오전 10시 가까이부터 밤 11시까지. 수학 학습 앱의 첫인상과 체험 흐름을 다듬고, 온라인 신문을 새 디자인으로 바꿨어요.",
    "note": "",
    "stats": {
     "commits": 37,
@@ -30097,10 +33049,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "먼저 예시를 보고, 수준을 고르고, 나중에 다시 오는 흐름으로 체험 화면을 바꿨어요. 대학 쪽 방문자는 강사용 체험으로 안내하고, 동의한 경우에만 학습 결과를 모으는 기능도 준비했어요. 그 수집은 아직 꺼 둔 상태예요.\n\n첫 화면에는 기초를 다지는 여정을 마스코트와 함께 보여 줘요.",
+     "bullets": [
+      "예시부터 보는 체험 흐름",
+      "대학 방문자용 안내",
+      "동의 기반 결과 기록 준비",
+      "새 첫 화면"
+     ],
      "count": 27,
      "from": "11:10",
      "to": "22:38",
@@ -30330,9 +33287,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "herbartkita",
-     "ko": "herbartkita",
+     "ko": "출판사 사이트",
      "note": "",
-     "summary": "",
+     "summary": "시 모음집 안내 화면을 만들고, 미정 항목의 표시와 메뉴를 깔끔하게 정리했어요.",
      "bullets": [],
      "count": 3,
      "from": "11:25",
@@ -30373,7 +33330,7 @@ window.REPORT = {
      "repo": "argosyfinal",
      "ko": "아르고시 (최종본)",
      "note": "",
-     "summary": "",
+     "summary": "신문 사이트를 진짜 신문 1면처럼 다시 디자인하고, 소식 받기 신청 칸을 달았어요.",
      "bullets": [],
      "count": 3,
      "from": "18:10",
@@ -30414,7 +33371,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "함께 개발하는 분께 넘기는 안내와 앞으로의 계획을 새로 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "09:48",
@@ -30445,9 +33402,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "새 게임 작업실을 만들고, 휴대폰에서 도는 3D 시험판을 세웠어요.",
      "bullets": [],
      "count": 2,
      "from": "22:46",
@@ -30480,7 +33437,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "20:05",
@@ -30498,7 +33455,7 @@ window.REPORT = {
   {
    "date": "2026-10-28",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "자정 반부터 밤 11시까지. 수학 앱에 미적분 준비 과정을 열고, 게임 작업실에는 걸어 다닐 수 있는 도시가 생겼어요.",
    "note": "",
    "stats": {
     "commits": 47,
@@ -30579,10 +33536,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "미적분 전 단계 과정을 실제 학습자용으로 연결하고, 연습장 메모와 선생님이 켜고 끄는 계산기를 더했어요.\n\n처음 온 학생과 선생님처럼 써 보면서 걸리는 곳을 고쳤고, 화면은 지금 풀 문제와 다음 행동에 집중하게 정리했어요.",
+     "bullets": [
+      "미적분 준비 과정 공개",
+      "연습장과 계산기",
+      "처음 쓰는 사람이 막히던 곳 수정",
+      "예전 풀이 기록 보존"
+     ],
      "count": 36,
      "from": "00:32",
      "to": "22:38",
@@ -30884,9 +33846,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "도시를 돌아다니고, 물리 실험 정원과 역사 자료관을 만져 볼 수 있게 했어요. 미국 현대사의 한 대통령 시절을 다루는 짧은 이야기와 말로 답하는 평가도 만들었는데, 선생님 일이 늘지 않아야 한다는 것을 원칙으로 적어 뒀어요.",
      "bullets": [],
      "count": 11,
      "from": "02:03",
@@ -30989,9 +33951,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "letter_hunters",
-     "ko": "letter_hunters",
+     "ko": "글자 사냥꾼",
      "note": "",
-     "summary": "",
+     "summary": "글자 찾기 게임 쪽 코드 파일을 손봤어요.",
      "bullets": [],
      "count": 5,
      "from": "19:18",
@@ -31025,7 +33987,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "20:02",
@@ -31043,7 +34005,7 @@ window.REPORT = {
   {
    "date": "2026-10-29",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "새벽 2시부터 밤 9시 반까지. 광고 이야기를 넘겨 보는 책 같은 사이트를 만들고, 수학 앱의 저장을 더 안전하게 했어요.",
    "note": "",
    "stats": {
     "commits": 22,
@@ -31093,9 +34055,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "식 전체를 한 번에 풀어 보게 하되 저장된 작업은 지켜지게 하고, 기관 담당자가 먼저 둘러보고 바로 메일로 문의할 수 있는 체험 화면을 냈어요.",
      "bullets": [],
      "count": 15,
      "from": "02:07",
@@ -31230,9 +34192,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "역사 게임을 장면 중심의 도트 그림 추리 마을로 바꿨어요. 밝은 휴대용 게임기 느낌이에요.",
      "bullets": [],
      "count": 3,
      "from": "03:26",
@@ -31271,9 +34233,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "happiness-engineered",
-     "ko": "happiness-engineered",
+     "ko": "광고 이야기 책",
      "note": "",
-     "summary": "",
+     "summary": "광고를 오려 붙인 스크랩북 같은 사이트를 만들었어요. 스크롤하면 책장이 넘어가고, 펼친 면마다 그림과 해설이 있어요.",
      "bullets": [],
      "count": 3,
      "from": "09:50",
@@ -31314,7 +34276,7 @@ window.REPORT = {
      "repo": "joyinads",
      "ko": "조이인애즈",
      "note": "블로그 · 홈페이지",
-     "summary": "",
+     "summary": "광고 에세이 사이트를 전용 디자인으로 새로 꾸몄어요.",
      "bullets": [],
      "count": 1,
      "from": "21:31",
@@ -31339,7 +34301,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 자료 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "21:11",
@@ -31357,7 +34319,7 @@ window.REPORT = {
   {
    "date": "2026-10-30",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "자정 반부터 거의 다시 자정까지. 선생님이 근거를 바로 보는 수학 앱 화면을 만들고, 요리책과 성게 지도 사이트도 새로 냈어요.",
    "note": "",
    "stats": {
     "commits": 31,
@@ -31954,10 +34916,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "선생님이 학생의 근거를 곧바로 확인하는 체험으로 다시 짜고, 학생과 가족 화면은 지금 할 과제가 분명하게 보이도록 바꿨어요.\n\n풀다 만 학습지가 저장되지 않는 일이 없게 자동 저장을 여러 겹으로 다듬었어요.",
+     "bullets": [
+      "선생님용 체험 새 단장",
+      "학생과 가족 화면 정리",
+      "자동 저장 안정화",
+      "화면에 보인 설명 기록"
+     ],
      "count": 12,
      "from": "09:52",
      "to": "23:59",
@@ -32067,9 +35034,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "마을에 꾸며진 실내와 인물 얼굴을 넣고, 화학 실험실과 역사 속 협상을 해 보는 시험판을 만들었어요.",
      "bullets": [],
      "count": 7,
      "from": "00:26",
@@ -32140,9 +35107,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "tropica-eats",
-     "ko": "tropica-eats",
+     "ko": "트로피카 이츠",
      "note": "",
-     "summary": "",
+     "summary": "온라인 요리책을 만들었어요. 자연 도감 같은 느낌으로 꾸미고, AI로 만든 요리 그림을 넣었어요.",
      "bullets": [],
      "count": 4,
      "from": "15:32",
@@ -32191,7 +35158,7 @@ window.REPORT = {
      "repo": "joyinads",
      "ko": "조이인애즈",
      "note": "블로그 · 홈페이지",
-     "summary": "",
+     "summary": "안 나오던 영상 다섯 개를 바꾸고, 에세이 15편을 고치고 8편을 새로 실었어요.",
      "bullets": [],
      "count": 3,
      "from": "15:17",
@@ -32232,7 +35199,7 @@ window.REPORT = {
      "repo": "invasive-urchin-tracker",
      "ko": "성게 추적기",
      "note": "",
-     "summary": "",
+     "summary": "늘어난 성게가 문제인 지역을 지도에 보여 주고, 지역별 채취 규칙을 안내하는 사이트로 다시 만들었어요.",
      "bullets": [],
      "count": 3,
      "from": "15:34",
@@ -32273,7 +35240,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "수업에서 있었던 일을 기록하고 다시 읽는 부품을 더하고, 오류를 더 정확히 알려 주게 했어요.",
      "bullets": [],
      "count": 2,
      "from": "23:25",
@@ -32304,9 +35271,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-teaching-run-20261030",
-     "ko": "seneca-teaching-run-20261030",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "가르치기 실행 시험에 쓴 파일을 작업했어요.",
      "bullets": [],
      "count": 500,
      "from": "23:26",
@@ -32330,9 +35297,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "gleanway",
-     "ko": "gleanway",
+     "ko": "글린웨이",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 화면과 코드 파일을 작업했어요.",
      "bullets": [],
      "count": 37,
      "from": "23:20",
@@ -32368,9 +35335,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "invasivorism-book",
-     "ko": "invasivorism-book",
+     "ko": "요리책 사이트",
      "note": "",
-     "summary": "",
+     "summary": "외래종을 먹는 것에 관한 책 자료를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "23:13",
@@ -32392,7 +35359,7 @@ window.REPORT = {
   {
    "date": "2026-10-31",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "자정부터 오후 3시까지. 학생 정보는 먼저 묻고 AI는 멈춰 두는 쪽으로 안전장치를 걸고, 바이올린 연습 앱을 새로 만들었어요.",
    "note": "",
    "stats": {
     "commits": 63,
@@ -32727,10 +35694,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "이어서 배운 내용과 실제로 보여 준 설명, 그 뒤의 결과를 동의한 경우에 기록하게 연결했어요. 선생님에게는 학생의 진행을, 가족에게는 다음 할 일을 알기 쉽게 보여 줘요.\n\n태블릿이나 종이에 쓴 수학을 읽어 주는 시연도 만들었어요. 사진을 바깥 AI로 읽는 기능은 명시적으로 켜야만 동작해요.",
+     "bullets": [
+      "동의 기반 수업 기록",
+      "선생님과 가족용 안내 정리",
+      "손글씨 수학 읽기 시연",
+      "바깥 AI 사진 읽기는 기본 꺼짐"
+     ],
      "count": 33,
      "from": "00:00",
      "to": "14:49",
@@ -33008,9 +35980,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "역사 속 협상을 탁자에 둘러앉아 하는 모습으로 바꾸고, 대표들이 안을 설명하고 토론하게 했어요.",
      "bullets": [],
      "count": 7,
      "from": "00:14",
@@ -33081,9 +36053,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_lookback",
-     "ko": "seneca_lookback",
+     "ko": "세네카 복습 도구",
      "note": "",
-     "summary": "",
+     "summary": "학생이 막혔을 때 어느 앞 단계를 되돌아봐야 하는지 추정하는 방법을 처음 만들고 시험했어요. 통과하지 못한 기준도 그대로 기록했어요.",
      "bullets": [],
      "count": 7,
      "from": "12:53",
@@ -33156,7 +36128,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "가입할 때 나이를 확인하고, 어리거나 나이를 모르면 AI 처리를 하지 않게 했어요. 수업 기록을 남기는 승인 절차도 넣었어요.",
      "bullets": [],
      "count": 4,
      "from": "00:14",
@@ -33205,7 +36177,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "학생 자료에 대한 AI 사용을 기본으로 멈추고, 저장 전에 나이와 나라를 먼저 묻게 했어요. 수학 문제 분류와 새 학습 엔진 소개 글도 준비했어요.",
      "bullets": [],
      "count": 4,
      "from": "14:01",
@@ -33254,7 +36226,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "주별 수학 교육과정 지도와 학습자 연결, 수업 기록 부품을 합쳤어요.",
      "bullets": [],
      "count": 3,
      "from": "00:01",
@@ -33293,9 +36265,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "violin_coach",
-     "ko": "violin_coach",
+     "ko": "바이올린 연습 도구",
      "note": "",
-     "summary": "",
+     "summary": "실시간 조율과 음 하나하나를 짚어 주는 바이올린 연습 앱을 만들었어요. 악보 위에 레슨 메모를 남기고 연주를 악보와 비교할 수 있어요.",
      "bullets": [],
      "count": 3,
      "from": "00:09",
@@ -33334,9 +36306,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "선생님 목록을 최근 활동 순으로 바꿔서, 이어 끝낸 면접이 끝낸 날에 보이게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "12:45",
@@ -33359,9 +36331,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "herbartkita",
-     "ko": "herbartkita",
+     "ko": "출판사 사이트",
      "note": "",
-     "summary": "",
+     "summary": "새로 나온 책 소식과 책, 저자 소개를 올렸어요.",
      "bullets": [],
      "count": 1,
      "from": "15:05",
@@ -33384,9 +36356,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-teaching-run-20261030",
-     "ko": "seneca-teaching-run-20261030",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "가르치기 실행 시험 기록을 정리했어요.",
      "bullets": [],
      "count": 230,
      "from": "00:00",
@@ -33422,9 +36394,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "laptop_lessons",
-     "ko": "laptop_lessons",
+     "ko": "노트북 수업",
      "note": "",
-     "summary": "",
+     "summary": "수업 자료의 그림과 화면 파일을 손봤어요.",
      "bullets": [],
      "count": 14,
      "from": "13:09",
@@ -33460,9 +36432,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "gleanway",
-     "ko": "gleanway",
+     "ko": "글린웨이",
      "note": "",
-     "summary": "",
+     "summary": "이 폴더의 화면 파일을 하나 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "00:27",
@@ -33480,7 +36452,7 @@ window.REPORT = {
   {
    "date": "2026-11-01",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "새벽 1시 14분부터 저녁 6시 50분까지. 수학 보충 학습 도구 '지퍼'가 손글씨를 더 잘 읽게 하고, 극한 단원과 새 풀이 연습장을 내놓았어요.",
    "note": "",
    "stats": {
     "commits": 96,
@@ -33616,10 +36588,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "일요일인데 지퍼에 손이 아주 많이 갔어요. 종이에 쓴 수식을 사진으로 읽을 때 회색 종이나 어두운 사진에서 자주 틀렸는데, 읽는 방식을 여러 가지로 비교해 보고 다듬었어요. 잘못 읽어도 학생이 직접 고칠 수 있어서, 쓴 풀이가 날아가지 않아요.\n\n새로 극한 단원을 넣었고, 큰 연습장에서 풀다가 필요할 때만 도우미를 부르는 화면도 만들었어요. 단원을 마치고 며칠 뒤에 다시 확인하는 문제도 붙였습니다. 사진 읽기 기능은 학생에게 안내하고 동의를 받은 뒤에 켜지게 했어요.",
+     "bullets": [
+      "어두운 사진·회색 종이의 손글씨 읽기 개선",
+      "잘못 읽은 부분은 학생이 직접 수정",
+      "극한 단원 추가",
+      "큰 연습장과 필요할 때 부르는 도우미",
+      "며칠 뒤 다시 확인하는 복습 문제"
+     ],
      "count": 57,
      "from": "01:14",
      "to": "16:00",
@@ -34089,9 +37067,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mercer-boston",
-     "ko": "mercer-boston",
+     "ko": "보스턴 자료",
      "note": "",
-     "summary": "",
+     "summary": "이 사이트의 원본을 여러 번 고쳐 올렸어요.",
      "bullets": [],
      "count": 12,
      "from": "03:51",
@@ -34204,7 +37182,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "무료 SAT 사이트의 수학 문제에 '어떤 실력을 재는 문제인지' 꼬리표를 붙이기 시작했어요. 표본 200문항을 따로 검토하고, 헷갈리는 것은 판정하고 맞는 항목이 없는 것은 비워 뒀습니다. AI 기능에는 AI를 쓴다는 안내와 어린이 개인정보 안내를 함께 달았어요.",
      "bullets": [],
      "count": 6,
      "from": "01:59",
@@ -34269,7 +37247,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "컴퓨터에만 남아 있던 문서와 자료들을 잃어버리지 않게 옮겨 두고, 무엇을 어디에 뒀는지 정리해 기록했어요.",
      "bullets": [],
      "count": 6,
      "from": "15:52",
@@ -34332,9 +37310,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "patrick-kim",
-     "ko": "patrick-kim",
+     "ko": "개인 자료 정리",
      "note": "",
-     "summary": "",
+     "summary": "비어 있던 한 사람의 개인 소개 사이트를 새로 만들었어요. 홈, 작업, 글, 게임, 소개의 다섯 페이지에 무대 조명 같은 움직임 효과를 넣고, 이야기를 고르며 읽는 작품도 올렸습니다. 처음 올렸을 때 옛 디자인이 남아 화면이 깨지던 것도 바로잡았어요.",
      "bullets": [],
      "count": 5,
      "from": "15:07",
@@ -34391,7 +37369,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "지퍼의 그날 상태와 확인한 범위, 맡은 사람을 회사 기록에 정리했어요.",
      "bullets": [],
      "count": 5,
      "from": "16:13",
@@ -34446,9 +37424,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "usagi-pet",
-     "ko": "usagi-pet",
+     "ko": "우사기 펫",
      "note": "",
-     "summary": "",
+     "summary": "우사기 캐릭터를 키우는 작은 휴대폰 앱을 만들었어요. 영어로 가볍게 말하기를 연습하면 말한 그대로 받아 적어 채점해 주고, 동전과 옷 갈아입히기, 모험 같은 놀이 요소도 넣었습니다.",
      "bullets": [],
      "count": 4,
      "from": "16:14",
@@ -34495,9 +37473,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "herbartkita",
-     "ko": "herbartkita",
+     "ko": "출판사 사이트",
      "note": "",
-     "summary": "",
+     "summary": "책 소개에 전자책 링크를 달았어요.",
      "bullets": [],
      "count": 1,
      "from": "01:14",
@@ -34520,9 +37498,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "seneca-local-engine-20261021",
-     "ko": "seneca-local-engine-20261021",
+     "ko": "세네카 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "분석 엔진 작업 파일을 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "01:33",
@@ -34542,9 +37520,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "limits-integration-evidence",
-     "ko": "limits-integration-evidence",
+     "ko": "극한 단원 점검 자료",
      "note": "",
-     "summary": "",
+     "summary": "극한 단원이 제대로 붙었는지 확인한 화면과 기록을 남겼어요.",
      "bullets": [],
      "count": 6,
      "from": "14:50",
@@ -34568,9 +37546,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "worksheet-recovery-evidence",
-     "ko": "worksheet-recovery-evidence",
+     "ko": "학습지 점검 자료",
      "note": "",
-     "summary": "",
+     "summary": "문제지 읽기를 확인한 사진 한 장을 남겼어요.",
      "bullets": [],
      "count": 1,
      "from": "14:43",
@@ -34588,7 +37566,7 @@ window.REPORT = {
   {
    "date": "2026-11-02",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "아침 10시부터 오후 4시 반까지. 다른 학습 서비스가 지퍼를 불러다 쓸 수 있는 통로를 열었고, 홈페이지 첫 화면도 지퍼 중심으로 바꿨어요.",
    "note": "",
    "stats": {
     "commits": 47,
@@ -34720,10 +37698,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "지금까지 지퍼는 지퍼 안에서만 가르쳤는데, 이제 다른 학습 서비스의 수업 중에도 지퍼의 '막힌 데를 찾아 되짚어 주는 과정'을 끼워 넣을 수 있게 했어요. 선생님 역할을 직접 해 볼 수 있는 체험 화면과 연결 설명서도 만들었습니다.\n\n처음 눌러 보며 발견한 설명의 빈틈을 메우고, 기초 연산을 다시 다지는 짧은 수업 스무 개도 초안으로 넣었어요.",
+     "bullets": [
+      "다른 서비스가 지퍼를 불러 쓰는 통로",
+      "직접 해 보는 체험 화면",
+      "기초 보충 수업 20개 초안",
+      "공개 교과서 자료를 쓸 수 있는 조건 확인"
+     ],
      "count": 14,
      "from": "09:59",
      "to": "15:55",
@@ -34851,7 +37834,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "이번 주 할 일 점검표를 만들고, 첫날 실행한 내용과 서비스가 실제로 잘 돌아가는지 확인한 결과를 회사 기록에 차곡차곡 적었어요.",
      "bullets": [],
      "count": 12,
      "from": "11:49",
@@ -34964,8 +37947,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "회사 홈페이지 첫 화면을 지퍼 중심으로 다시 만들고 글꼴도 새로 맞췄어요. 체험 화면은 길을 잃지 않게 한 갈래로 단순하게 바꿨습니다. 외부 도구를 연결할 때 동의가 저장되지 않던 문제를 고치고, 시연용 가상 학생 한 명도 만들었어요.",
+     "bullets": [
+      "첫 화면을 지퍼 중심으로",
+      "체험 화면을 한 갈래 흐름으로",
+      "연결 동의 저장 오류 수정",
+      "시연용 가상 학생 추가"
+     ],
      "count": 9,
      "from": "13:27",
      "to": "15:25",
@@ -35053,7 +38041,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "무료 SAT 사이트가 '다음에 뭘 할지' 알려 줄 때 지퍼의 되짚기 과정을 쓰도록 연결했어요. 최근 것만이 아니라 그동안 못 푼 문제 전체를 보고 골라 줍니다.",
      "bullets": [],
      "count": 4,
      "from": "14:45",
@@ -35100,9 +38088,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "1933년 3월을 다루는 역사 게임 수업을 인터넷에 올렸어요. 올린 상태에서도 토론 후 교사용 정리까지 끝낼 수 있게 고치고, 선생님이 볼 한 장짜리 준비 안내도 썼습니다.",
      "bullets": [],
      "count": 3,
      "from": "12:19",
@@ -35141,9 +38129,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "tropica-eats",
-     "ko": "tropica-eats",
+     "ko": "트로피카 이츠",
      "note": "",
-     "summary": "",
+     "summary": "'작가의 말' 부분에 섬에서 찍은 사진들을 더했어요.",
      "bullets": [],
      "count": 3,
      "from": "12:29",
@@ -35182,9 +38170,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "분석 엔진이 아직 틀리는 경우 두 가지를 설명서에 한계로 솔직하게 적었어요.",
      "bullets": [],
      "count": 1,
      "from": "12:27",
@@ -35207,9 +38195,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_lookback",
-     "ko": "seneca_lookback",
+     "ko": "세네카 복습 도구",
      "note": "",
-     "summary": "",
+     "summary": "무료 SAT 사이트의 풀이 기록으로 '어디서부터 막혔는지' 찾는 분석 틀을 다시 맞췄어요.",
      "bullets": [],
      "count": 1,
      "from": "16:26",
@@ -35232,9 +38220,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "limits-integration-evidence",
-     "ko": "limits-integration-evidence",
+     "ko": "극한 단원 점검 자료",
      "note": "",
-     "summary": "",
+     "summary": "극한 단원을 확인한 화면 자료를 모았어요.",
      "bullets": [],
      "count": 58,
      "from": "12:11",
@@ -35256,7 +38244,7 @@ window.REPORT = {
   {
    "date": "2026-11-03",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "낮 12시 20분부터 밤 11시 57분까지. 지퍼의 연결 기능을 정식으로 내놓고, 무료 SAT 사이트의 어렵던 '다섯 가지 진단'을 걷어냈어요.",
    "note": "",
    "stats": {
     "commits": 70,
@@ -35358,10 +38346,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "어제 만든 '다른 서비스에서 지퍼 쓰기'를 점검해서 정식으로 내놓았어요. 가상의 학생을 수없이 돌려 보고, 실력을 확인하는 새 문제를 최소 열다섯 개는 받아야 한다고 기준을 올렸습니다.\n\n극한 수업에서는 모르는 기호를 누르면 도우미가 설명해 주게 했고, 잘 안 보이던 기초 보충 수업은 첫 화면에서 바로 들어갈 수 있게 했어요. 체험 화면은 설명을 따라가며 볼 수 있게 다시 만들었습니다.",
+     "bullets": [
+      "연결 기능 정식 공개",
+      "수식 기호를 누르면 뜻 설명",
+      "약한 부분에서 해당 수업으로 바로 연결",
+      "기초 수업을 첫 화면에 노출",
+      "따라가며 보는 체험 화면"
+     ],
      "count": 25,
      "from": "12:21",
      "to": "23:55",
@@ -35577,7 +38571,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "시연 자료를 한국어로 준비하고, 그날 내린 결정과 다음에 먼저 할 일을 회사 기록에 남겼어요. 학교용 안내 문서 초안도 다듬었습니다.",
      "bullets": [],
      "count": 17,
      "from": "21:17",
@@ -35730,8 +38724,13 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
-     "bullets": [],
+     "summary": "학생이 읽어도 와닿지 않던 '다섯 가지 영역 진단'을 연습, 복습, 게임, 블로그까지 전부 걷어냈어요. 이제 이 사이트는 점수가 멈춘 학생을 위한 곳이라는 한 가지에 집중합니다. 지퍼를 소개하는 글도 새로 올렸고, 오답 카드가 화면에 제대로 안 그려지던 것도 고쳤어요.",
+     "bullets": [
+      "다섯 가지 진단 제거",
+      "지퍼 되짚기 과정 기록 남기기",
+      "오답 카드 표시 오류 수정",
+      "지퍼 소개 글 게시"
+     ],
      "count": 16,
      "from": "21:14",
      "to": "23:48",
@@ -35875,7 +38874,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "홈페이지의 제품 소개를 지금 모습에 맞게 고치고 숫자 표시 기준을 바로잡았어요. 상대방이 먼저 열어 보면 좋은 시연 안내 페이지도 만들었습니다.",
      "bullets": [],
      "count": 10,
      "from": "21:03",
@@ -35970,9 +38969,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "vindica-game-studio",
-     "ko": "vindica-game-studio",
+     "ko": "교육용 게임",
      "note": "",
-     "summary": "",
+     "summary": "교사용 안내지의 문구를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "21:31",
@@ -35995,9 +38994,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "분석 모형이 다루지 말아야 할 범위를 가려내는 안전장치를 실제 운영 쪽에 옮겨 넣었어요.",
      "bullets": [],
      "count": 1,
      "from": "22:09",
@@ -36022,7 +39021,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보에 쓸 글 자료를 정리했어요.",
      "bullets": [],
      "count": 3,
      "from": "21:00",
@@ -36038,9 +39037,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "limits-integration-evidence",
-     "ko": "limits-integration-evidence",
+     "ko": "극한 단원 점검 자료",
      "note": "",
-     "summary": "",
+     "summary": "극한 단원 확인 자료를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "21:05",
@@ -36058,7 +39057,7 @@ window.REPORT = {
   {
    "date": "2026-11-04",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "자정 직후부터 밤 11시 54분까지 거의 하루 종일. 지퍼를 여러 번 새로 내놓으며 한국어 화면을 열었고, 약한 부분을 더 정확히 짚게 했어요.",
    "note": "",
    "stats": {
     "commits": 84,
@@ -36169,10 +39168,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "하루 종일 지퍼를 다듬었어요. 학교에서 쓰는 수업 관리 시스템 안에서 숙제처럼 지퍼를 열 수 있게 했고, 학생이 따라가는 화면의 한국어판도 처음 만들었습니다.\n\n홈 화면은 생각만 설명하지 않고 실제 모습을 보여 주게 바꿨고, 주마다 같은 수학 개념을 어디에 배치하는지 비교하는 페이지도 냈어요. 계산기는 계산기로 답이 안 나오는 문제에서만 자유롭게 열리게 했습니다.",
+     "bullets": [
+      "학교 수업 시스템에서 열기",
+      "한국어 학생 화면",
+      "홈 화면 새 구성",
+      "주별 수학 기준 비교 페이지",
+      "문제에 따라 달라지는 계산기"
+     ],
      "count": 69,
      "from": "00:02",
      "to": "23:54",
@@ -36740,7 +39745,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "학교용 안내 문서를 계속 다듬고, 학교 계획서 양식과 관련 규정을 조사해 적어 뒀어요.",
      "bullets": [],
      "count": 8,
      "from": "00:07",
@@ -36819,9 +39824,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_lookback",
-     "ko": "seneca_lookback",
+     "ko": "세네카 복습 도구",
      "note": "",
-     "summary": "",
+     "summary": "'어디서 막혔는지' 추정하는 부분을 손봤어요. 같은 문제를 다시 본 것은 새 증거로 치지 않고, 오답 판독 결과는 확정이 아니라 참고 단서로만 반영합니다.",
      "bullets": [],
      "count": 5,
      "from": "00:37",
@@ -36878,7 +39883,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "홈페이지의 지퍼 링크를 모두 정식 주소로 바꿨어요.",
      "bullets": [],
      "count": 1,
      "from": "14:39",
@@ -36901,9 +39906,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "오답을 읽는 모형의 새 후보를 합쳤어요. 확실히 맞을 때만 수업을 정해 주고, 채점 결함도 고쳤습니다.",
      "bullets": [],
      "count": 1,
      "from": "15:16",
@@ -36928,7 +39933,7 @@ window.REPORT = {
   {
    "date": "2026-11-05",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "낮 11시 54분부터 밤 11시 59분까지. 선생님이 학생 한 명 한 명이 지금 어디쯤인지 볼 수 있는 화면을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 38,
@@ -37001,10 +40006,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "선생님용 화면을 바꿨어요. 학생 한 명의 상황을 먼저 보여 주고, 필요하면 반 전체에서 골라 볼 수 있어요. 학생이 수학 지도에서 어디에 있는지도 그려 줍니다. 칙칙해 보이던 화면에는 마스코트도 다시 데려왔어요.\n\n한국어판에는 우리나라 새 교육과정의 개념 지도와 교과서 용어를 넣었고, 어색하게 붙어 있던 '초안' 표시도 뗐습니다.",
+     "bullets": [
+      "학생 한 명 중심의 선생님 화면",
+      "수학 지도 위에 학생 위치 표시",
+      "한국 교육과정 개념 지도와 용어",
+      "다음에 만들 선생님 기능 설계"
+     ],
      "count": 25,
      "from": "11:54",
      "to": "23:58",
@@ -37220,7 +40230,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "남아 있던 SAT 수학 문제에도 꼬리표를 붙여 거의 전부에 '무엇을 재는 문제인지'가 달렸어요. 덕분에 틀린 문제와 같은 종류의 새 문제를 골라 줄 수 있게 됐습니다. 그 작업 기록은 사이트에서 보이지 않게 막았고, AI를 부르는 부분도 안정적으로 고쳤어요.",
      "bullets": [],
      "count": 10,
      "from": "14:56",
@@ -37315,9 +40325,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "모의 면접 앱이 쓰던 AI를 다른 것으로 바꿨어요.",
      "bullets": [],
      "count": 2,
      "from": "14:48",
@@ -37350,7 +40360,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "학교용 안내 문서에 실제 화면 사진을 넣어 고쳤어요.",
      "bullets": [],
      "count": 1,
      "from": "13:37",
@@ -37373,9 +40383,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-teacher-mock",
-     "ko": "zipper-teacher-mock",
+     "ko": "지퍼 교사 화면",
      "note": "",
-     "summary": "",
+     "summary": "선생님 화면의 시안 그림을 정리했어요.",
      "bullets": [],
      "count": 6,
      "from": "13:57",
@@ -37405,7 +40415,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 글 자료를 손봤어요.",
      "bullets": [],
      "count": 2,
      "from": "23:20",
@@ -37423,7 +40433,7 @@ window.REPORT = {
   {
    "date": "2026-11-06",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "새벽 0시 34분부터 밤 11시 50분까지. 지퍼에 반 만들기와 수업 저장이 생겼고, 미국 50개 주 수학 기준에서 수업을 찾아갈 수 있게 됐어요.",
    "note": "",
    "stats": {
     "commits": 92,
@@ -37616,10 +40626,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "선생님과 학생이 실제로 쓸 수 있는 뼈대가 생겼어요. 참여 번호로 반에 들어오고, 수업이 학생 계정에 저장되고, 선생님은 진짜 반 화면에서 다음 행동을 고를 수 있습니다.\n\n수업도 크게 늘었어요. 산수와 대수 사이를 메우는 수업, 영어 원문 수업, 한국어 수학 수업이 더해졌습니다. 미국 50개 주의 수학 기준을 훑어보고 맞는 수업으로 들어가는 길도 만들었어요. 정답이 늘 첫 번째 보기였던 것과 글자가 깨지던 것은 바로잡았습니다.",
+     "bullets": [
+      "참여 번호로 들어오는 반",
+      "수업이 계정에 저장",
+      "보충 수업 대폭 추가",
+      "50개 주 기준에서 수업 찾기",
+      "보기 순서·깨진 글자 수정"
+     ],
      "count": 73,
      "from": "00:40",
      "to": "23:50",
@@ -38219,7 +41235,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "미국 50개 주의 수학 기준을 확인된 자료로 묶어 다른 서비스도 쓸 수 있는 부품으로 만들었고, 수업과 기준을 실제 연결된 것끼리만 이어 줬어요.",
      "bullets": [],
      "count": 10,
      "from": "00:37",
@@ -38316,7 +41332,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "무료 SAT 사이트의 수학 문제에서 막히면 그 아래 기초까지 지퍼 수업으로 되짚어 가게 연결했어요. 문제 검수 AI가 표와 그림을 못 보고 멀쩡한 문제를 이상하다고 하던 것도 고쳤습니다.",
      "bullets": [],
      "count": 9,
      "from": "00:34",
@@ -38403,9 +41419,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "zipper-ela-materials",
-     "ko": "zipper-ela-materials",
+     "ko": "지퍼 연구 자료",
      "note": "",
-     "summary": "",
+     "summary": "영어 수업에 참고할 자료를 모아 정리했어요.",
      "bullets": [],
      "count": 52,
      "from": "14:45",
@@ -38433,9 +41449,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "classin-materials",
-     "ko": "classin-materials",
+     "ko": "온라인 수업 자료",
      "note": "",
-     "summary": "",
+     "summary": "온라인 수업 도구와 관련된 자료를 정리했어요.",
      "bullets": [],
      "count": 22,
      "from": "11:03",
@@ -38473,7 +41489,7 @@ window.REPORT = {
   {
    "date": "2026-11-07",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "새벽 0시 15분부터 밤 9시 12분까지. 지퍼 화면을 따뜻한 한 가지 디자인으로 통일하고, 손으로 쓴 풀이를 읽어 도와주는 흐름을 연결했어요.",
    "note": "",
    "stats": {
     "commits": 36,
@@ -38562,10 +41578,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "토요일에는 지퍼의 겉모습과 손글씨 읽기를 손봤어요. 화면마다 달랐던 색과 머리말을 따뜻한 한 가지 모양으로 맞추고, 색깔만으로 뜻을 전하던 곳은 없앴습니다.\n\n손으로 쓴 풀이를 AI가 읽으면 학생이 확인한 뒤 도움으로 이어지게 했고, 실제로 써 보며 잘 안 된 부분도 적어 뒀어요. 글을 써서 근거를 대는 과제 화면과, 출처를 밝힌 수학 교재 자료실도 넣었습니다.",
+     "bullets": [
+      "디자인 통일",
+      "손글씨 읽기 후 확인하고 도움받기",
+      "글쓰기 과제 화면(임시 저장 복구)",
+      "출처를 밝힌 수학 교재 연결"
+     ],
      "count": 30,
      "from": "00:15",
      "to": "21:12",
@@ -38821,7 +41842,7 @@ window.REPORT = {
      "repo": "seneca_sdk",
      "ko": "세네카 개발 도구",
      "note": "다른 앱들이 갖다 쓰는 공용 부품",
-     "summary": "",
+     "summary": "50개 주에서 쓰는 공개 교재 링크를 확인해 부품에 담고, 설명 문구와 출처가 빠지지 않게 했어요.",
      "bullets": [],
      "count": 5,
      "from": "00:36",
@@ -38876,9 +41897,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "mock_interview",
-     "ko": "mock_interview",
+     "ko": "모의 면접",
      "note": "",
-     "summary": "",
+     "summary": "긴 면접은 채점 결과가 중간에 잘리던 것을 고쳤어요.",
      "bullets": [],
      "count": 1,
      "from": "14:27",
@@ -38901,9 +41922,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "daniellab-ssat-vocab-book",
-     "ko": "daniellab-ssat-vocab-book",
+     "ko": "SSAT 단어책",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 단어책 원고를 정리했어요.",
      "bullets": [],
      "count": 26,
      "from": "09:59",
@@ -38948,7 +41969,7 @@ window.REPORT = {
   {
    "date": "2026-11-09",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "새벽 1시 31분부터 밤 9시 20분까지. 취업 서비스의 시범판을 만들고, 지퍼의 문제지 화면이 한국어로 말하게 했어요.",
    "note": "",
    "stats": {
     "commits": 69,
@@ -39149,8 +42170,14 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "자기가 한 일의 기록을 직접 골라 회사에 보여 주는 취업 서비스 시범판을 새로 만들었어요. 초대받은 사람만 들어오고, 확인된 회사만 볼 수 있고, 보내기 전에 미리 보고 가릴 수 있게 했습니다.\n\n다른 AI와 나눈 대화를 내 기록으로 가져오는 기능도 훨씬 튼튼하게 고쳤어요. 대화를 지우면 그 대화가 남긴 영향도 함께 거둬지고, 계정을 지우면 취업 서비스의 기록도 지워집니다.",
+     "bullets": [
+      "취업 서비스 시범판",
+      "보내기 전에 미리 보고 가리기",
+      "대화 가져오기 안정화",
+      "지우면 관련 기록까지 삭제",
+      "안전장치 강화와 시험 추가"
+     ],
      "count": 47,
      "from": "01:31",
      "to": "20:08",
@@ -39540,10 +42567,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "문제지를 풀 때 나오는 설명, 안내, 확인 문제, 화면 글자까지 한국어로 옮겼어요. 언어만 바뀌고 가르치는 판단은 영어판과 똑같게 맞췄습니다. 지퍼를 불러 쓰는 체험 화면은 가상의 과외 앱과 나란히 보는 하나의 이야기로 다시 만들었어요.",
+     "bullets": [
+      "문제지 화면 한국어화",
+      "영어판과 같은 판단 유지",
+      "체험 화면 새 이야기"
+     ],
      "count": 19,
      "from": "13:48",
      "to": "19:54",
@@ -39711,7 +42742,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "분석 모형을 새로 반영한 뒤 정한 다음 순서를 회사 기록에 적었어요.",
      "bullets": [],
      "count": 2,
      "from": "14:08",
@@ -39742,9 +42773,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "분석 모형을 새로 올릴 때는 승인을 거쳐야만 반영되게 만들었어요.",
      "bullets": [],
      "count": 1,
      "from": "14:06",
@@ -39767,9 +42798,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "classin-materials",
-     "ko": "classin-materials",
+     "ko": "온라인 수업 자료",
      "note": "",
-     "summary": "",
+     "summary": "온라인 수업 도구 관련 자료를 계속 정리했어요.",
      "bullets": [],
      "count": 59,
      "from": "15:36",
@@ -39805,9 +42836,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "daniellab-ssat-vocab-book",
-     "ko": "daniellab-ssat-vocab-book",
+     "ko": "SSAT 단어책",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 단어책 원고를 이어서 작업했어요.",
      "bullets": [],
      "count": 30,
      "from": "13:44",
@@ -39823,9 +42854,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "marimba-simulator",
-     "ko": "marimba-simulator",
+     "ko": "마림바 시뮬레이터",
      "note": "",
-     "summary": "",
+     "summary": "마림바를 흉내 내는 프로그램 파일을 만지며 작업했어요.",
      "bullets": [],
      "count": 13,
      "from": "17:56",
@@ -39863,7 +42894,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 글 자료를 손봤어요.",
      "bullets": [],
      "count": 1,
      "from": "20:07",
@@ -39881,7 +42912,7 @@ window.REPORT = {
   {
    "date": "2026-11-10",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "낮 11시 47분부터 저녁 6시 9분까지. 취업 서비스에서 회사가 사람을 먼저 찾아 초대할 수 있게 했어요. 본인이 허락한 경우에만요.",
    "note": "",
    "stats": {
     "commits": 41,
@@ -39956,8 +42987,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "일자리에 열려 있다고 스스로 표시한 사람은 확인된 회사가 찾아서 초대할 수 있게 했어요. 계정을 지우면 취업 기록도 함께 지워지게 마무리했고, 대화 가져오기의 약한 부분을 집중해서 고쳤습니다. 회사를 확인하는 절차와 첫 지원자용 안내서, 새 학습 도구의 설계 결정도 적어 뒀어요.",
+     "bullets": [
+      "동의한 사람만 찾아 초대하기",
+      "계정 삭제 시 취업 기록 삭제",
+      "대화 가져오기 안전장치 강화",
+      "회사 확인 절차와 지원자 안내"
+     ],
      "count": 26,
      "from": "11:49",
      "to": "17:19",
@@ -40179,9 +43215,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "가르치는 방법을 정하는 핵심 부분을 학생 화면에서 빼내 서버 안으로 옮겼어요. 한국어 방정식 풀이 화면을 내놓았고, 틀린 뒤에 문제가 두 번 보이던 것도 고쳤습니다.",
      "bullets": [],
      "count": 13,
      "from": "11:47",
@@ -40300,9 +43336,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "필기하며 공부하는 도구를 영어로도 쓸 수 있게 하고, 영어판 전용 주소를 붙였어요.",
      "bullets": [],
      "count": 2,
      "from": "12:54",
@@ -40333,9 +43369,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 메모를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "14:20",
@@ -40353,7 +43389,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료 하나를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "14:29",
@@ -40371,7 +43407,7 @@ window.REPORT = {
   {
    "date": "2026-11-11",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "오후 2시 53분부터 6시 6분까지. 처음 가입한 사람이 설문 없이도 자기 기록을 바로 가져와 시작할 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 8,
@@ -40419,8 +43455,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "가입 직후 화면을 바꿨어요. 몇 번 눌러 상황을 알려 주고, 쓰던 AI 대화를 가져오고, AI를 연결하는 순서예요. 무엇이 저장되고 무엇은 절대 나가지 않는지도 그 자리에서 알려 줍니다. 설문은 원하는 사람만 해요.\n\n취업 서비스 안에서 업무 연습 문제를 내는 기능도 만들어 봤는데, 이 서비스는 시험을 치르게 하는 곳이 아니라 이미 있는 증거를 읽는 곳이어야 한다고 보고 접어 두었습니다. 대화 가져오기의 알려진 빈틈 네 가지도 메웠어요.",
+     "bullets": [
+      "설문 없는 첫 시작 화면",
+      "저장되는 것과 안 나가는 것 안내",
+      "업무 연습 기능은 보류",
+      "가져오기 빈틈 네 가지 해결"
+     ],
      "count": 8,
      "from": "16:38",
      "to": "18:06",
@@ -40498,9 +43539,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 메모를 더 정리했어요.",
      "bullets": [],
      "count": 9,
      "from": "14:53",
@@ -40518,7 +43559,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "15:14",
@@ -40540,7 +43581,7 @@ window.REPORT = {
   {
    "date": "2026-11-12",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "아침 10시 8분부터 10분까지, 짧은 마무리. AI가 내 학습 기록에 내용을 더하려면 따로 허락을 받게 했어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -40573,7 +43614,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "AI를 연결할 때 '읽기만'과 '기록 추가까지'를 따로 고르게 했어요. 기록을 더하는 권한은 사용자가 직접 골라야만 생깁니다.",
      "bullets": [],
      "count": 2,
      "from": "10:10",
@@ -40606,7 +43647,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 글 자료를 정리했어요.",
      "bullets": [],
      "count": 2,
      "from": "10:08",
@@ -40616,6 +43657,720 @@ window.REPORT = {
       [
        ".md",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "weekday": "금요일",
+   "headline": "새벽 0시 11분부터 오후 4시 30분까지. 취업 기록 서비스의 회사용 화면을 만들고, 수학 서비스를 SAT와 느린 인터넷 환경으로 넓혔어요.",
+   "note": "",
+   "stats": {
+    "commits": 43,
+    "projects": 7,
+    "files": 247,
+    "file_work_dirs": 3,
+    "added": 20659,
+    "removed": 1013,
+    "first": "00:11",
+    "last": "16:30",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 551,
+    "hours": 9.2,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:11",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:13",
+    "00:19",
+    "00:21",
+    "00:21",
+    "00:27",
+    "00:35",
+    "00:43",
+    "00:44",
+    "00:53",
+    "01:00",
+    "01:00",
+    "01:02",
+    "01:03",
+    "01:04",
+    "01:06",
+    "01:06",
+    "01:06",
+    "01:06",
+    "01:06",
+    "01:06",
+    "01:08",
+    "01:19",
+    "01:32",
+    "01:32",
+    "01:33",
+    "01:54",
+    "01:56",
+    "01:56",
+    "01:58",
+    "02:01",
+    "02:11",
+    "02:11",
+    "02:16",
+    "02:16",
+    "02:16",
+    "02:16",
+    "02:17",
+    "02:18",
+    "02:19",
+    "02:25",
+    "02:26",
+    "02:28",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:29",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:30",
+    "02:32",
+    "02:32",
+    "02:34",
+    "02:34",
+    "02:37",
+    "02:41",
+    "02:43",
+    "02:43",
+    "02:43",
+    "02:46",
+    "02:58",
+    "02:58",
+    "09:34",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:40",
+    "09:53",
+    "09:55",
+    "09:55",
+    "09:57",
+    "09:57",
+    "10:00",
+    "10:02",
+    "10:17",
+    "10:25",
+    "10:30",
+    "10:30",
+    "14:03",
+    "14:06",
+    "14:07",
+    "14:08",
+    "14:08",
+    "14:08",
+    "14:12",
+    "14:21",
+    "14:23",
+    "14:23",
+    "14:26",
+    "14:27",
+    "14:28",
+    "14:28",
+    "14:28",
+    "14:28",
+    "14:30",
+    "14:30",
+    "14:30",
+    "14:30",
+    "14:30",
+    "14:33",
+    "14:35",
+    "14:36",
+    "14:36",
+    "14:36",
+    "14:36",
+    "14:36",
+    "14:36",
+    "14:37",
+    "14:37",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:42",
+    "14:44",
+    "14:44",
+    "14:46",
+    "14:48",
+    "14:48",
+    "14:49",
+    "14:49",
+    "14:49",
+    "14:49",
+    "15:17",
+    "15:17",
+    "15:19",
+    "15:21",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:29",
+    "15:32",
+    "15:33",
+    "15:57",
+    "15:58",
+    "16:04",
+    "16:11",
+    "16:12",
+    "16:13",
+    "16:13",
+    "16:15",
+    "16:29",
+    "16:30"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "취업 기록 서비스에 회사가 보는 안내 페이지를 만들었어요. 지원자가 공유를 거두면 무엇이 보이는지, 채용이 마감되면 공유도 끝나는지까지 챙겼어요.\n\n공개할 급여 범위와 신고 기능, 만나서 보여 줄 시연과 시범 운영을 어떻게 잴지에 대한 계획도 준비했어요.",
+     "bullets": [
+      "회사용 안내 페이지",
+      "마감되면 공유 종료",
+      "급여 범위 공개와 신고",
+      "시연과 시범 운영 계획"
+     ],
+     "count": 24,
+     "from": "00:19",
+     "to": "16:13",
+     "files": 29,
+     "added": 6669,
+     "removed": 559,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:19",
+       "s": "Site: drop the \"What it is not\" section from /careers/students",
+       "f": 1,
+       "a": 2,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "00:21",
+       "s": "Site: drop the \"What it is not\" section from /careers/students (#104)",
+       "f": 1,
+       "a": 2,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "01:02",
+       "s": "Careers: integrity notices in the employer's application view",
+       "f": 6,
+       "a": 381,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "01:04",
+       "s": "Site: Seneca Careers for employers (/careers/employers)",
+       "f": 4,
+       "a": 164,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:06",
+       "s": "Employers page: the withheld state shows that records were shared, not how many",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:32",
+       "s": "fix(extraction): raise `revised` recall on held-out goldens (prompt v1.6.1, spec §11h)",
+       "f": 4,
+       "a": 85,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "01:56",
+       "s": "Site: Seneca Careers for employers (/careers/employers) (#106)",
+       "f": 4,
+       "a": 164,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:56",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-employer-notices",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:11",
+       "s": "Careers: integrity notices in the employer's application view (#105)",
+       "f": 6,
+       "a": 381,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "02:11",
+       "s": "Merge remote-tracking branch 'origin/main' into fix/importer-revised-recall",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:28",
+       "s": "Importer: revised recall, prompt v1.6.1 (#107)",
+       "f": 4,
+       "a": 85,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "02:32",
+       "s": "Careers: one-command meeting demo (hub-local --demo), script, backup slides",
+       "f": 5,
+       "a": 913,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "02:34",
+       "s": "Careers: pilot measurement plan [skip ci]",
+       "f": 2,
+       "a": 122,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:34",
+       "s": "Careers: draft follow-ups table for the pilot (NOT APPLIED)",
+       "f": 1,
+       "a": 79,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:41",
+       "s": "Careers: pay range to publish, reports, sharing ends when a role closes",
+       "f": 10,
+       "a": 1537,
+       "r": 225,
+       "p": true
+      },
+      {
+       "t": "09:34",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-trust-controls",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:53",
+       "s": "ci: run the required checks for #110 (ready-for-review run was cancelled by a simultaneous push)",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:55",
+       "s": "Careers: pay range to publish, reports, sharing ends when a role closes (#110)",
+       "f": 10,
+       "a": 1537,
+       "r": 225,
+       "p": true
+      },
+      {
+       "t": "09:55",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-demo-kit",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:57",
+       "s": "Careers: one-command meeting demo, script, backup slides (#108)",
+       "f": 5,
+       "a": 913,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "09:57",
+       "s": "Merge remote-tracking branch 'origin/main' into docs/careers-pilot-measurement",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:00",
+       "s": "Careers: pilot measurement plan + draft follow-ups table, NOT APPLIED (#109)",
+       "f": 3,
+       "a": 201,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:12",
+       "s": "Hub: closed-role sharing shows as ended; merge-gate check for drafts",
+       "f": 5,
+       "a": 51,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "16:13",
+       "s": "Hub: closed-role sharing shows as ended; merge-gate check for drafts (#111)",
+       "f": 5,
+       "a": 51,
+       "r": 2,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "SAT 수학에서 틀린 문제와 비슷한 문제를 다시 풀고, 또 틀리면 앞 개념으로 돌아가는 화면을 만들었어요. 정답이 두 개가 될 수 있던 문제 문장도 고쳤어요.\n\n오래된 기기와 끊기는 인터넷에서도 학습지를 풀 수 있게 가볍게 만들고, 인도 교과서에 맞춘 연결과 영어·힌디어 입구도 준비했어요.",
+     "bullets": [
+      "SAT 수학 페이지",
+      "인터넷이 끊겨도 저장",
+      "인도 교과서 연결",
+      "모호한 문제 문장 수정"
+     ],
+     "count": 16,
+     "from": "00:21",
+     "to": "16:29",
+     "files": 75,
+     "added": 11307,
+     "removed": 419,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:21",
+       "s": "Merge pull request #204 from vindicainc/feat/zipper-sat-20261112",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:27",
+       "s": "Zipper SAT: a standalone page at /sat on Zipper's own engine and bank",
+       "f": 13,
+       "a": 1692,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:35",
+       "s": "Record production release 6c89db2 (Worker 7ad67446)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:44",
+       "s": "Merge pull request #206 from vindicainc/release/record-6c89db2",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:53",
+       "s": "Merge pull request #205 from vindicainc/feat/zipper-sat-standalone",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:08",
+       "s": "Record production release 850d0be (Worker 23d93360)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:19",
+       "s": "Merge pull request #207 from vindicainc/release/record-850d0be",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:43",
+       "s": "[skip ci] Plan: Zipper on cheap devices with spotty internet",
+       "f": 7,
+       "a": 529,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:43",
+       "s": "Zipper for India: NCERT crosswalk, concept map and worksheet labels",
+       "f": 11,
+       "a": 1181,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "10:30",
+       "s": "India front door, Indian English and Hindi; Grades 4-5 on the NCERT map",
+       "f": 59,
+       "a": 3886,
+       "r": 295,
+       "p": true
+      },
+      {
+       "t": "14:03",
+       "s": "Fix worksheet recovery guidance and preserve review evidence",
+       "f": 8,
+       "a": 64,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "14:40",
+       "s": "Offline worksheet path: lighter load, service worker, IndexedDB saves, shared devices",
+       "f": 54,
+       "a": 1740,
+       "r": 49,
+       "p": true
+      },
+      {
+       "t": "15:24",
+       "s": "Service worker kill switch and remote off switch",
+       "f": 16,
+       "a": 401,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "15:33",
+       "s": "Zipper SAT: reword three inequality stems that had two correct choices",
+       "f": 5,
+       "a": 168,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "16:11",
+       "s": "Worksheet repair lane: every line ready, needs a check, or unsupported",
+       "f": 35,
+       "a": 1644,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "16:29",
+       "s": "Merge pull request #212 from vindicainc/feat/worksheet-repair-lane",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "수학 문제의 정답을 컴퓨터가 다시 풀어 확인하고, 정답이 틀렸거나 둘 이상이면 통과시키지 않게 했어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "16:04",
+     "to": "16:15",
+     "files": 4,
+     "added": 1608,
+     "removed": 20,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "16:04",
+       "s": "Content gate: key-correctness check (report-only)",
+       "f": 4,
+       "a": 1583,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:15",
+       "s": "Content gate: key-correctness findings block by default",
+       "f": 3,
+       "a": 25,
+       "r": 20,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "ocean_vector",
+     "ko": "포지 SAT",
+     "note": "학생용 무료 SAT 사이트 · forgesat.com",
+     "summary": "SAT 문제를 틀리면 앞 개념을 확인해 고치고 다시 돌아오는 흐름과, 선생님용 보고서를 만들었어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "01:54",
+     "to": "01:54",
+     "files": 9,
+     "added": 1075,
+     "removed": 15,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:54",
+       "s": "Zipper loop: check an earlier idea after a miss, repair it, go back; report for a teacher (#27)",
+       "f": 9,
+       "a": 1075,
+       "r": 15,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더에서 그림과 문서, 화면 파일을 정리했어요.",
+     "bullets": [],
+     "count": 67,
+     "from": "00:11",
+     "to": "14:30",
+     "files": 67,
+     "types": [
+      [
+       ".png",
+       43
+      ],
+      [
+       ".md",
+       9
+      ],
+      [
+       ".html",
+       6
+      ],
+      [
+       ".pdf",
+       5
+      ],
+      [
+       ".mjs",
+       2
+      ],
+      [
+       ".txt",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함에 작업 기록과 그림을 정리했어요.",
+     "bullets": [],
+     "count": 56,
+     "from": "01:58",
+     "to": "16:30",
+     "files": 56,
+     "types": [
+      [
+       ".log",
+       40
+      ],
+      [
+       ".png",
+       9
+      ],
+      [
+       ".md",
+       3
+      ],
+      [
+       ".webp",
+       3
+      ],
+      [
+       ".mjs",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "research_notes",
+     "ko": "연구 노트",
+     "note": "",
+     "summary": "연구 노트를 정리했어요.",
+     "bullets": [],
+     "count": 7,
+     "from": "02:16",
+     "to": "02:19",
+     "files": 7,
+     "types": [
+      [
+       ".md",
+       7
       ]
      ]
     }
@@ -40678,7 +44433,7 @@ window.REPORT = {
   {
    "date": "2026-11-16",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "새벽 0시 23분부터 1시 10분까지. 학생 리포트 자료를 정리했어요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -40722,7 +44477,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트에 쓰는 자료 파일들을 만들고 정리했어요.",
      "bullets": [],
      "count": 15,
      "from": "00:23",
@@ -40748,7 +44503,7 @@ window.REPORT = {
   {
    "date": "2026-11-17",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "낮 1시 39분부터 밤 9시 2분까지. 취업 서비스를 처음부터 끝까지 눌러 보며 불편한 곳을 고치고, 시연 화면을 다듬었어요.",
    "note": "",
    "stats": {
     "commits": 4,
@@ -40805,7 +44560,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "직접 따라 해 보며 발견한 헷갈리는 글과 흐릿한 색을 고쳤어요. 공유할 때 회사에 보이게 될 제목이 그대로 보이게 했고, 시연용 예시는 실제 기능이 만들어 내는 모습과 똑같게 맞췄습니다. 남 앞에서 시연할 때는 엉뚱한 화면이 열리지 않게 잠갔어요.",
      "bullets": [],
      "count": 4,
      "from": "13:54",
@@ -40854,7 +44609,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 21,
      "from": "13:55",
@@ -40880,7 +44635,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 글 자료를 손봤어요.",
      "bullets": [],
      "count": 2,
      "from": "21:02",
@@ -40896,9 +44651,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 메모 하나를 남겼어요.",
      "bullets": [],
      "count": 1,
      "from": "13:39",
@@ -40914,9 +44669,954 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-11-18",
+   "weekday": "수요일",
+   "headline": "새벽 0시 5분부터 저녁 7시 22분까지. 취업 기록 서비스의 회사 화면을 '어떤 일을 해 봤는가' 중심으로 새로 짰어요.",
+   "note": "",
+   "stats": {
+    "commits": 31,
+    "projects": 6,
+    "files": 134,
+    "file_work_dirs": 2,
+    "added": 12857,
+    "removed": 3567,
+    "first": "00:05",
+    "last": "19:22",
+    "unpushed": 1
+   },
+   "effort": {
+    "minutes": 543,
+    "hours": 9.1,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:05",
+    "00:06",
+    "00:11",
+    "00:12",
+    "00:13",
+    "00:13",
+    "00:14",
+    "00:14",
+    "00:14",
+    "00:15",
+    "00:15",
+    "00:15",
+    "00:15",
+    "00:16",
+    "00:16",
+    "00:16",
+    "00:17",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:13",
+    "10:23",
+    "10:29",
+    "10:33",
+    "10:36",
+    "12:35",
+    "12:40",
+    "12:45",
+    "12:47",
+    "12:52",
+    "13:30",
+    "13:36",
+    "13:40",
+    "13:41",
+    "13:45",
+    "13:47",
+    "13:47",
+    "13:49",
+    "13:52",
+    "13:53",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:54",
+    "13:58",
+    "15:09",
+    "15:13",
+    "15:16",
+    "15:45",
+    "19:02",
+    "19:08",
+    "19:22"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "첫인상이나 점수식 판독은 없애고, 회사가 직무에 필요한 일들을 고르면 지원자가 관련 기록을 연결해 보여 주는 방식으로 바꿨어요. 설명용 가상 화면으로 둘러보는 시연 페이지도 만들었어요.\n\n홈페이지는 인생 단계에 따라 서비스가 이어지는 모습으로 새로 디자인하고, 모든 공개 페이지의 분위기를 맞췄어요.",
+     "bullets": [
+      "일 중심의 회사 화면",
+      "점수식 판독 제거",
+      "둘러보기 시연 페이지",
+      "홈페이지 새 디자인"
+     ],
+     "count": 27,
+     "from": "00:16",
+     "to": "19:08",
+     "files": 76,
+     "added": 12844,
+     "removed": 3562,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "00:16",
+       "s": "Careers: /careers/demo, a captioned employer walkthrough from fictional screenshots",
+       "f": 48,
+       "a": 397,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:16",
+       "s": "Careers: redesign /careers/employers and /careers/students around one story",
+       "f": 2,
+       "a": 302,
+       "r": 154,
+       "p": true
+      },
+      {
+       "t": "00:16",
+       "s": "Company page: describe Sungwon by role only (EN + KO)",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:17",
+       "s": "Describe Sungwon by role only everywhere on the site",
+       "f": 5,
+       "a": 5,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "10:23",
+       "s": "Site: life-stage timeline home, Seneca Careers redesign, /careers/demo walkthrough (#115)",
+       "f": 93,
+       "a": 1306,
+       "r": 469,
+       "p": true
+      },
+      {
+       "t": "10:29",
+       "s": "Merge remote-tracking branch 'origin/main' into feat/careers-preview",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:33",
+       "s": "test: never build the wrong presenter token equal to the real one",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "10:36",
+       "s": "Careers preview: demo matches R1, presenter mode, workspace fixes (#114)",
+       "f": 19,
+       "a": 1120,
+       "r": 375,
+       "p": true
+      },
+      {
+       "t": "12:35",
+       "s": "Home: horizontal life-stage journey with product logos, Shipped recently",
+       "f": 26,
+       "a": 1417,
+       "r": 461,
+       "p": true
+      },
+      {
+       "t": "12:40",
+       "s": "Home: horizontal life-stage journey with product logos, Shipped recently (#116)",
+       "f": 26,
+       "a": 1417,
+       "r": 461,
+       "p": true
+      },
+      {
+       "t": "12:52",
+       "s": "Home: use 낙서's blue ㄴ mark",
+       "f": 1,
+       "a": 1,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "13:30",
+       "s": "Home: use 낙서's blue ㄴ mark (#117)",
+       "f": 1,
+       "a": 1,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "13:36",
+       "s": "careers activities: rebase onto main, scoped row policies, O*NET row snapshots",
+       "f": 5,
+       "a": 89,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "13:40",
+       "s": "careers: employer profile backend, readings retired, request rule v4",
+       "f": 6,
+       "a": 433,
+       "r": 95,
+       "p": true
+      },
+      {
+       "t": "13:41",
+       "s": "Home: Seneca Studios gets its own mark (Studio S)",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "13:45",
+       "s": "careers workspace: employer profile overview, candidate link picker, reading forms removed",
+       "f": 5,
+       "a": 962,
+       "r": 232,
+       "p": true
+      },
+      {
+       "t": "13:47",
+       "s": "careers tests: shared records open with the application; readings answer 410",
+       "f": 4,
+       "a": 132,
+       "r": 162,
+       "p": true
+      },
+      {
+       "t": "13:47",
+       "s": "careers pages: no first or second impression; hero record as readable text",
+       "f": 3,
+       "a": 25,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "13:49",
+       "s": "careers demo: role activities and linked records in the local demo; profile rows stack in a narrow pane",
+       "f": 5,
+       "a": 48,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "13:52",
+       "s": "careers: demo walk for the new flow, profile row polish, design spec",
+       "f": 5,
+       "a": 604,
+       "r": 41,
+       "p": true
+      },
+      {
+       "t": "13:53",
+       "s": "Home: Seneca Studios gets its own mark (Studio S) (#118)",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "13:58",
+       "s": "careers demo page and docs: the new flow, new screenshots, readings retired",
+       "f": 76,
+       "a": 82,
+       "r": 95,
+       "p": true
+      },
+      {
+       "t": "15:09",
+       "s": "careers: curated O*NET list reviewed (four tasks removed); activities migration applied",
+       "f": 4,
+       "a": 18,
+       "r": 32,
+       "p": true
+      },
+      {
+       "t": "15:13",
+       "s": "rls test: hand-seed the Careers activities table",
+       "f": 1,
+       "a": 4,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:16",
+       "s": "Careers: employer profile by activity, readings retired, request rule v4 (#119)",
+       "f": 107,
+       "a": 4050,
+       "r": 645,
+       "p": true
+      },
+      {
+       "t": "15:45",
+       "s": "careers docs: pilot measurement plan rewritten around Vindica's own follow-up [skip ci]",
+       "f": 4,
+       "a": 125,
+       "r": 60,
+       "p": true
+      },
+      {
+       "t": "19:08",
+       "s": "Site: every public page in the home page's style",
+       "f": 13,
+       "a": 301,
+       "r": 196,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "ocean_vector",
+     "ko": "포지 SAT",
+     "note": "학생용 무료 SAT 사이트 · forgesat.com",
+     "summary": "SAT 서비스 첫 화면의 큰 문구가 휴대전화에서 화면 밖으로 잘리던 것을 고쳤어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "12:45",
+     "to": "12:47",
+     "files": 1,
+     "added": 4,
+     "removed": 0,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "12:45",
+       "s": "Landing: let the hero headline wrap on phones",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:47",
+       "s": "Landing: let the hero headline wrap on phones (#29)",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "mock_interview",
+     "ko": "모의 면접",
+     "note": "",
+     "summary": "면접 연습에 새 면접관 두 명의 목소리와 얼굴 그림을 더했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "19:02",
+     "to": "19:02",
+     "files": 3,
+     "added": 5,
+     "removed": 1,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "19:02",
+       "s": "Two new interviewers: Marcus and Elena (ElevenLabs shared voices, generated portraits)",
+       "f": 3,
+       "a": 5,
+       "r": 1,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "본체 계정 연결은 켜져 있지만 아직 실제 학습자가 쓰지는 않는다고 설명서를 바로잡았어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "19:22",
+     "to": "19:22",
+     "files": 1,
+     "added": 4,
+     "removed": 4,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "19:22",
+       "s": "README: Seneca connection is configured in production, unused by real learners [skip ci]",
+       "f": 1,
+       "a": 4,
+       "r": 4,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더의 그림과 문서를 손봤어요.",
+     "bullets": [],
+     "count": 50,
+     "from": "00:12",
+     "to": "13:54",
+     "files": 50,
+     "types": [
+      [
+       ".png",
+       42
+      ],
+      [
+       ".txt",
+       3
+      ],
+      [
+       ".mjs",
+       1
+      ],
+      [
+       ".json",
+       1
+      ],
+      [
+       ".md",
+       1
+      ],
+      [
+       ".pptx",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "research_notes",
+     "ko": "연구 노트",
+     "note": "",
+     "summary": "연구 노트의 문서를 손봤어요.",
+     "bullets": [],
+     "count": 3,
+     "from": "00:05",
+     "to": "00:11",
+     "files": 3,
+     "types": [
+      [
+       ".md",
+       2
+      ],
+      [
+       ".txt",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "weekday": "목요일",
+   "headline": "오전 10시 3분부터 밤 9시 35분까지. 수학 풀이 점검이 적분까지 읽게 되었고, 책을 읽고 이야기 나누는 새 서비스를 열었어요.",
+   "note": "",
+   "stats": {
+    "commits": 27,
+    "projects": 7,
+    "files": 113,
+    "file_work_dirs": 3,
+    "added": 14687,
+    "removed": 714,
+    "first": "10:03",
+    "last": "21:35",
+    "unpushed": 2
+   },
+   "effort": {
+    "minutes": 626,
+    "hours": 10.4,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 2
+   },
+   "times": [
+    "10:03",
+    "10:11",
+    "10:13",
+    "10:13",
+    "10:25",
+    "10:45",
+    "11:44",
+    "11:52",
+    "11:53",
+    "11:53",
+    "11:55",
+    "12:10",
+    "12:11",
+    "15:16",
+    "15:18",
+    "15:18",
+    "15:32",
+    "16:18",
+    "16:34",
+    "16:35",
+    "16:36",
+    "16:37",
+    "16:37",
+    "16:40",
+    "16:40",
+    "16:40",
+    "16:40",
+    "16:41",
+    "16:41",
+    "16:42",
+    "16:44",
+    "16:52",
+    "17:05",
+    "17:23",
+    "17:29",
+    "17:40",
+    "17:52",
+    "18:17",
+    "18:18",
+    "18:24",
+    "18:32",
+    "18:42",
+    "18:55",
+    "18:55",
+    "18:55",
+    "18:55",
+    "19:00",
+    "19:00",
+    "19:05",
+    "19:11",
+    "19:12",
+    "19:12",
+    "19:16",
+    "20:35",
+    "20:40",
+    "21:28",
+    "21:28",
+    "21:28",
+    "21:35"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "넓이와 적분 학습지를 알아보기만 하던 것에서, 풀이를 한 줄씩 점검할 수 있게 만들었어요. 다항식에 이어 삼각함수, 지수, 로그, 제곱근, 표로 주어진 합까지 읽어요.\n\n미적분 학습지에서 깨진 조각이 문제처럼 나오던 것도 막았고, 고친 것들은 실제 서비스에 내보냈어요.",
+     "bullets": [
+      "적분 풀이 줄 단위 점검",
+      "읽을 수 있는 함수 확대",
+      "깨진 문제 조각 차단"
+     ],
+     "count": 16,
+     "from": "10:13",
+     "to": "21:35",
+     "files": 30,
+     "added": 3355,
+     "removed": 169,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:13",
+       "s": "Record production release c16a234 (Worker c1b79df4)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:25",
+       "s": "Merge pull request #220 from vindicainc/release/record-c16a234",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:32",
+       "s": "Recognise integrals and derivatives worksheets; stop offering garbled calculus fragments",
+       "f": 36,
+       "a": 423,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "16:18",
+       "s": "Merge pull request #221 from vindicainc/fix/calculus-worksheet-topics",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:34",
+       "s": "Record production release a445427 (Worker 29209643)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:44",
+       "s": "Merge pull request #222 from vindicainc/release/record-a445427",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:40",
+       "s": "Check area and integral work: Riemann sums and definite integrals, line by line",
+       "f": 15,
+       "a": 1166,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "17:52",
+       "s": "Merge pull request #223 from vindicainc/feat/integrals-checker",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:17",
+       "s": "Record production release bb5705a (Worker 3b491ca1)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:18",
+       "s": "Integrals checker: read a line that starts with several calls (f(0) + f(0.5) = …, F(3) - F(1) = …)",
+       "f": 2,
+       "a": 8,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "18:24",
+       "s": "Merge pull request #224 from vindicainc/release/record-bb5705a",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:32",
+       "s": "Merge branch 'main' into fix/integrals-call-heads",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:42",
+       "s": "Merge pull request #225 from vindicainc/fix/integrals-call-heads",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:00",
+       "s": "Record production release d12541d (Worker 9679523f)",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:12",
+       "s": "Merge pull request #226 from vindicainc/release/record-d12541d",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:35",
+       "s": "Integrals checker: trig, exponential, log and root functions, and Riemann sums from a table",
+       "f": 17,
+       "a": 1754,
+       "r": 105,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "취업 기록 서비스에 성적표의 수강 과목을 직무와 연결해 보여 주고, 준비 상태 검토와 첫 출근 계획을 써 주는 기능을 만들었어요. 아직은 꺼 둔 상태로 준비만 했어요.\n\n시범 운영 뒤의 결과를 직접 확인할 수 있는 정리표와 후속 안내도 준비했어요.",
+     "bullets": [
+      "수강 과목 연결",
+      "준비 검토와 첫날 계획",
+      "후속 확인 정리표",
+      "홈페이지 디자인 통일"
+     ],
+     "count": 7,
+     "from": "10:13",
+     "to": "19:16",
+     "files": 32,
+     "added": 6818,
+     "removed": 410,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:13",
+       "s": "Site: every public page in the home page's style (#121)",
+       "f": 13,
+       "a": 301,
+       "r": 196,
+       "p": true
+      },
+      {
+       "t": "11:52",
+       "s": "careers: follow-up sheet, activity counts in the export, O*NET list to nine occupations",
+       "f": 15,
+       "a": 473,
+       "r": 42,
+       "p": true
+      },
+      {
+       "t": "11:55",
+       "s": "Careers: pilot follow-up plan and plumbing, O*NET list to nine occupations (#120)",
+       "f": 16,
+       "a": 591,
+       "r": 95,
+       "p": true
+      },
+      {
+       "t": "19:00",
+       "s": "Careers: transcript courses, readiness plans, internal credit tally",
+       "f": 26,
+       "a": 2720,
+       "r": 35,
+       "p": true
+      },
+      {
+       "t": "19:05",
+       "s": "Careers: record that the coursework and plans SQL is applied",
+       "f": 2,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "19:11",
+       "s": "Careers: seed both test learners in the two new tables for the RLS gate",
+       "f": 1,
+       "a": 7,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "19:16",
+       "s": "Careers: transcript courses, readiness plans, internal credit tally (#122)",
+       "f": 26,
+       "a": 2723,
+       "r": 35,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_engine",
+     "ko": "세네카 엔진",
+     "note": "",
+     "summary": "미적분 체험판에 필요한 문항 자료가 서버에서 빠져 있던 것을 함께 담도록 고쳤어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "10:11",
+     "to": "11:44",
+     "files": 1,
+     "added": 5,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:11",
+       "s": "calc demo: ship the engine's item tables in the Modal image",
+       "f": 1,
+       "a": 5,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "11:44",
+       "s": "Merge pull request #10 from vindicainc/fix/calc-demo-ship-tables",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "readlands",
+     "ko": "읽기 자료",
+     "note": "",
+     "summary": "책을 한 장씩 읽고 도우미와 이야기하면 이야기 카드가 열리는 읽기 서비스를 만들어 인터넷에 올렸어요. 책은 각자 가진 것으로 읽어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "20:35",
+     "to": "20:40",
+     "files": 18,
+     "added": 4509,
+     "removed": 134,
+     "unpushed": 2,
+     "tech": [
+      {
+       "t": "20:35",
+       "s": "Readlands: read a chapter, talk it through with Page, unlock story cards",
+       "f": 20,
+       "a": 2236,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "20:40",
+       "s": "Deploy Readlands on Cloudflare Workers; add Ella Joung credit",
+       "f": 10,
+       "a": 2273,
+       "r": 134,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더의 그림과 문서를 정리했어요.",
+     "bullets": [],
+     "count": 25,
+     "from": "10:45",
+     "to": "21:28",
+     "files": 25,
+     "types": [
+      [
+       ".jpg",
+       11
+      ],
+      [
+       ".md",
+       10
+      ],
+      [
+       ".png",
+       2
+      ],
+      [
+       ".html",
+       1
+      ],
+      [
+       ".pdf",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "research_notes",
+     "ko": "연구 노트",
+     "note": "",
+     "summary": "연구 노트를 손봤어요.",
+     "bullets": [],
+     "count": 6,
+     "from": "16:36",
+     "to": "16:42",
+     "files": 6,
+     "types": [
+      [
+       ".md",
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 문서 하나를 손봤어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "10:03",
+     "to": "10:03",
+     "files": 1,
+     "types": [
+      [
+       ".md",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-20",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "새벽 1시 21분부터 오후 5시 13분까지. 취업 서비스에 실제 회사들의 채용 공고가 매일 들어오게 했고, 지퍼는 적분 풀이를 검사할 수 있게 됐어요.",
    "note": "",
    "stats": {
     "commits": 73,
@@ -41025,8 +45725,14 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "취업 서비스가 훨씬 쓸 만해졌어요. 회사 채용 게시판의 공고를 매일 가져와 보여 주고, 내 기록과 얼마나 맞는지 한눈에 보는 화면을 새로 디자인했습니다. 외국인에게 중요한 비자 조건으로 거를 수도 있고, 그 회사의 취업 비자 이력도 옆에 보여 줘요.\n\n서류를 올려 내 기록을 만드는 길도 시작했어요. 그리고 AI를 쓰는 부분과 공고에 연락처를 몰래 적는 것에 대한 안전장치를 더했습니다.",
+     "bullets": [
+      "채용 공고 매일 자동 수집",
+      "내 기록과의 맞춤 화면 새 디자인",
+      "비자 조건 거르기와 회사의 비자 이력",
+      "서류로 기록 만들기",
+      "안전장치 강화"
+     ],
      "count": 47,
      "from": "01:34",
      "to": "17:09",
@@ -41416,10 +46122,14 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "적분 풀이를 한 줄씩 검사할 수 있게 했어요. 두 곡선 사이 넓이, 부정적분, 함수의 평균값, 도함수에서 원래 함수 찾기까지 됩니다. 적분 상수를 빼먹으면 어느 줄인지 짚어 줘요.",
+     "bullets": [
+      "넓이·평균값 문제 검사",
+      "어떤 형태의 정답이든 인정",
+      "빠진 적분 상수 짚기"
+     ],
      "count": 18,
      "from": "01:21",
      "to": "16:14",
@@ -41579,8 +46289,12 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
-     "bullets": [],
+     "summary": "학원 학생과 학부모에게는 학원 이름이 보이게 되돌렸어요. 추수감사절 특강용 모의고사들을 올렸고, 한 시험이 잘못된 점수표로 계산되던 것도 바로잡았습니다.",
+     "bullets": [
+      "학원 이름 표시 되돌리기",
+      "특강용 모의고사 추가",
+      "점수 계산 기준 수정"
+     ],
      "count": 4,
      "from": "01:57",
      "to": "03:28",
@@ -41626,9 +46340,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "readlands",
-     "ko": "readlands",
+     "ko": "읽기 자료",
      "note": "",
-     "summary": "",
+     "summary": "책 읽기 사이트에 고전 다섯 권을 더했어요. 읽고 쓴 답을 받아 주는 캐릭터에게 목소리와 얼굴을 주고, 표지 그림도 넣었습니다.",
      "bullets": [],
      "count": 2,
      "from": "01:21",
@@ -41659,9 +46373,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "자동 점검이 갑자기 모두 실패하던 원인을 찾아 실행 환경을 고정했어요.",
      "bullets": [],
      "count": 1,
      "from": "02:49",
@@ -41686,7 +46400,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "취업 서비스에서 바뀐 것들을 동료가 읽기 쉽게 한국어로 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "17:13",
@@ -41711,7 +46425,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 문서와 발표 자료를 정리했어요.",
      "bullets": [],
      "count": 7,
      "from": "02:14",
@@ -41741,7 +46455,7 @@ window.REPORT = {
   {
    "date": "2026-11-21",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "새벽 0시 27분부터 오후 4시 11분까지. 지원자가 내용을 볼 수 없는 비공개 추천서를 만들었어요.",
    "note": "",
    "stats": {
     "commits": 7,
@@ -41826,8 +46540,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "추천서를 부탁하면 써 주는 사람이 전용 링크로 작성하고, 지원자는 내용을 읽지 못한 채 어느 회사에 보낼지만 고르게 했어요. 그래야 추천서를 믿을 수 있으니까요. 부탁 메일은 서비스가 직접 보냅니다.\n\n바깥 채용 공고에 지원한 뒤 어디까지 갔는지 적어 두는 목록과, 검색 조건 저장 기능도 넣었어요.",
+     "bullets": [
+      "비공개 추천서",
+      "추천 부탁 메일 발송",
+      "지원 현황 기록",
+      "검색 조건 저장"
+     ],
      "count": 5,
      "from": "00:42",
      "to": "16:11",
@@ -41883,7 +46602,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "추천서와 지원 현황 기능을 동료용 한국어 기록으로 남겼어요.",
      "bullets": [],
      "count": 2,
      "from": "01:02",
@@ -41916,7 +46635,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 만들고 정리했어요.",
      "bullets": [],
      "count": 49,
      "from": "00:27",
@@ -41954,7 +46673,7 @@ window.REPORT = {
   {
    "date": "2026-11-22",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "자정 직후부터 저녁 6시 15분까지. 취업 서비스의 화면을 전부 새로 설계하고, 가입 없이 볼 수 있는 예시 화면을 첫 페이지로 내걸었어요.",
    "note": "",
    "stats": {
     "commits": 46,
@@ -42068,8 +46787,14 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "취업 서비스를 처음 온 사람 눈으로 다시 만들었어요. 구호 대신 '다음에 할 일'이 먼저 나오고, 모든 화면에 아이콘과 시선의 흐름을 정리했습니다. 공고 하나를 가져와 내 증거를 고르면 지원 글이 남는 흐름도 만들었어요.\n\n내 기록을 보면 놓쳤을 법한 자리를 알려 주는 기능을 시험 삼아 넣었고, 가입하지 않아도 예시를 읽어 볼 수 있는 첫 화면을 냈습니다.",
+     "bullets": [
+      "첫 사용 화면 네 단계",
+      "전체 화면 재설계",
+      "회사 쪽 화면 정리",
+      "놓친 기회 찾아 주기 시험판",
+      "가입 없이 보는 예시 첫 화면"
+     ],
      "count": 37,
      "from": "00:01",
      "to": "18:07",
@@ -42381,8 +47106,12 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
-     "bullets": [],
+     "summary": "안 푼 문제가 있으면 제출 전에 한 번 더 묻게 했어요. 오답 노트 숫자가 안 불러와지던 것을 고쳤고, 여름 특강이 끝났는데도 계속 만들어지던 자동 숙제를 멈췄습니다. 오늘의 모의고사를 바꾸고 반복되는 스팸도 걸렀어요.",
+     "bullets": [
+      "제출 전 빈 문제 확인",
+      "오답 노트 오류 수정",
+      "끝난 자동 숙제 중단"
+     ],
      "count": 9,
      "from": "01:49",
      "to": "17:39",
@@ -42470,7 +47199,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 26,
      "from": "10:20",
@@ -42506,9 +47235,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "reports_tg_mt2",
-     "ko": "reports_tg_mt2",
+     "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "특강 2회 모의고사의 성적 리포트를 만들었어요.",
      "bullets": [],
      "count": 13,
      "from": "11:53",
@@ -42534,7 +47263,7 @@ window.REPORT = {
   {
    "date": "2026-11-23",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "아침 6시 6분에 홍보 글 자료를 손봤어요.",
    "note": "",
    "stats": {
     "commits": 0,
@@ -42564,7 +47293,7 @@ window.REPORT = {
      "repo": "seneca_marketing_x",
      "ko": "세네카 홍보 자료",
      "note": "SNS 문구·이미지",
-     "summary": "",
+     "summary": "홍보 글 자료를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "06:06",
@@ -42582,8 +47311,8 @@ window.REPORT = {
   {
    "date": "2026-11-24",
    "weekday": "화요일",
-   "headline": "",
-   "note": "",
+   "headline": "아침 7시부터 밤 11시 59분까지. 취업 서비스에 '한 일을 함께했던 사람이 확인해 주는' 기능과 누구에게나 보낼 수 있는 소개 링크를 만들었어요.",
+   "note": "하루 동안 고친 곳이 백 번을 훌쩍 넘었어요.",
    "stats": {
     "commits": 114,
     "projects": 7,
@@ -42596,8 +47325,8 @@ window.REPORT = {
     "unpushed": 2
    },
    "effort": {
-    "minutes": 1721,
-    "hours": 28.7,
+    "minutes": 1440,
+    "hours": 24.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
@@ -43204,8 +47933,14 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "내가 적은 경력 한 줄을 그 자리에 있던 사람이 확인해 줄 수 있게 했어요. 누가 누구의 일을 확인했는지는 사람들이 이어진 그림으로 보입니다. 지원자마다 프로필 링크 하나를 만들어 어느 회사에든 보낼 수 있게 했고, 프로필 페이지를 새로 디자인했어요.\n\n학교나 직장 메일로 소속을 확인하는 기능, 가격 안내와 결제 흐름, 개인정보 처리방침 갱신도 함께 했습니다.",
+     "bullets": [
+      "함께한 사람의 확인",
+      "보낼 수 있는 프로필 링크",
+      "학교·직장 메일 확인과 삭제",
+      "회사 채용 게시판 더 찾기",
+      "개인정보 처리방침 갱신"
+     ],
      "count": 110,
      "from": "07:02",
      "to": "23:59",
@@ -44101,7 +48836,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "특강 학생들이 그날 볼 모의고사를 바꿔 뒀어요.",
      "bullets": [],
      "count": 2,
      "from": "07:24",
@@ -44134,7 +48869,7 @@ window.REPORT = {
      "repo": "argosyfinal",
      "ko": "아르고시 (최종본)",
      "note": "",
-     "summary": "",
+     "summary": "교지 사이트에 새 필자 세 명을 환영하는 소식과 건강 분야 첫 글 두 편을 올렸어요.",
      "bullets": [],
      "count": 2,
      "from": "13:35",
@@ -44167,7 +48902,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 대량으로 만들고 정리했어요.",
      "bullets": [],
      "count": 420,
      "from": "07:51",
@@ -44205,7 +48940,7 @@ window.REPORT = {
      "repo": "docs",
      "ko": "문서 정리",
      "note": "",
-     "summary": "",
+     "summary": "문서들을 정리했어요.",
      "bullets": [],
      "count": 35,
      "from": "18:03",
@@ -44221,9 +48956,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "reports_tg_mt6",
-     "ko": "reports_tg_mt6",
+     "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "특강 6회 모의고사의 성적 리포트를 만들었어요.",
      "bullets": [],
      "count": 17,
      "from": "11:46",
@@ -44255,9 +48990,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "meeting-research-nov24",
-     "ko": "meeting-research-nov24",
+     "ko": "회의 준비 자료",
      "note": "",
-     "summary": "",
+     "summary": "회의에 쓸 조사 자료를 준비했어요.",
      "bullets": [],
      "count": 7,
      "from": "11:24",
@@ -44295,7 +49030,7 @@ window.REPORT = {
   {
    "date": "2026-11-25",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "자정부터 새벽 2시까지. 대학 지원서에 쓸 활동을 어른들에게 확인받는 새 서비스 'Fairwind'를 내놓았어요.",
    "note": "",
    "stats": {
     "commits": 11,
@@ -44381,8 +49116,12 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "대학에 지원하는 학생(14세 이상)이 활동, 수상, 연구를 적고, 그 자리에 있던 어른에게 링크로 확인을 받아 한 페이지로 보여 주는 서비스예요. 취업 서비스에서는 회사가 지원자의 페이지를 지원 건 안에서만 보게 바꿔서, 지원자가 거두면 정말 거둬지게 했습니다. 첫 화면이 내 상황을 제대로 반영하지 못하던 것도 고쳤어요.",
+     "bullets": [
+      "활동 확인 서비스 공개",
+      "지원 페이지 공유 방식 안전하게 변경",
+      "첫 화면 상태 표시 수정"
+     ],
      "count": 8,
      "from": "00:00",
      "to": "01:33",
@@ -44460,9 +49199,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "필기 공부 도구의 영어판에서 쓰는 AI를 바꿨어요.",
      "bullets": [],
      "count": 2,
      "from": "00:14",
@@ -44495,7 +49234,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "특강 학생들이 그날 볼 모의고사를 바꿔 뒀어요.",
      "bullets": [],
      "count": 1,
      "from": "01:36",
@@ -44520,7 +49259,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 46,
      "from": "00:23",
@@ -44552,9 +49291,2174 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-11-26",
+   "weekday": "목요일",
+   "headline": "새벽 0시 3분부터 밤 10시 57분까지. 학생용 취업 기록 서비스를 크게 다듬고, 오늘의 모의고사와 새 블로그도 챙겼어요.",
+   "note": "",
+   "stats": {
+    "commits": 139,
+    "projects": 7,
+    "files": 542,
+    "file_work_dirs": 2,
+    "added": 27580,
+    "removed": 2187,
+    "first": "00:03",
+    "last": "22:57",
+    "unpushed": 2
+   },
+   "effort": {
+    "minutes": 1440,
+    "hours": 24.0,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
+   },
+   "times": [
+    "00:03",
+    "00:17",
+    "00:17",
+    "00:17",
+    "00:17",
+    "00:24",
+    "00:25",
+    "00:32",
+    "00:32",
+    "00:37",
+    "00:37",
+    "00:38",
+    "00:39",
+    "00:42",
+    "00:54",
+    "00:55",
+    "00:58",
+    "00:59",
+    "01:04",
+    "01:09",
+    "01:10",
+    "01:15",
+    "01:16",
+    "01:18",
+    "01:18",
+    "01:20",
+    "01:27",
+    "01:30",
+    "01:31",
+    "01:33",
+    "01:36",
+    "01:42",
+    "01:44",
+    "01:45",
+    "01:45",
+    "01:45",
+    "01:45",
+    "01:45",
+    "01:46",
+    "01:47",
+    "01:47",
+    "01:49",
+    "01:50",
+    "01:56",
+    "01:56",
+    "01:56",
+    "02:00",
+    "02:01",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:02",
+    "02:04",
+    "02:04",
+    "02:04",
+    "02:04",
+    "02:05",
+    "02:15",
+    "02:15",
+    "02:15",
+    "02:15",
+    "02:16",
+    "02:16",
+    "02:16",
+    "02:16",
+    "02:18",
+    "02:20",
+    "02:20",
+    "02:20",
+    "02:22",
+    "02:23",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:24",
+    "02:25",
+    "02:25",
+    "02:26",
+    "02:27",
+    "02:31",
+    "02:32",
+    "02:35",
+    "02:35",
+    "02:38",
+    "02:54",
+    "02:58",
+    "03:02",
+    "03:07",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:08",
+    "03:09",
+    "03:09",
+    "03:09",
+    "03:09",
+    "03:15",
+    "03:39",
+    "03:41",
+    "03:41",
+    "03:58",
+    "04:00",
+    "04:00",
+    "04:03",
+    "04:17",
+    "04:19",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:25",
+    "04:49",
+    "05:00",
+    "05:00",
+    "05:07",
+    "05:07",
+    "05:07",
+    "05:07",
+    "05:07",
+    "05:08",
+    "05:08",
+    "05:18",
+    "05:28",
+    "05:28",
+    "05:34",
+    "05:39",
+    "05:40",
+    "05:40",
+    "05:40",
+    "06:15",
+    "06:15",
+    "06:18",
+    "06:20",
+    "06:21",
+    "06:21",
+    "06:22",
+    "06:22",
+    "06:23",
+    "06:23",
+    "06:24",
+    "06:24",
+    "06:25",
+    "06:25",
+    "06:25",
+    "06:26",
+    "06:26",
+    "06:26",
+    "06:26",
+    "06:26",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:27",
+    "06:32",
+    "06:50",
+    "06:58",
+    "07:01",
+    "07:01",
+    "07:01",
+    "07:01",
+    "07:06",
+    "07:08",
+    "07:08",
+    "07:08",
+    "07:08",
+    "07:08",
+    "07:09",
+    "07:09",
+    "07:09",
+    "07:12",
+    "07:13",
+    "07:13",
+    "07:14",
+    "07:14",
+    "07:16",
+    "07:16",
+    "07:16",
+    "07:16",
+    "07:16",
+    "07:19",
+    "07:21",
+    "07:26",
+    "07:26",
+    "07:28",
+    "07:29",
+    "07:33",
+    "07:33",
+    "07:34",
+    "07:34",
+    "07:37",
+    "07:40",
+    "07:40",
+    "07:47",
+    "07:54",
+    "07:55",
+    "08:10",
+    "08:12",
+    "08:13",
+    "08:14",
+    "08:15",
+    "08:30",
+    "08:31",
+    "08:33",
+    "08:35",
+    "08:37",
+    "08:44",
+    "08:48",
+    "08:49",
+    "08:57",
+    "09:06",
+    "09:12",
+    "09:25",
+    "09:26",
+    "12:21",
+    "12:24",
+    "12:25",
+    "12:33",
+    "12:37",
+    "12:53",
+    "12:54",
+    "12:55",
+    "12:56",
+    "13:09",
+    "13:10",
+    "13:31",
+    "14:09",
+    "14:16",
+    "14:16",
+    "14:16",
+    "14:16",
+    "14:17",
+    "14:17",
+    "14:17",
+    "14:18",
+    "14:20",
+    "14:21",
+    "14:25",
+    "14:25",
+    "14:26",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:27",
+    "14:29",
+    "14:30",
+    "14:31",
+    "14:31",
+    "14:31",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:34",
+    "14:48",
+    "14:50",
+    "14:56",
+    "15:04",
+    "15:06",
+    "15:12",
+    "15:17",
+    "15:18",
+    "15:21",
+    "15:21",
+    "15:21",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:24",
+    "15:29",
+    "15:29",
+    "15:29",
+    "15:29",
+    "15:29",
+    "15:30",
+    "15:30",
+    "15:30",
+    "15:36",
+    "15:38",
+    "15:40",
+    "15:42",
+    "15:42",
+    "15:42",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:43",
+    "15:47",
+    "15:47",
+    "15:47",
+    "15:47",
+    "15:47",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:48",
+    "15:57",
+    "15:59",
+    "16:12",
+    "16:12",
+    "16:12",
+    "16:12",
+    "16:15",
+    "16:18",
+    "16:18",
+    "16:18",
+    "16:18",
+    "16:18",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:25",
+    "16:26",
+    "16:29",
+    "16:38",
+    "16:40",
+    "16:40",
+    "16:40",
+    "16:41",
+    "16:58",
+    "16:58",
+    "16:58",
+    "16:58",
+    "17:12",
+    "17:12",
+    "17:12",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:13",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:15",
+    "17:17",
+    "17:17",
+    "17:17",
+    "17:17",
+    "17:17",
+    "17:17",
+    "17:17",
+    "17:19",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:41",
+    "17:42",
+    "17:42",
+    "17:42",
+    "17:42",
+    "17:42",
+    "17:42",
+    "17:42",
+    "17:42",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "18:19",
+    "19:17",
+    "19:18",
+    "19:54",
+    "20:10",
+    "20:24",
+    "20:29",
+    "20:31",
+    "20:32",
+    "20:35",
+    "21:49",
+    "22:03",
+    "22:15",
+    "22:15",
+    "22:15",
+    "22:15",
+    "22:22",
+    "22:29",
+    "22:30",
+    "22:35",
+    "22:35",
+    "22:35",
+    "22:35",
+    "22:38",
+    "22:40",
+    "22:42",
+    "22:44",
+    "22:45",
+    "22:53",
+    "22:56",
+    "22:57",
+    "22:57"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "버튼을 누르면 결과가 바로 보이게 만들고, 새 마스코트가 안내하는 학생용 첫 화면에 소개 영상과 개인정보 약속을 담았어요.\n\n검색해서 찾아올 수 있는 안내 글과 조사에 근거한 블로그 글을 쓰고, 채용 소식 초안은 사람이 확인한 뒤에만 실리게 했어요. 유료 회원 기능과 화면 움직임을 멈추는 버튼 같은 접근성도 챙겼어요.",
+     "bullets": [
+      "누르면 바로 반응",
+      "학생용 첫 화면 단장",
+      "조사에 근거한 글",
+      "확인 후 싣는 채용 소식",
+      "접근성 개선"
+     ],
+     "count": 128,
+     "from": "00:03",
+     "to": "20:10",
+     "files": 135,
+     "added": 17507,
+     "removed": 2129,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "00:03",
+       "s": "Careers: an action's result shows as soon as it answers; the full reload runs behind it",
+       "f": 4,
+       "a": 139,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "00:17",
+       "s": "Careers: decide from each action's own answer, run one reload at a time, and answer with the page when an action changes it",
+       "f": 7,
+       "a": 121,
+       "r": 55,
+       "p": true
+      },
+      {
+       "t": "00:17",
+       "s": "Merge origin/main (ddfe7a6, #205) into careers/act-then-reload",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:17",
+       "s": "Careers: a refresh no longer re-sends the outside openings",
+       "f": 5,
+       "a": 54,
+       "r": 30,
+       "p": true
+      },
+      {
+       "t": "00:17",
+       "s": "Fairwind: Windy carries the mail",
+       "f": 5,
+       "a": 38,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "00:24",
+       "s": "Fairwind: every Windy is the same colours",
+       "f": 9,
+       "a": 4,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "00:25",
+       "s": "Careers and Fairwind: preview images, structured data, a readable Fairwind landing",
+       "f": 10,
+       "a": 78,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "00:32",
+       "s": "Careers: the employer's six first-run steps sit three to a row",
+       "f": 3,
+       "a": 4,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:32",
+       "s": "Careers: a refresh no longer re-sends the outside openings (#206)",
+       "f": 5,
+       "a": 54,
+       "r": 30,
+       "p": true
+      },
+      {
+       "t": "00:37",
+       "s": "Careers: two search guides, and one Twitter card tag per page",
+       "f": 8,
+       "a": 218,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "00:37",
+       "s": "Fairwind: Windy's propeller spins",
+       "f": 2,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:38",
+       "s": "Merge branch 'main' into seo/careers-step1",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:39",
+       "s": "Careers guide: the Greenhouse 91% figure is for recruiters surveyed, not US recruiters",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "00:42",
+       "s": "Merge origin/main (c6f89bf, #206) into careers/act-then-reload: the kept openings list and the single reload hold together",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:54",
+       "s": "Careers SEO: preview images, a readable Fairwind landing, structured data, two search guides (#208)",
+       "f": 13,
+       "a": 296,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "00:55",
+       "s": "Merge branch 'main' into careers/act-then-reload",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:58",
+       "s": "Careers: two more search guides (non-target school, verifying work experience)",
+       "f": 5,
+       "a": 237,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "00:59",
+       "s": "Careers guide: a confirmer is named only when they also agreed to be named",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:04",
+       "s": "Careers: buttons press like Fairwind's, and three moments get a small burst of confetti",
+       "f": 5,
+       "a": 184,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "01:09",
+       "s": "Careers: actions show their result at once, and the workspace says candidate (#207)",
+       "f": 11,
+       "a": 267,
+       "r": 39,
+       "p": true
+      },
+      {
+       "t": "01:10",
+       "s": "Merge branch 'main' into seo/careers-guides-2",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:15",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/fairwind-steps-motion",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:16",
+       "s": "Fairwind: the landing's plain-HTML fallback says what the landing says",
+       "f": 1,
+       "a": 13,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "01:18",
+       "s": "Careers blog: a hub for candidates and hiring managers, and six more guides",
+       "f": 14,
+       "a": 870,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:18",
+       "s": "Careers verify guide: only confirmed lines show a confirmer",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:20",
+       "s": "WIP (rejected by Kevin, not for merge): Your web as a tree [skip ci]",
+       "f": 10,
+       "a": 406,
+       "r": 301,
+       "p": false
+      },
+      {
+       "t": "01:27",
+       "s": "Careers: two more search guides (#209)",
+       "f": 5,
+       "a": 237,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:30",
+       "s": "Careers tactile: review fixes (Fairwind's press numbers, burst only for a new publish, click noted before the request)",
+       "f": 5,
+       "a": 48,
+       "r": 32,
+       "p": true
+      },
+      {
+       "t": "01:31",
+       "s": "Merge remote-tracking branch 'origin/main' into seo/careers-blog",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:33",
+       "s": "Merge branch 'claude/fairwind-steps-motion' into claude/fairwind-teammate-names",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:36",
+       "s": "Careers blog: ten research-backed articles for candidates and employers",
+       "f": 14,
+       "a": 1236,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:42",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/fairwind-steps-motion",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:44",
+       "s": "Fairwind: no Proof files card while proof uploads are switched off",
+       "f": 3,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "01:45",
+       "s": "Careers: \"Your web\" keeps its layout and is repainted as white tables",
+       "f": 6,
+       "a": 42,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "01:45",
+       "s": "Merge branch 'claude/fairwind-steps-motion' into claude/fairwind-teammate-names",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:45",
+       "s": "Careers blog: hub for candidates and hiring managers, six more guides (#210)",
+       "f": 14,
+       "a": 871,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "01:45",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/tactile",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:45",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/tactile",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:46",
+       "s": "Merge branch 'main' into claude/fairwind-steps-motion",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:47",
+       "s": "Merge remote-tracking branch 'origin/main' into seo/careers-research",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:47",
+       "s": "Merge remote-tracking branch 'origin/claude/fairwind-steps-motion' into claude/fairwind-teammate-names",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:49",
+       "s": "Careers research articles: tighten five figure wordings to match their sources",
+       "f": 2,
+       "a": 6,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "01:50",
+       "s": "Careers research articles: finish the source-wording fixes (NACE GPA and 183 respondents, Gallup 2019 dates)",
+       "f": 4,
+       "a": 5,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "02:00",
+       "s": "Fairwind landing: wry lines, the mission covers any application, process notes",
+       "f": 4,
+       "a": 40,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "02:01",
+       "s": "Fairwind: the front door shows the product, with Windy, an FAQ and four pages to read (#200)",
+       "f": 36,
+       "a": 1092,
+       "r": 176,
+       "p": true
+      },
+      {
+       "t": "02:02",
+       "s": "Merge branch 'main' into seo/careers-research",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:18",
+       "s": "Careers blog: ten research-backed articles (#213)",
+       "f": 14,
+       "a": 1236,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:20",
+       "s": "Merge branch 'main' into careers/tactile",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:20",
+       "s": "Fairwind: intro videos, recorded on the student's camera in one take (switched off)",
+       "f": 12,
+       "a": 953,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "02:20",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/fairwind-teammate-names",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:22",
+       "s": "Careers: \"Your web\" shows the school or work address under a person's name",
+       "f": 9,
+       "a": 68,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "02:23",
+       "s": "Merge branch 'claude/fairwind-teammate-names' into claude/fairwind-landing-voice",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:24",
+       "s": "Merge branch 'claude/fairwind-landing-voice' into claude/fairwind-intro-video",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:26",
+       "s": "Careers: Premium on monthly, annual and lifetime plans, with a promo code",
+       "f": 21,
+       "a": 1110,
+       "r": 226,
+       "p": true
+      },
+      {
+       "t": "02:31",
+       "s": "Fairwind landing: wry lines, the mission covers any application, process notes",
+       "f": 4,
+       "a": 40,
+       "r": 19,
+       "p": true
+      },
+      {
+       "t": "02:32",
+       "s": "Careers: one part of Opportunities and of My learning record shows at a time",
+       "f": 6,
+       "a": 138,
+       "r": 52,
+       "p": true
+      },
+      {
+       "t": "02:35",
+       "s": "Careers news: two drafts a day from hiring news, published only after review",
+       "f": 10,
+       "a": 741,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "02:35",
+       "s": "Careers less-per-screen: review fixes (links land on the part they mean, a chosen role opens on its part)",
+       "f": 5,
+       "a": 37,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "02:38",
+       "s": "Careers news: no new variables, gated workflow, long-quote check, figures beside source",
+       "f": 5,
+       "a": 71,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "02:58",
+       "s": "Careers Premium: reviews shown by tier, a member star, and Pro",
+       "f": 17,
+       "a": 384,
+       "r": 53,
+       "p": true
+      },
+      {
+       "t": "03:02",
+       "s": "Fairwind: public copy for intro videos (merge with the switch)",
+       "f": 6,
+       "a": 30,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "03:07",
+       "s": "Careers: buttons press like Fairwind's, and three moments get a small burst of confetti (#212)",
+       "f": 5,
+       "a": 200,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "03:15",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/web-look",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:39",
+       "s": "Careers: \"Your web\" keeps its layout and is repainted as white tables (#211)",
+       "f": 6,
+       "a": 42,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "03:41",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/fairwind-teammate-names",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:41",
+       "s": "Merge remote-tracking branch 'origin/main' into careers/less-per-screen",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "03:58",
+       "s": "Fairwind: a teammate can be named if they agree; landing copy and process notes (#204)",
+       "f": 11,
+       "a": 111,
+       "r": 57,
+       "p": true
+      },
+      {
+       "t": "04:00",
+       "s": "Merge branch 'main' into careers/less-per-screen",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:00",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/fairwind-intro-video",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:03",
+       "s": "Merge branch 'claude/fairwind-intro-video' into claude/fairwind-intro-copy",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:17",
+       "s": "Careers: one part of Opportunities and of My learning record shows at a time (#220)",
+       "f": 7,
+       "a": 158,
+       "r": 60,
+       "p": true
+      },
+      {
+       "t": "04:19",
+       "s": "Merge branch 'main' into careers/news-queue",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "04:49",
+       "s": "Classify the two news functions as data_service in the boundary manifest",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "05:07",
+       "s": "Careers news: two drafts a day from hiring news, published only after review (#218)",
+       "f": 11,
+       "a": 800,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "05:18",
+       "s": "Careers news: stop thinking from eating the token cap; give each side its own feeds",
+       "f": 2,
+       "a": 75,
+       "r": 20,
+       "p": true
+      },
+      {
+       "t": "05:34",
+       "s": "Careers news: stop thinking from eating the token cap; give each side its own feeds (#221)",
+       "f": 2,
+       "a": 75,
+       "r": 20,
+       "p": true
+      },
+      {
+       "t": "06:50",
+       "s": "Careers news: copy limit in the prompt, one retry, flag 10-14 word runs; drop EEOC",
+       "f": 3,
+       "a": 87,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "07:06",
+       "s": "Careers news: copy limit in the prompt, one retry, flag 10-14 word runs; drop EEOC (#222)",
+       "f": 3,
+       "a": 87,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "07:12",
+       "s": "Careers news: retry names banned wording; figures match whole numbers only",
+       "f": 2,
+       "a": 52,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "07:21",
+       "s": "Merge main (5dcdcaf) into Careers Premium; rebuild the Careers bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "07:28",
+       "s": "Careers news: retry names banned wording; figures match whole numbers only (#223)",
+       "f": 2,
+       "a": 52,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "07:29",
+       "s": "Merge branch 'main' into careers/web-address",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "07:34",
+       "s": "Careers Premium: the tier guard holds with nobody signed in",
+       "f": 2,
+       "a": 5,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "07:37",
+       "s": "Fairwind landing: the one-minute walkthrough, loaded from YouTube only on play",
+       "f": 3,
+       "a": 52,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "07:47",
+       "s": "Careers: \"Your web\" shows the school or work address under a person's name (#224)",
+       "f": 9,
+       "a": 68,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "07:55",
+       "s": "Merge main (7e99dfa) into Careers Premium; rebuild the Careers bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:10",
+       "s": "Company page: add founding date, brands and product markup",
+       "f": 2,
+       "a": 6,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "08:12",
+       "s": "Company page: founding date is 2026-05-18, the Delaware filing date",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "08:13",
+       "s": "Careers: Premium and Pro plans, a promo code, reviews shown by tier and a member star (#215)",
+       "f": 26,
+       "a": 1456,
+       "r": 237,
+       "p": true
+      },
+      {
+       "t": "08:14",
+       "s": "Merge branch 'main' into seo/org-schema",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:15",
+       "s": "Merge main (d2557c0) into claude/fairwind-landing-video; rebuild the Fairwind bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:30",
+       "s": "Company page: founding date, brands and product markup (#226)",
+       "f": 2,
+       "a": 6,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "08:31",
+       "s": "Merge branch 'main' into claude/fairwind-landing-video",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:33",
+       "s": "Careers Premium: the terms say what is charged; deleting an account stops its renewing plan",
+       "f": 9,
+       "a": 201,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "08:44",
+       "s": "Careers and Fairwind checkout: US dollars only, whatever the Stripe dashboard says",
+       "f": 3,
+       "a": 7,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:48",
+       "s": "Fairwind landing: the one-minute walkthrough, loaded from YouTube only on play (#225)",
+       "f": 3,
+       "a": 52,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "08:49",
+       "s": "Merge branch 'main' into careers/premium-legal",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "08:57",
+       "s": "Fairwind landing: \"Trusted by students at\" and nine school names under the hero",
+       "f": 3,
+       "a": 27,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "09:06",
+       "s": "Careers Premium: the terms say what is charged; deleting an account stops its renewing plan (#227)",
+       "f": 11,
+       "a": 208,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "09:12",
+       "s": "Fairwind landing: the school names move as one faded row",
+       "f": 3,
+       "a": 23,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "12:21",
+       "s": "Fairwind landing: the school names larger and stronger",
+       "f": 1,
+       "a": 5,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "12:24",
+       "s": "Fairwind: Account menu and a Pro badge at the top right once signed in",
+       "f": 4,
+       "a": 125,
+       "r": 46,
+       "p": true
+      },
+      {
+       "t": "12:25",
+       "s": "Merge branch 'main' into claude/fairwind-trusted-by",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:33",
+       "s": "Fairwind: a blog at /fairwind/blog with three first articles, linked from the footer",
+       "f": 12,
+       "a": 525,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "12:37",
+       "s": "Fairwind blog: follow the VindicaOS and Forge blogs, and link related articles on them",
+       "f": 5,
+       "a": 167,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:53",
+       "s": "Fairwind landing: \"Trusted by students at\" with nine school names (#228)",
+       "f": 3,
+       "a": 42,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "12:54",
+       "s": "Merge main (cc48fb3) into fairwind/account-menu; rebuild the Fairwind bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:55",
+       "s": "Fairwind blog: three sentences brought in line with their sources",
+       "f": 3,
+       "a": 9,
+       "r": 9,
+       "p": true
+      },
+      {
+       "t": "12:56",
+       "s": "Fairwind Pro page: the last question says what Pro gives",
+       "f": 3,
+       "a": 3,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "13:09",
+       "s": "Fairwind: Account menu and a Pro badge at the top right once signed in (#229)",
+       "f": 4,
+       "a": 125,
+       "r": 46,
+       "p": true
+      },
+      {
+       "t": "13:10",
+       "s": "Merge remote-tracking branch 'origin/main' into claude/wizardly-hamilton-400302",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:31",
+       "s": "Instrument registry: article links on an instrument host are listed, not registered as instruments",
+       "f": 2,
+       "a": 24,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "14:09",
+       "s": "Fairwind landing: Pomfret School joins the school names",
+       "f": 2,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "14:29",
+       "s": "Fairwind: a blog at /fairwind/blog with three first articles (drafts for approval) (#230)",
+       "f": 13,
+       "a": 715,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "14:30",
+       "s": "Merge main (bc77b98) into fairwind/pro-faq-wording; rebuild the Fairwind bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:48",
+       "s": "Fairwind Pro page: the last question says what Pro gives (#231)",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "14:50",
+       "s": "Merge main into claude/fairwind-trusted-pomfret; bundle rebuilt from source",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:04",
+       "s": "Fairwind landing: Pomfret School joins the school names (#232)",
+       "f": 2,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "15:12",
+       "s": "Fairwind landing: a \"Your data\" section with six privacy points",
+       "f": 5,
+       "a": 58,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "15:17",
+       "s": "Fairwind accessibility: focus follows the screen, headings, titles, skip link, field contrast",
+       "f": 7,
+       "a": 94,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "15:38",
+       "s": "Fairwind landing: a \"Your data\" section with six privacy points (#233)",
+       "f": 5,
+       "a": 58,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "15:40",
+       "s": "Merge main (f3f708f) into fairwind/a11y-fixes; rebuild the Fairwind bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:43",
+       "s": "Fairwind accessibility: Pause motion, what a greyed-out button still needs, My web by keyboard",
+       "f": 5,
+       "a": 90,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "15:57",
+       "s": "Fairwind accessibility: focus follows the screen, headings, titles, skip link, field contrast (#234)",
+       "f": 7,
+       "a": 94,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "Merge main (b723356) into fairwind/a11y-controls; rebuild the Fairwind bundle",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:15",
+       "s": "Fairwind accessibility: Pause motion, missing-field line, My web by keyboard (#235)",
+       "f": 5,
+       "a": 90,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "19:54",
+       "s": "Careers sign-up: no invite code box at open sign-up",
+       "f": 3,
+       "a": 25,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "20:10",
+       "s": "Careers sign-up: no invite code box at open sign-up (#236)",
+       "f": 3,
+       "a": 25,
+       "r": 11,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "SAT 학생 화면에 오늘의 모의고사를 어려운 회차로 바꾸고, 시작 안내가 요일에 상관없이 매일 뜨게 고쳤어요. 반복해서 오던 스팸 문의가 메일로 넘어오지 않게 걸렀어요.",
+     "bullets": [],
+     "count": 6,
+     "from": "08:35",
+     "to": "19:18",
+     "files": 4,
+     "added": 72,
+     "removed": 51,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "08:35",
+       "s": "Mock catalog: today's mock is mt18",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "08:37",
+       "s": "Mock catalog: today's mock is mt18 (#17)",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "09:25",
+       "s": "Student dashboard: show the Start mock banner every day",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "09:26",
+       "s": "Student dashboard: show the Start mock banner every day (#18)",
+       "f": 1,
+       "a": 2,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "19:17",
+       "s": "Suppress two recurring walkthrough spam campaigns before mail delivery",
+       "f": 2,
+       "a": 41,
+       "r": 22,
+       "p": true
+      },
+      {
+       "t": "19:18",
+       "s": "Preserve original UTF-8 text in walkthrough handler and tests",
+       "f": 2,
+       "a": 21,
+       "r": 21,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "argosyfinal",
+     "ko": "아르고시 (최종본)",
+     "note": "",
+     "summary": "교육 글 첫 편을 싣고, 글쓴이별 소개 페이지를 만들었어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "20:24",
+     "to": "20:31",
+     "files": 8,
+     "added": 127,
+     "removed": 4,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "20:24",
+       "s": "Publish Ella Joung's first Education piece: How to Get Students to Read More",
+       "f": 1,
+       "a": 63,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "20:31",
+       "s": "Add author pages; welcome Ella Joung to the team with photo and avatar",
+       "f": 8,
+       "a": 64,
+       "r": 4,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "함께 일하는 개발자에게 넘길 작업 지시와, 발표에 쓰는 주장들을 하나씩 확인하는 표를 한글판까지 정리했어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "20:29",
+     "to": "20:35",
+     "files": 8,
+     "added": 515,
+     "removed": 3,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "20:29",
+       "s": "raw+compile: Kevin's four work orders for Sungwon, proof for the pitch (WO-1 claims sign-off, WO-2 cold-start test bar, WO-3 sign the result, WO-4 diligence answers) [skip ci]",
+       "f": 5,
+       "a": 144,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "20:35",
+       "s": "raw+compile: claims sheet for WO-1 (68 claims, six contradictions) and Korean versions of the work orders and the sheet for Sungwon [skip ci]",
+       "f": 6,
+       "a": 371,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "ella-factory",
+     "ko": "학습 블로그",
+     "note": "",
+     "summary": "배움과 동기에 관한 글을 싣는 블로그를 새로 만들었어요. 아직 초안인 글은 숨겨 두었어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "20:32",
+     "to": "20:32",
+     "files": 12,
+     "added": 9359,
+     "removed": 0,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "20:32",
+       "s": "The Ella Factory: Ella Joung's blog of learning and motivation",
+       "f": 33,
+       "a": 9359,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더에서 영상과 그림, 문서를 많이 손봤어요.",
+     "bullets": [],
+     "count": 330,
+     "from": "02:02",
+     "to": "22:57",
+     "files": 330,
+     "types": [
+      [
+       ".png",
+       225
+      ],
+      [
+       ".mp4",
+       38
+      ],
+      [
+       ".md",
+       24
+      ],
+      [
+       ".jpg",
+       16
+      ],
+      [
+       ".json",
+       10
+      ],
+      [
+       ".webm",
+       7
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 문서와 화면 파일을 정리했어요.",
+     "bullets": [],
+     "count": 45,
+     "from": "01:56",
+     "to": "06:27",
+     "files": 45,
+     "types": [
+      [
+       ".html",
+       14
+      ],
+      [
+       ".pdf",
+       14
+      ],
+      [
+       ".json",
+       6
+      ],
+      [
+       ".js",
+       5
+      ],
+      [
+       ".png",
+       3
+      ],
+      [
+       ".py",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "금요일",
+   "headline": "새벽 2시 28분부터 밤 9시까지. 오래 일한 사람도 옛 서류를 사진 찍어 경력 기록으로 만들 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 18,
+    "projects": 5,
+    "files": 90,
+    "file_work_dirs": 2,
+    "added": 5468,
+    "removed": 321,
+    "first": "02:28",
+    "last": "21:00",
+    "unpushed": 1
+   },
+   "effort": {
+    "minutes": 939,
+    "hours": 15.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 6
+   },
+   "times": [
+    "02:28",
+    "02:28",
+    "02:33",
+    "02:39",
+    "02:39",
+    "02:39",
+    "02:40",
+    "06:14",
+    "06:14",
+    "06:14",
+    "07:30",
+    "07:58",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:11",
+    "08:54",
+    "09:00",
+    "09:52",
+    "09:53",
+    "09:53",
+    "10:12",
+    "10:13",
+    "10:13",
+    "10:36",
+    "10:36",
+    "10:36",
+    "10:36",
+    "11:38",
+    "12:02",
+    "14:02",
+    "14:10",
+    "15:03",
+    "15:07",
+    "15:07",
+    "15:26",
+    "15:26",
+    "16:06",
+    "16:53",
+    "17:08",
+    "17:12",
+    "17:31",
+    "19:52",
+    "21:00"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "경력이 오래된 사람을 위한 길을 따로 만들었어요. 옛 서류를 사진으로 찍으면 기기 안에서 읽어 기록으로 옮길 수 있고, 지난 직장을 적는 화면에는 날짜 요령도 붙였어요.\n\n회사를 위한 '꼭 필요한 사람이 떠날 수 있다면' 안내 페이지와, 학생용 인턴·대회·프로그램 게시판도 열었어요.",
+     "bullets": [
+      "경력자용 안내",
+      "옛 서류 사진으로 기록",
+      "핵심 인력 대비 페이지",
+      "학생 기회 게시판"
+     ],
+     "count": 15,
+     "from": "12:02",
+     "to": "21:00",
+     "files": 47,
+     "added": 5205,
+     "removed": 311,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "12:02",
+       "s": "Careers: a path for people with years of work behind them",
+       "f": 10,
+       "a": 354,
+       "r": 21,
+       "p": true
+      },
+      {
+       "t": "14:02",
+       "s": "Careers experienced page: softer headline [skip ci]",
+       "f": 1,
+       "a": 3,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "14:10",
+       "s": "Careers experienced page: answer the worries people bring [skip ci]",
+       "f": 1,
+       "a": 28,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "15:03",
+       "s": "Careers past-job form: dates tip, another piece from this job, add what you do now",
+       "f": 6,
+       "a": 86,
+       "r": 27,
+       "p": true
+      },
+      {
+       "t": "15:07",
+       "s": "Careers experienced page: worries heading claims no survey; fold in #238",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "15:07",
+       "s": "Careers experienced page: worries heading claims no survey [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "15:26",
+       "s": "Careers: \"Someone key might leave\" page for employers",
+       "f": 11,
+       "a": 817,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "15:26",
+       "s": "Careers: a path for people with years of work behind them (#237)",
+       "f": 11,
+       "a": 433,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "16:06",
+       "s": "Careers: old papers into a record (take photos, read on the device, Haiku)",
+       "f": 19,
+       "a": 1257,
+       "r": 35,
+       "p": true
+      },
+      {
+       "t": "16:53",
+       "s": "Careers bundle: licence notice lists the camera icon",
+       "f": 1,
+       "a": 1,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:08",
+       "s": "Careers: old papers into a record (take photos, read on the device, Haiku) (#240)",
+       "f": 20,
+       "a": 1258,
+       "r": 35,
+       "p": true
+      },
+      {
+       "t": "17:12",
+       "s": "Careers guide: what experience is worth, the research",
+       "f": 5,
+       "a": 147,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:31",
+       "s": "Careers guide: what experience is worth, the research (#241)",
+       "f": 5,
+       "a": 147,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:52",
+       "s": "Fairwind: a board of opportunities for students (internships, competitions, programs)",
+       "f": 16,
+       "a": 465,
+       "r": 54,
+       "p": true
+      },
+      {
+       "t": "21:00",
+       "s": "Fairwind opportunities: public page and links from every entry point",
+       "f": 18,
+       "a": 207,
+       "r": 71,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "daniellabsat",
+     "ko": "다니엘랩 SAT",
+     "note": "학원 학생들이 쓰는 학습 사이트",
+     "summary": "SAT 학생 화면의 오늘 모의고사를 더 어려운 회차로 바꿨어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "08:54",
+     "to": "09:00",
+     "files": 1,
+     "added": 6,
+     "removed": 6,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "08:54",
+       "s": "Mock catalog: today's mock is mt27",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "09:00",
+       "s": "Mock catalog: today's mock is mt27 (#20)",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "함께 일하는 개발자에게 줄, 취업 기록을 판단하는 엔진의 새 제작 지시서를 정리했어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "11:38",
+     "to": "11:38",
+     "files": 6,
+     "added": 257,
+     "removed": 4,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "11:38",
+       "s": "raw+compile: Kevin's build order for Sungwon, the Careers evidence engine on open-source models (supersedes the 11-26 work orders), English and Korean [skip ci]",
+       "f": 6,
+       "a": 257,
+       "r": 4,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 폴더의 그림과 문서를 손봤어요.",
+     "bullets": [],
+     "count": 18,
+     "from": "02:28",
+     "to": "10:36",
+     "files": 18,
+     "types": [
+      [
+       ".md",
+       12
+      ],
+      [
+       ".png",
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관함의 문서와 화면 파일을 정리했어요.",
+     "bullets": [],
+     "count": 18,
+     "from": "02:39",
+     "to": "08:11",
+     "files": 18,
+     "types": [
+      [
+       ".html",
+       6
+      ],
+      [
+       ".pdf",
+       6
+      ],
+      [
+       ".json",
+       2
+      ],
+      [
+       ".py",
+       2
+      ],
+      [
+       ".css",
+       1
+      ],
+      [
+       ".js",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "새벽 1시 11분부터 밤 11시 1분까지. 취업 서비스와 대학 지원 서비스에 각자의 전용 주소를 붙였어요.",
    "note": "",
    "stats": {
     "commits": 19,
@@ -44631,8 +51535,12 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "두 서비스가 회사 홈페이지의 한 구석이 아니라 자기 주소를 갖게 됐어요. 옛 주소로 오면 새 주소로 넘겨 주고, 검색에 필요한 목록도 따로 올렸습니다. 유료 안내와 자료 연결 화면은 긴 설명을 짧은 목록으로 정리했어요.",
+     "bullets": [
+      "서비스별 전용 주소",
+      "옛 주소 자동 연결",
+      "안내 화면 간결하게"
+     ],
      "count": 14,
      "from": "10:49",
      "to": "15:26",
@@ -44760,7 +51668,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "특강 마지막 모의고사를 정하고, 오답 노트의 '놓침'이라는 말을 안 푼 것처럼 읽히지 않게 '틀림'으로 바꿨어요.",
      "bullets": [],
      "count": 5,
      "from": "01:11",
@@ -44815,9 +51723,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "reports_tg_mt10",
-     "ko": "reports_tg_mt10",
+     "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "특강 10회 모의고사의 성적 리포트를 만들었어요.",
      "bullets": [],
      "count": 14,
      "from": "11:50",
@@ -44855,7 +51763,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 11,
      "from": "01:16",
@@ -44879,9 +51787,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "cf-frontdoor",
-     "ko": "cf-frontdoor",
+     "ko": "사이트 연결 작업",
      "note": "",
-     "summary": "",
+     "summary": "새 주소를 연결해 주는 설정 파일을 만들었어요.",
      "bullets": [],
      "count": 4,
      "from": "10:46",
@@ -44911,7 +51819,7 @@ window.REPORT = {
   {
    "date": "2026-11-29",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "낮 11시 40분부터 저녁 6시 26분까지. 혼자만 보는 '자라나는 실력 소개서'를 만들었어요.",
    "note": "",
    "stats": {
     "commits": 1,
@@ -45007,7 +51915,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "내가 하는 일이나 하고 싶은 일을 고르면, 그 일에 필요한 것들 옆에 내가 실제로 가진 증거(한 일의 기록, 확인받은 경력, 들은 수업)를 나란히 놓아 보여 줘요. 남에게 보이는 것이 아니라 본인만 보는 글입니다.",
      "bullets": [],
      "count": 1,
      "from": "18:26",
@@ -45032,7 +51940,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 28,
      "from": "12:40",
@@ -45068,9 +51976,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "tg_books",
-     "ko": "tg_books",
+     "ko": "교재 자료",
      "note": "",
-     "summary": "",
+     "summary": "특강용 책자 파일을 만들었어요.",
      "bullets": [],
      "count": 23,
      "from": "15:04",
@@ -45102,9 +52010,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "reports_tg_mt11",
-     "ko": "reports_tg_mt11",
+     "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "특강 11회 모의고사의 성적 리포트를 만들었어요.",
      "bullets": [],
      "count": 14,
      "from": "11:40",
@@ -45142,7 +52050,7 @@ window.REPORT = {
      "repo": "docs",
      "ko": "문서 정리",
      "note": "",
-     "summary": "",
+     "summary": "문서 하나를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "16:48",
@@ -45158,9 +52066,614 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-11-30",
+   "weekday": "월요일",
+   "headline": "새벽 1시 40분부터 밤 11시 36분까지. 대학 지원서에 쓸 활동을 '맡은 역할'과 '쓴 시간'까지 하나씩 확인받을 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 10,
+    "projects": 3,
+    "files": 150,
+    "file_work_dirs": 2,
+    "added": 465,
+    "removed": 450,
+    "first": "01:40",
+    "last": "23:36",
+    "unpushed": 8
+   },
+   "effort": {
+    "minutes": 943,
+    "hours": 15.7,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 5
+   },
+   "times": [
+    "01:40",
+    "01:40",
+    "01:40",
+    "01:40",
+    "01:40",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "01:43",
+    "02:40",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "03:02",
+    "05:04",
+    "05:04",
+    "05:07",
+    "05:12",
+    "05:13",
+    "05:13",
+    "05:14",
+    "05:23",
+    "05:23",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:24",
+    "05:25",
+    "05:25",
+    "05:25",
+    "05:25",
+    "05:51",
+    "06:37",
+    "06:51",
+    "06:51",
+    "07:16",
+    "07:41",
+    "07:41",
+    "07:44",
+    "08:04",
+    "08:13",
+    "08:13",
+    "08:14",
+    "12:06",
+    "12:13",
+    "12:18",
+    "12:40",
+    "12:42",
+    "12:42",
+    "12:43",
+    "12:45",
+    "12:47",
+    "12:47",
+    "12:48",
+    "12:49",
+    "12:50",
+    "12:53",
+    "12:59",
+    "12:59",
+    "12:59",
+    "13:05",
+    "13:19",
+    "13:19",
+    "13:19",
+    "13:26",
+    "14:42",
+    "14:59",
+    "15:00",
+    "15:00",
+    "15:00",
+    "15:12",
+    "15:12",
+    "15:13",
+    "15:13",
+    "15:16",
+    "15:18",
+    "15:19",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "15:26",
+    "21:31",
+    "21:31",
+    "21:31",
+    "21:31",
+    "21:31",
+    "23:11",
+    "23:21",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:25",
+    "23:36",
+    "23:36"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "학생이 활동을 적으면 무엇을 했는지, 어떤 역할이었는지, 시간을 얼마나 썼는지가 따로따로 저장돼요. 옆에서 지켜본 어른은 자기가 본 것만 골라 확인해 주면 됩니다. 한꺼번에 다 맞다고 할 필요가 없으니 확인해 주는 쪽도 솔직해질 수 있어요.\n\n취업 서비스에서는 회사가 보는 화면을 덜어 내고 안내 문장을 다시 썼어요.",
+     "bullets": [
+      "역할과 시간을 따로 확인",
+      "본 것만 골라서 확인",
+      "회사용 안내 화면 정리"
+     ],
+     "count": 10,
+     "from": "12:06",
+     "to": "12:59",
+     "files": 26,
+     "added": 465,
+     "removed": 450,
+     "unpushed": 8,
+     "tech": [
+      {
+       "t": "12:06",
+       "s": "Fairwind: an activity's role and hours are confirmed on their own",
+       "f": 4,
+       "a": 47,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "12:40",
+       "s": "wip: lines page",
+       "f": 7,
+       "a": 86,
+       "r": 80,
+       "p": false
+      },
+      {
+       "t": "12:42",
+       "s": "wip: lines page tests",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "12:43",
+       "s": "wip: shared page",
+       "f": 2,
+       "a": 27,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "12:45",
+       "s": "wip: employer workspace cut",
+       "f": 5,
+       "a": 81,
+       "r": 123,
+       "p": false
+      },
+      {
+       "t": "12:47",
+       "s": "wip: hiring page, redirects",
+       "f": 4,
+       "a": 93,
+       "r": 111,
+       "p": false
+      },
+      {
+       "t": "12:48",
+       "s": "Fairwind: an activity's role and hours are confirmed on their own (#249)",
+       "f": 4,
+       "a": 47,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "12:49",
+       "s": "wip: employer wording",
+       "f": 2,
+       "a": 10,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "12:50",
+       "s": "wip: hiring link on the new domain",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "12:59",
+       "s": "wip: review fixes",
+       "f": 14,
+       "a": 70,
+       "r": 87,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
+     "bullets": [],
+     "count": 85,
+     "from": "02:40",
+     "to": "23:25",
+     "files": 85,
+     "types": [
+      [
+       ".png",
+       36
+      ],
+      [
+       ".md",
+       25
+      ],
+      [
+       ".pdf",
+       8
+      ],
+      [
+       ".html",
+       6
+      ],
+      [
+       ".js",
+       3
+      ],
+      [
+       ".pptx",
+       3
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "지난 작업 자료를 정리했어요.",
+     "bullets": [],
+     "count": 39,
+     "from": "01:40",
+     "to": "23:36",
+     "files": 39,
+     "types": [
+      [
+       ".html",
+       11
+      ],
+      [
+       ".pdf",
+       11
+      ],
+      [
+       ".js",
+       10
+      ],
+      [
+       ".json",
+       3
+      ],
+      [
+       ".css",
+       2
+      ],
+      [
+       ".py",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "화요일",
+   "headline": "자정 넘어서부터 오전 11시 44분까지. 직업 이름을 넣으면 AI 때문에 얼마나 바뀔 일인지, 어떤 일로 옮겨 갈 수 있는지 보여 주는 지도를 만들었어요.",
+   "note": "",
+   "stats": {
+    "commits": 2,
+    "projects": 2,
+    "files": 50,
+    "file_work_dirs": 1,
+    "added": 509,
+    "removed": 1,
+    "first": "00:07",
+    "last": "11:44",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 332,
+    "hours": 5.5,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
+   },
+   "times": [
+    "00:07",
+    "00:07",
+    "01:44",
+    "01:46",
+    "01:47",
+    "01:48",
+    "01:48",
+    "01:48",
+    "01:48",
+    "01:58",
+    "01:59",
+    "02:00",
+    "02:15",
+    "02:15",
+    "02:15",
+    "02:16",
+    "02:29",
+    "02:30",
+    "02:32",
+    "02:32",
+    "02:34",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:48",
+    "02:49",
+    "02:49",
+    "02:49",
+    "02:49",
+    "03:00",
+    "03:00",
+    "03:00",
+    "03:00",
+    "11:05",
+    "11:44"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "직업 이름을 여러 개 넣으면 하나하나 미국의 공개 직업 자료와 맞춰 봐요. 그 일에 필요한 능력, AI의 영향을 받는 정도, 새로 배워서 옮겨 갈 만한 일을 함께 보여 줍니다. 만들어서 사이트에도 올렸어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "11:05",
+     "to": "11:44",
+     "files": 9,
+     "added": 509,
+     "removed": 1,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "11:05",
+       "s": "Seneca Reskill Map: job titles to O*NET occupations, LLM exposure and retraining moves",
+       "f": 8,
+       "a": 507,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "11:44",
+       "s": "Reskill Map: publish reskill.html (public-site allowlist)",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
+     "bullets": [],
+     "count": 41,
+     "from": "00:07",
+     "to": "03:00",
+     "files": 41,
+     "types": [
+      [
+       ".png",
+       24
+      ],
+      [
+       ".md",
+       7
+      ],
+      [
+       ".mp4",
+       4
+      ],
+      [
+       ".cjs",
+       2
+      ],
+      [
+       ".webm",
+       2
+      ],
+      [
+       ".xlsx",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "수요일",
+   "headline": "새벽 3시부터 오후 2시 45분까지. 회사가 새 자리를 밖에 알리기 전에 지금 있는 직원에게 먼저 열어 줄 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 8,
+    "projects": 1,
+    "files": 43,
+    "file_work_dirs": 0,
+    "added": 5600,
+    "removed": 416,
+    "first": "03:02",
+    "last": "14:45",
+    "unpushed": 8
+   },
+   "effort": {
+    "minutes": 273,
+    "hours": 4.5,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 3
+   },
+   "times": [
+    "03:02",
+    "03:22",
+    "03:37",
+    "03:47",
+    "11:18",
+    "11:32",
+    "14:12",
+    "14:45"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "회사 안에서만 보이는 채용 자리를 만들었어요. 초대받은 직원은 그 자리를 보고 자기가 준비됐는지 혼자서 살펴볼 수 있어요. 회사에는 몇 명을 초대했는지만 보이고, 누가 관심을 보였는지는 보이지 않습니다.\n\n일한 기록을 확인받아 남기는 기능도 만들었는데, 아직은 꺼 두었어요. 만들던 화면 두 개는 지금 필요한 일이 아니라서 과감히 멈췄습니다.",
+     "bullets": [
+      "직원에게 먼저 여는 자리",
+      "관심을 보인 사람은 회사에 보이지 않게",
+      "필요 없는 화면 두 개는 중단"
+     ],
+     "count": 8,
+     "from": "03:02",
+     "to": "14:45",
+     "files": 43,
+     "added": 5600,
+     "removed": 416,
+     "unpushed": 8,
+     "tech": [
+      {
+       "t": "03:02",
+       "s": "Careers: employer record, Build 1 (furnished evidence, certification, access log, disputes, guardrail)",
+       "f": 17,
+       "a": 1714,
+       "r": 9,
+       "p": false
+      },
+      {
+       "t": "03:22",
+       "s": "Careers: employer record, Build 2 (positions and confirmed lines, employer-scoped link, record page) and review fixes",
+       "f": 16,
+       "a": 1673,
+       "r": 67,
+       "p": false
+      },
+      {
+       "t": "03:37",
+       "s": "Careers: employer record, second review fixes",
+       "f": 12,
+       "a": 340,
+       "r": 92,
+       "p": false
+      },
+      {
+       "t": "03:47",
+       "s": "Careers: employer record, close the reword route round the confirmed-line rule; morning report",
+       "f": 5,
+       "a": 136,
+       "r": 12,
+       "p": false
+      },
+      {
+       "t": "11:18",
+       "s": "PARKED, unfinished: CFO cost page for the Reskill Map [skip ci]",
+       "f": 7,
+       "a": 626,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "11:32",
+       "s": "Careers: internal roles, a role a company opens to its own people first",
+       "f": 9,
+       "a": 392,
+       "r": 39,
+       "p": false
+      },
+      {
+       "t": "14:12",
+       "s": "Careers: internal roles, fixes from the independent check",
+       "f": 7,
+       "a": 59,
+       "r": 33,
+       "p": false
+      },
+      {
+       "t": "14:45",
+       "s": "PARKED: stepped Post a role form (title suggestions, tap-to-add tasks, structured pay, preview) [skip ci]",
+       "f": 7,
+       "a": 660,
+       "r": 162,
+       "p": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 13분부터 1시 40분까지. SAT 사이트를 새 서버로 옮길 자료를 손보고, 안전장치도 더 단단하게 했어요.",
    "note": "",
    "stats": {
     "commits": 1,
@@ -45215,7 +52728,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "SAT 학습 사이트의 안전장치를 더 단단하게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "00:24",
@@ -45240,7 +52753,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 17,
      "from": "00:13",
@@ -45262,7 +52775,7 @@ window.REPORT = {
      "repo": "cf-migration-forge",
      "ko": "포지 서버 이전",
      "note": "",
-     "summary": "",
+     "summary": "SAT 사이트를 새 서버로 옮기기 위한 자료를 손봤어요.",
      "bullets": [],
      "count": 8,
      "from": "00:17",
@@ -45288,6 +52801,33 @@ window.REPORT = {
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "금요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
   },
   {
    "date": "2026-12-05",
@@ -45346,7 +52886,7 @@ window.REPORT = {
   {
    "date": "2026-12-07",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "새벽 4시 11분부터 밤 11시 55분까지. 학생이 풀이에서 한 줄을 틀리면 거기서부터 다시 연습해 나가는 수학 데모를 만들었어요.",
    "note": "",
    "stats": {
     "commits": 31,
@@ -45404,10 +52944,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "학생의 풀이에서 틀린 줄을 짚고, 예시를 보고 새 문제를 혼자 풀어 본 뒤 원래 문제로 돌아오는 연습 길을 만들었어요. 미적분에서 시작해 적분과 대수까지 넓혔고, 손으로 쓴 풀이 사진도 읽을 수 있게 했어요. 학생이 읽힌 내용을 확인하면 맞고 틀림은 채점 엔진이 정해요.\n\nAI가 만든 연습 문제는 엔진이 검증한 것만 남기도록 했어요. 문제를 다시 베껴 쓰거나 틀린 줄만 지우는 것으로는 인정되지 않게 막았고, 첫 화면에서 바로 직접 고쳐 보며 확인할 수 있게 다듬었어요.",
+     "bullets": [
+      "틀린 줄에서 시작하는 연습 길과 선생님용 메모",
+      "손풀이 사진 읽기",
+      "검증된 문제만 사용",
+      "첫 화면에서 바로 체험"
+     ],
      "count": 17,
      "from": "04:11",
      "to": "23:55",
@@ -45559,7 +53104,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진로 서비스에서 채용 게시판 방식을 접고, 프로필과 인맥을 중심으로 바꾸기 시작했어요. 한 회사 안에서 팀원들이 서로의 일을 볼 수 있는 팀 화면과 예시 데모도 만들었는데, 아직 꺼 둔 상태예요.\n\n별점은 회사가 보는 화면에서 빼고 본인에게만 보이게 했고, 따로 검토를 받아 고친 뒤 아침 보고서를 남겼어요. 회사에서 AI로 일하는 방식을 재는 새 제품의 규칙도 정리했어요.",
      "bullets": [],
      "count": 11,
      "from": "04:12",
@@ -45662,9 +53207,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "회사용 새 제품의 기본 규칙과 첫 조사 문서를 정리했고, 만들 목록까지 적은 뒤 승인을 기다리며 멈췄어요.",
      "bullets": [],
      "count": 2,
      "from": "23:11",
@@ -45695,9 +53240,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "채점 엔진이 대수 문제를 바로 받아 풀 수 있게 하고, 대수 연습 자료를 더했어요.",
      "bullets": [],
      "count": 1,
      "from": "05:11",
@@ -45722,8 +53267,8 @@ window.REPORT = {
   {
    "date": "2026-12-08",
    "weekday": "화요일",
-   "headline": "",
-   "note": "",
+   "headline": "자정부터 밤 10시 56분까지. 회사에서 AI와 함께 일하면 어떻게 달라지는지 재 주는 제품을 크게 만들고, 여러 서비스의 안전장치를 한꺼번에 점검했어요.",
+   "note": "저장 기록이 아주 많은 긴 하루였어요.",
    "stats": {
     "commits": 81,
     "projects": 10,
@@ -45865,8 +53410,13 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
-     "bullets": [],
+     "summary": "진로 서비스에 여러 기능을 더했어요. 사람이 직접 꾸미는 나만의 AI 도우미 '스카우트', 회사와 동아리와 학교의 소개 페이지, 사람과 회사의 도우미끼리 주고받는 기능이에요. 회사에서 확인해 준 한 줄을 본인 프로필로 가져올 수도 있게 했어요.\n\n누가 정보를 읽었는지 남기는 기록을 만들고 접근 권한도 더 좁혔어요. 발표용 데모와 슬라이드도 올렸어요.",
+     "bullets": [
+      "나만의 AI 도우미 만들기",
+      "단체 소개 페이지",
+      "읽은 기록 남기기와 권한 점검",
+      "발표용 데모 공개"
+     ],
      "count": 39,
      "from": "02:10",
      "to": "22:56",
@@ -46192,10 +53742,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "직원 한 사람마다 AI 도우미를 두고, 도움은 익숙해질수록 조금씩 줄어드는 구조를 만들었어요. 데모는 한 주 동안 일하는 모습을 그대로 보여 줘요. 월요일에 메모를 쓰고, 상사가 검토하고, 그 검토에 따라 화요일의 안내가 달라져요.\n\n그리고 정말 나아졌는지 비교해서 잴 수 있게 했어요. 비교 표, 시작 전 기록 가져오기, 순서를 두고 도입하기 같은 방법을 넣었어요.",
+     "bullets": [
+      "1인 1도우미와 점점 줄어드는 도움",
+      "한 주 업무 흐름 데모",
+      "비교해서 효과를 재는 화면",
+      "화면의 글 줄이기"
+     ],
      "count": 22,
      "from": "02:47",
      "to": "17:51",
@@ -46385,9 +53940,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "수학 연습 데모를 실제로 내놓았어요. 값이 우연히 같다는 이유로 학생이 엉뚱한 방법을 썼다고 말하던 잘못을 고쳤어요.\n\n화면은 아이 같아 보이지 않게, 차분하고 어른스러운 어두운 색으로 다시 꾸몄어요. 지금 해야 할 일에만 눈에 띄는 색을 써요.",
      "bullets": [],
      "count": 12,
      "from": "00:00",
@@ -46500,7 +54055,7 @@ window.REPORT = {
      "repo": "ocean_vector",
      "ko": "포지 SAT",
      "note": "학생용 무료 SAT 사이트 · forgesat.com",
-     "summary": "",
+     "summary": "SAT 사이트에서 관리자가 학생 정보를 볼 때 기록이 남게 하고, 바깥에 보이면 안 되는 파일을 막았어요.",
      "bullets": [],
      "count": 3,
      "from": "17:25",
@@ -46539,9 +54094,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "naite",
-     "ko": "naite",
-     "note": "",
-     "summary": "",
+     "ko": "나이테",
+     "note": "아이 성장 기록",
+     "summary": "데이터 보관함의 안전장치를 더 단단하게 했어요.",
      "bullets": [],
      "count": 1,
      "from": "06:51",
@@ -46566,7 +54121,7 @@ window.REPORT = {
      "repo": "daniellabconsulting",
      "ko": "다니엘랩 컨설팅",
      "note": "홈페이지",
-     "summary": "",
+     "summary": "컨설팅 사이트의 AI 도우미를 더 안전한 방식으로 연결했어요.",
      "bullets": [],
      "count": 1,
      "from": "16:36",
@@ -46591,7 +54146,7 @@ window.REPORT = {
      "repo": "seneca_maro",
      "ko": "세네카 학습 앱",
      "note": "인적성 · 토익스피킹 · 글쓰기",
-     "summary": "",
+     "summary": "학습 앱에 안전 점검 검사를 더했어요.",
      "bullets": [],
      "count": 1,
      "from": "17:47",
@@ -46616,7 +54171,7 @@ window.REPORT = {
      "repo": "suneung_lab",
      "ko": "수능 연구소",
      "note": "수능 대비 사이트",
-     "summary": "",
+     "summary": "수능 연습 사이트에도 안전 점검 검사를 더했어요.",
      "bullets": [],
      "count": 1,
      "from": "17:51",
@@ -46639,9 +54194,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "nakseo",
-     "ko": "nakseo",
-     "note": "",
-     "summary": "",
+     "ko": "낙서",
+     "note": "강의 필기 앱",
+     "summary": "여기에도 같은 안전 점검 검사를 더했어요.",
      "bullets": [],
      "count": 1,
      "from": "17:52",
@@ -46666,7 +54221,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 33,
      "from": "02:11",
@@ -46700,7 +54255,7 @@ window.REPORT = {
   {
    "date": "2026-12-09",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 22분부터 밤 10시 27분까지. 상사가 확인해 준 내 일 한 줄을, 새 직장에 직접 보여 줄 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 5,
@@ -46742,7 +54297,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "지원자가 상사의 확인을 받은 일 한 줄을 고르고, 받는 사람이 무엇을 보게 될지 그대로 확인한 뒤 직접 링크를 보내는 기능을 만들었어요. 받은 관리자는 질문 하나에 답할 수 있고, 시범 운영 전후를 비교할 수도 있어요.\n\n사이트는 고칠 때마다 자동으로 올라가지 않고, 필요할 때만 올리도록 바꿨어요.",
      "bullets": [],
      "count": 4,
      "from": "01:35",
@@ -46789,9 +54344,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "AI 도우미가 먼저 일을 해 주고, 그 아래에 다음에 해 볼 만한 행동 하나를 버튼으로 보여 주게 바꿨어요.",
      "bullets": [],
      "count": 1,
      "from": "22:27",
@@ -46816,7 +54371,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "00:22",
@@ -46832,9 +54387,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "research_notes",
-     "ko": "research_notes",
+     "ko": "연구 노트",
      "note": "",
-     "summary": "",
+     "summary": "조사 메모를 정리했어요.",
      "bullets": [],
      "count": 4,
      "from": "15:22",
@@ -46852,7 +54407,7 @@ window.REPORT = {
   {
    "date": "2026-12-10",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "오전 11시 47분부터 저녁 6시 20분까지. 회사용 AI 제품을 예시가 아니라 실제 회사가 가입해 쓸 수 있는 모습으로 만들었어요.",
    "note": "",
    "stats": {
     "commits": 46,
@@ -46938,10 +54493,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "회사를 만들고, 직원이 가입하고, 파일을 붙여 질문하는 실제 사용 흐름을 만들었어요. 처음 설정할 때 잘못 붙여 넣으면 다시 물어보고, 어떤 주소를 넣어야 하는지 알려 줘요.\n\n안전 검토를 받아 사용량 제한과 파일 저장 방식도 손봤어요. 서버 없이 둘러볼 수 있는 체험판도 만들었고, 개인 프로필의 AI 도우미를 회사 자리와 연결할 수도 있게 했어요.",
+     "bullets": [
+      "회사 만들기와 직원 가입",
+      "\"기억해 줘\", \"매주 해 줘\" 버튼",
+      "안전 검토 반영",
+      "둘러보기용 체험판"
+     ],
      "count": 27,
      "from": "11:52",
      "to": "18:20",
@@ -47173,7 +54733,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "일 한 줄을 새 직장에 보여 주는 기능을 실제로 반영했고, 회사의 도우미와 개인의 도우미를 연결하는 쪽도 만들었어요. 일부는 아직 꺼 둔 상태예요.\n\n회사용과 지원자용 소개 페이지는 지금 실제로 되는 것과 앞으로 할 것을 구분해서 다시 썼어요.",
      "bullets": [],
      "count": 13,
      "from": "12:27",
@@ -47292,9 +54852,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "zipper",
-     "ko": "zipper",
-     "note": "",
-     "summary": "",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "극한 문제를 손으로 쓴 풀이 단계별로 확인하고, 고친 뒤 시간이 지나 다시 확인하는 흐름을 만들었어요.",
      "bullets": [],
      "count": 3,
      "from": "17:43",
@@ -47333,9 +54893,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_engine",
-     "ko": "seneca_engine",
+     "ko": "세네카 엔진",
      "note": "",
-     "summary": "",
+     "summary": "극한 풀이의 각 단계와 결론을 정확하게 확인하도록 채점 엔진을 보강했어요.",
      "bullets": [],
      "count": 2,
      "from": "18:01",
@@ -47368,7 +54928,7 @@ window.REPORT = {
      "repo": "docs",
      "ko": "문서 정리",
      "note": "",
-     "summary": "",
+     "summary": "여러 작업 폴더가 각각 무엇인지 한눈에 찾을 수 있는 지도를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "17:43",
@@ -47393,7 +54953,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 12,
      "from": "11:47",
@@ -47417,9 +54977,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "_archive",
-     "ko": "_archive",
-     "note": "",
-     "summary": "",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관 폴더의 안내 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "18:07",
@@ -47435,9 +54995,1271 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-12-11",
+   "weekday": "금요일",
+   "headline": "새벽 1시 23분부터 저녁 8시 9분까지. 직원마다 '스카우트'라는 AI 짝꿍이 생기고, 목소리로도 이야기할 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 80,
+    "projects": 7,
+    "files": 316,
+    "file_work_dirs": 2,
+    "added": 45356,
+    "removed": 6443,
+    "first": "01:23",
+    "last": "20:09",
+    "unpushed": 19
+   },
+   "effort": {
+    "minutes": 844,
+    "hours": 14.1,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 4
+   },
+   "times": [
+    "01:23",
+    "01:33",
+    "01:36",
+    "01:37",
+    "01:39",
+    "01:40",
+    "01:44",
+    "01:46",
+    "01:47",
+    "01:47",
+    "01:47",
+    "01:53",
+    "01:53",
+    "02:07",
+    "02:09",
+    "02:11",
+    "02:12",
+    "02:16",
+    "02:17",
+    "02:19",
+    "02:22",
+    "02:29",
+    "02:44",
+    "02:54",
+    "04:51",
+    "04:51",
+    "04:51",
+    "04:51",
+    "08:03",
+    "08:04",
+    "08:04",
+    "08:04",
+    "08:07",
+    "14:19",
+    "14:37",
+    "14:51",
+    "15:01",
+    "15:24",
+    "15:28",
+    "15:30",
+    "15:31",
+    "15:32",
+    "15:32",
+    "15:32",
+    "15:32",
+    "15:32",
+    "15:32",
+    "15:32",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:33",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:34",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:35",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:36",
+    "15:49",
+    "15:49",
+    "15:49",
+    "15:49",
+    "16:08",
+    "16:12",
+    "16:12",
+    "16:12",
+    "16:16",
+    "16:16",
+    "16:16",
+    "16:16",
+    "16:18",
+    "16:23",
+    "16:27",
+    "16:27",
+    "16:28",
+    "17:05",
+    "18:08",
+    "18:08",
+    "18:28",
+    "18:28",
+    "18:29",
+    "18:30",
+    "18:34",
+    "18:36",
+    "18:36",
+    "18:37",
+    "18:40",
+    "18:41",
+    "18:43",
+    "18:47",
+    "18:53",
+    "18:53",
+    "18:56",
+    "19:09",
+    "19:12",
+    "19:12",
+    "19:12",
+    "19:14",
+    "19:25",
+    "19:25",
+    "19:26",
+    "19:28",
+    "19:34",
+    "19:39",
+    "19:40",
+    "19:40",
+    "19:48",
+    "19:49",
+    "19:52",
+    "19:53",
+    "19:55",
+    "19:59",
+    "20:02",
+    "20:04",
+    "20:04",
+    "20:04",
+    "20:04",
+    "20:06",
+    "20:09"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "회사용 제품에서 AI가 '스카우트'라는 얼굴을 갖게 됐어요. 글로도 말로도 이야기할 수 있고, 답도 소리로 들려줍니다. 답 옆에는 어느 문서에서 가져온 말인지 번호가 붙어요.\n\n화면도 처음부터 끝까지 다시 만들었습니다. 나를 기다리는 일, 지난 기록, 이번 주 내 일을 한곳에서 볼 수 있고, 회사는 자기 숫자를 넣어 한눈에 보는 상황판을 쓸 수 있어요. 스카우트가 엑셀 같은 파일을 직접 계산해서 만들어 주는 기능도 넣었습니다.",
+     "bullets": [
+      "말로 이야기하는 스카우트",
+      "답마다 근거 문서 번호",
+      "회사 상황판",
+      "파일을 계산해서 만들어 주는 기능",
+      "화면 전체 새 단장"
+     ],
+     "count": 54,
+     "from": "01:23",
+     "to": "20:04",
+     "files": 55,
+     "added": 10351,
+     "removed": 1059,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "01:23",
+       "s": "Ask box with files: keep the box full width, line up the attach button, and refuse an over-long text file when it is attached",
+       "f": 2,
+       "a": 9,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "01:33",
+       "s": "W-8 Discovery: the Scout, a voice, and the regular check [skip ci]",
+       "f": 1,
+       "a": 48,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:36",
+       "s": "W-8 Discovery: the check becomes a live view [skip ci]",
+       "f": 1,
+       "a": 14,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "01:37",
+       "s": "W-8 Discovery: the live view is a KPI dashboard [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:39",
+       "s": "W-8 Discovery: dashboard leads with the firm's own productivity figures, then AI efficiency [skip ci]",
+       "f": 1,
+       "a": 14,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:44",
+       "s": "W-8 Discovery: set-up by questions, and plumbing for the firm's own numbers [skip ci]",
+       "f": 1,
+       "a": 37,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:46",
+       "s": "Rules: Kevin's rulings of 2026-12-11 (Scout, voice, live dashboard, set-up, figures) [skip ci]",
+       "f": 1,
+       "a": 8,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:47",
+       "s": "W-8 A and B: the Scout, and talk to it",
+       "f": 11,
+       "a": 655,
+       "r": 64,
+       "p": true
+      },
+      {
+       "t": "02:07",
+       "s": "Read aloud through ElevenLabs, device voice as fallback; the Scout's tone",
+       "f": 10,
+       "a": 97,
+       "r": 21,
+       "p": true
+      },
+      {
+       "t": "02:09",
+       "s": "W-8 D: set-up by questions",
+       "f": 11,
+       "a": 820,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "02:12",
+       "s": "Merge w1/real-firm (ElevenLabs read aloud) into w9/setup",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:16",
+       "s": "Set-up: a team's start day travels in its row; plain counts on the review screen",
+       "f": 3,
+       "a": 6,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "14:37",
+       "s": "W-9 Discovery: the whole firm site, screen by screen [skip ci]",
+       "f": 1,
+       "a": 136,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:51",
+       "s": "W-9 Discovery: second round, from real screens; six sketches [skip ci]",
+       "f": 1,
+       "a": 96,
+       "r": 68,
+       "p": true
+      },
+      {
+       "t": "15:36",
+       "s": "W-9 Discovery: features Kevin picked, and what else the other products offer [skip ci]",
+       "f": 1,
+       "a": 71,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "16:12",
+       "s": "Figures: tables for the firm's own figures, values, targets, keys and sends",
+       "f": 3,
+       "a": 208,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "16:12",
+       "s": "Figures: shared column match, week and number readers",
+       "f": 1,
+       "a": 88,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:12",
+       "s": "Figures: routes to check, save, match, target, read, and post with a firm's key",
+       "f": 3,
+       "a": 643,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "16:18",
+       "s": "Figures: the five tables join the cross-firm isolation sweep; name check no longer refuses 'active' or 'screen'",
+       "f": 4,
+       "a": 10,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "16:27",
+       "s": "Waiting on you, history and my week on the server",
+       "f": 6,
+       "a": 479,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "16:27",
+       "s": "The frame: a rail, addresses, Waiting on you, History, My week",
+       "f": 4,
+       "a": 594,
+       "r": 57,
+       "p": true
+      },
+      {
+       "t": "16:28",
+       "s": "Merge w10/frame: the rail, addresses, Waiting on you, History, My week",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:08",
+       "s": "Frame: week start printed in its own day, tab row and phone bar stay on one line",
+       "f": 2,
+       "a": 7,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "18:28",
+       "s": "Ask screen on the server: Not now, thumbs, team routines, returned work reopening",
+       "f": 8,
+       "a": 463,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "18:28",
+       "s": "Ask screen: starts, the move card, live words, reply row, first-week card, Meet your Scout panel",
+       "f": 2,
+       "a": 366,
+       "r": 109,
+       "p": true
+      },
+      {
+       "t": "18:30",
+       "s": "Merge w10/ask: the ask screen's move card, live words, first week, thumbs, download, team routines, returned work",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:34",
+       "s": "Ask: citations show as small numbers, with the numbered documents under the reply; ranges and 'same' are read",
+       "f": 2,
+       "a": 12,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "18:36",
+       "s": "People back end: named supervisors, everyone below, hand-offs, brief, people file",
+       "f": 11,
+       "a": 920,
+       "r": 47,
+       "p": true
+      },
+      {
+       "t": "18:36",
+       "s": "People screen, person page, brief, people file, set-up repairs",
+       "f": 2,
+       "a": 364,
+       "r": 40,
+       "p": true
+      },
+      {
+       "t": "18:37",
+       "s": "Merge w10/people: People, the person page, the brief, named supervisors, hand-offs, the people file, set-up repairs",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:40",
+       "s": "People: page padding, panel tabs and ask rows; the figures bar style no longer collapses the first-week bar",
+       "f": 1,
+       "a": 9,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "18:41",
+       "s": "CLAUDE.md: the W-9 plan is approved; what builds 1 and 2 changed [skip ci]",
+       "f": 1,
+       "a": 7,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:43",
+       "s": "People: an admin gets no monthly counts for asks they cannot read, in place of zeros",
+       "f": 2,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "18:47",
+       "s": "Figures page helpers: read a file or a paste, the template, rows to fix, batches, changed cells; Figures in the rail for admins and supervisors",
+       "f": 5,
+       "a": 226,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "18:53",
+       "s": "Figures page: send in a file in four steps, type figures and targets for a week, the firm's figures, where figures come from and keys",
+       "f": 2,
+       "a": 497,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "18:53",
+       "s": "Merge w10/figures-ui: the Figures page (send in a file, type figures and targets, the firm's figures, sources and keys)",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "18:56",
+       "s": "Person's figures: print a unit a reader knows (%, hours), not the stored word",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "19:09",
+       "s": "The look: an app shell, a UI typeface at app density, styled controls and tables; replies draw their lists, headings and bold",
+       "f": 5,
+       "a": 173,
+       "r": 81,
+       "p": true
+      },
+      {
+       "t": "19:12",
+       "s": "Dashboard server: scope follows the seat, GET dashboard, behind, ask your numbers",
+       "f": 8,
+       "a": 544,
+       "r": 37,
+       "p": true
+      },
+      {
+       "t": "19:12",
+       "s": "Dashboard screens: breadcrumb, reports, tiles, one-axis chart, table, record column",
+       "f": 2,
+       "a": 540,
+       "r": 55,
+       "p": true
+      },
+      {
+       "t": "19:14",
+       "s": "Merge w10/dashboard: the Dashboard (build order 4)",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:25",
+       "s": "Dashboard: review fixes and the new look",
+       "f": 5,
+       "a": 63,
+       "r": 23,
+       "p": true
+      },
+      {
+       "t": "19:26",
+       "s": "CLAUDE.md: builds 3 and 4 are on the branch; dashboard.sql joins the list to apply [skip ci]",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "19:28",
+       "s": "Ask rows keep their date on one line; My week leads with its counts",
+       "f": 2,
+       "a": 10,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "19:39",
+       "s": "Firm's controls: switches, house instructions, domains, card warning, log, export, firms table",
+       "f": 7,
+       "a": 612,
+       "r": 39,
+       "p": true
+      },
+      {
+       "t": "19:40",
+       "s": "W-10 Discovery: a computer for each Scout [skip ci]",
+       "f": 1,
+       "a": 111,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:48",
+       "s": "Firm's controls on screen: Set-up in sections, log, switches, card warning, firms table, record export",
+       "f": 3,
+       "a": 331,
+       "r": 129,
+       "p": true
+      },
+      {
+       "t": "19:49",
+       "s": "Merge build 5: the firm's controls",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:52",
+       "s": "Set-up: fields and buttons on one line; each email under its name",
+       "f": 2,
+       "a": 7,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "19:53",
+       "s": "CLAUDE.md: build 5 is on the branch; C-1 approved [skip ci]",
+       "f": 1,
+       "a": 5,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "20:04",
+       "s": "C-1: the computer's SQL and the provider contract",
+       "f": 6,
+       "a": 196,
+       "r": 29,
+       "p": true
+      },
+      {
+       "t": "20:04",
+       "s": "C-1: a computer inside one ask, run in the background",
+       "f": 8,
+       "a": 363,
+       "r": 101,
+       "p": true
+      },
+      {
+       "t": "20:04",
+       "s": "C-1 page: Excel and JSON in the ask box, background turns, Ran code and made files",
+       "f": 2,
+       "a": 61,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "20:04",
+       "s": "C-1 tests: tests/computer.test.mjs and the tests the build changed",
+       "f": 5,
+       "a": 423,
+       "r": 11,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "zipper",
+     "ko": "지퍼",
+     "note": "학습 공백을 메워 주는 수업 도구",
+     "summary": "학생들에게도 스카우트가 하나씩 생겨서 다음에 할 공부를 알려 줘요. 책과 공책 사진으로 숙제를 바로 시작할 수 있게 하고, 학생이 직접 입력할 것은 줄였어요.",
+     "bullets": [],
+     "count": 13,
+     "from": "01:53",
+     "to": "20:02",
+     "files": 67,
+     "added": 7471,
+     "removed": 1385,
+     "unpushed": 13,
+     "tech": [
+      {
+       "t": "01:53",
+       "s": "Check each component of a piecewise continuity assignment",
+       "f": 14,
+       "a": 810,
+       "r": 54,
+       "p": false
+      },
+      {
+       "t": "01:53",
+       "s": "[skip ci] Record the piecewise continuity preview and verification",
+       "f": 3,
+       "a": 31,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "02:17",
+       "s": "Verify continuity parameter assignments through repair and delayed checks",
+       "f": 16,
+       "a": 935,
+       "r": 139,
+       "p": false
+      },
+      {
+       "t": "02:19",
+       "s": "[skip ci] Record the continuity parameter verification and classroom preview",
+       "f": 3,
+       "a": 24,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "02:29",
+       "s": "Give each class member a Scout for their next learning step",
+       "f": 14,
+       "a": 605,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "14:19",
+       "s": "Use Seneca AI's original characters for each student's Zipper Scout",
+       "f": 13,
+       "a": 104,
+       "r": 25,
+       "p": false
+      },
+      {
+       "t": "15:28",
+       "s": "Take students from a class invite to saved work and feedback",
+       "f": 36,
+       "a": 935,
+       "r": 189,
+       "p": false
+      },
+      {
+       "t": "16:08",
+       "s": "Let students practice written limits outside a class",
+       "f": 18,
+       "a": 680,
+       "r": 127,
+       "p": false
+      },
+      {
+       "t": "18:29",
+       "s": "Start the student experience with a personal Scout",
+       "f": 49,
+       "a": 1784,
+       "r": 632,
+       "p": false
+      },
+      {
+       "t": "19:12",
+       "s": "Start homework diagnosis from existing handwritten or typed work",
+       "f": 11,
+       "a": 455,
+       "r": 38,
+       "p": false
+      },
+      {
+       "t": "19:25",
+       "s": "Reduce student input for homework and course invitations",
+       "f": 16,
+       "a": 561,
+       "r": 110,
+       "p": false
+      },
+      {
+       "t": "19:40",
+       "s": "Start homework with the book and notebook pages",
+       "f": 13,
+       "a": 494,
+       "r": 53,
+       "p": false
+      },
+      {
+       "t": "20:02",
+       "s": "Connect the local limits pilot to the existing Claude page reader",
+       "f": 2,
+       "a": 53,
+       "r": 1,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "취업 서비스를 구직자와 함께 일한 사람들을 위한 곳으로 정리했어요. 한 일마다 누가 확인해 줬는지에 따라 배지가 붙고, 스카우트가 다음에 확인받을 일을 알려 줍니다.",
+     "bullets": [],
+     "count": 7,
+     "from": "02:22",
+     "to": "20:06",
+     "files": 30,
+     "added": 3079,
+     "removed": 3850,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "02:22",
+       "s": "Careers: candidates and networks only (steps 1 to 3)",
+       "f": 67,
+       "a": 620,
+       "r": 1831,
+       "p": true
+      },
+      {
+       "t": "15:01",
+       "s": "Careers: a Verified badge per job, in three tiers",
+       "f": 5,
+       "a": 178,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "16:23",
+       "s": "Careers: the member sees each job's badge, the Scout lists the next step, and a typed badge is refused",
+       "f": 9,
+       "a": 284,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "17:05",
+       "s": "Careers: candidates and networks only, with a Verified badge per job (#270)",
+       "f": 74,
+       "a": 1062,
+       "r": 1849,
+       "p": true
+      },
+      {
+       "t": "18:08",
+       "s": "Careers: the Scout's list of work to confirm shows to every member",
+       "f": 3,
+       "a": 7,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "19:59",
+       "s": "Careers: the Scout's engine (check-in, chat, run meter), behind agentRuns (off)",
+       "f": 18,
+       "a": 928,
+       "r": 125,
+       "p": true
+      },
+      {
+       "t": "20:06",
+       "s": "Merge the earlier careers/agent-runs history (tree unchanged; avoids a force push)",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_engine",
+     "ko": "세네카 엔진",
+     "note": "",
+     "summary": "풀이를 한 줄씩 보며 어디서 틀렸는지 짚는 기능을 화학과 물리 계산까지 넓혔어요. 수학 때문에 틀린 거라면 어느 수학 단원으로 돌아가면 되는지도 알려 줘요.",
+     "bullets": [],
+     "count": 5,
+     "from": "01:47",
+     "to": "20:09",
+     "files": 19,
+     "added": 23384,
+     "removed": 142,
+     "unpushed": 5,
+     "tech": [
+      {
+       "t": "01:47",
+       "s": "Verify one-sided limits and function values in piecewise continuity work",
+       "f": 4,
+       "a": 317,
+       "r": 19,
+       "p": false
+      },
+      {
+       "t": "02:11",
+       "s": "Check parameter solution sets against both sides and the point value",
+       "f": 5,
+       "a": 292,
+       "r": 40,
+       "p": false
+      },
+      {
+       "t": "19:34",
+       "s": "Add sci_check: checker for typed chemistry and physics calculations",
+       "f": 9,
+       "a": 3314,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "19:55",
+       "s": "sci_check: step back from a math slip to an idea of the math map",
+       "f": 6,
+       "a": 675,
+       "r": 8,
+       "p": false
+      },
+      {
+       "t": "20:09",
+       "s": "sci_check: six questions a skill, the follow-up and what its answer says",
+       "f": 7,
+       "a": 18786,
+       "r": 75,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_sdk",
+     "ko": "세네카 개발 도구",
+     "note": "다른 앱들이 갖다 쓰는 공용 부품",
+     "summary": "잃어버릴 뻔한 예전 작업을 되찾아 다시 넣었어요.",
+     "bullets": [],
+     "count": 1,
+     "from": "01:40",
+     "to": "01:40",
+     "files": 12,
+     "added": 1071,
+     "removed": 7,
+     "unpushed": 1,
+     "tech": [
+      {
+       "t": "01:40",
+       "s": "Add optional policy-checked xAPI LRS client and projection",
+       "f": 31,
+       "a": 1071,
+       "r": 7,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "_archive",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "지난 작업 자료를 한곳에 모아 정리했어요.",
+     "bullets": [],
+     "count": 113,
+     "from": "08:07",
+     "to": "15:36",
+     "files": 113,
+     "types": [
+      [
+       ".txt",
+       66
+      ],
+      [
+       ".bundle",
+       29
+      ],
+      [
+       ".patch",
+       17
+      ],
+      [
+       ".md",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
+     "bullets": [],
+     "count": 20,
+     "from": "01:47",
+     "to": "16:16",
+     "files": 20,
+     "types": [
+      [
+       ".jpg",
+       13
+      ],
+      [
+       ".html",
+       4
+      ],
+      [
+       ".md",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "토요일",
+   "headline": "토요일 아침에 학생 리포트 자료를 정리했어요.",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 1,
+    "files": 71,
+    "file_work_dirs": 1,
+    "added": 0,
+    "removed": 0,
+    "first": "04:29",
+    "last": "09:52",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 290,
+    "hours": 4.8,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "04:29",
+    "04:31",
+    "04:32",
+    "04:33",
+    "04:36",
+    "04:43",
+    "04:43",
+    "04:43",
+    "04:43",
+    "04:44",
+    "04:45",
+    "04:46",
+    "04:46",
+    "04:46",
+    "04:46",
+    "04:46",
+    "04:46",
+    "04:49",
+    "04:49",
+    "04:49",
+    "04:49",
+    "04:50",
+    "04:50",
+    "04:50",
+    "04:54",
+    "05:01",
+    "05:32",
+    "05:34",
+    "08:07",
+    "08:07",
+    "08:07",
+    "08:07",
+    "08:33",
+    "08:33",
+    "08:33",
+    "08:40",
+    "08:40",
+    "08:40",
+    "08:56",
+    "08:56",
+    "08:56",
+    "08:56",
+    "09:06",
+    "09:06",
+    "09:07",
+    "09:07",
+    "09:07",
+    "09:07",
+    "09:07",
+    "09:18",
+    "09:18",
+    "09:25",
+    "09:25",
+    "09:25",
+    "09:25",
+    "09:25",
+    "09:25",
+    "09:27",
+    "09:27",
+    "09:27",
+    "09:28",
+    "09:28",
+    "09:50",
+    "09:50",
+    "09:50",
+    "09:50",
+    "09:51",
+    "09:51",
+    "09:52",
+    "09:52",
+    "09:52"
+   ],
+   "projects": [
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
+     "bullets": [],
+     "count": 71,
+     "from": "04:29",
+     "to": "09:52",
+     "files": 71,
+     "types": [
+      [
+       ".png",
+       28
+      ],
+      [
+       ".jpg",
+       21
+      ],
+      [
+       ".md",
+       14
+      ],
+      [
+       ".svg",
+       6
+      ],
+      [
+       ".html",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "일요일",
+   "headline": "일요일 오후 5시부터 밤 9시 반까지. 취업 서비스의 스카우트가 일주일에 한 번 안부를 묻고, 내 기록을 두고 함께 이야기할 수 있게 했어요.",
+   "note": "",
+   "stats": {
+    "commits": 4,
+    "projects": 2,
+    "files": 14,
+    "file_work_dirs": 0,
+    "added": 965,
+    "removed": 128,
+    "first": "17:02",
+    "last": "21:30",
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 134,
+    "hours": 2.2,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "17:02",
+    "19:48",
+    "19:48",
+    "21:30"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_ai",
+     "ko": "세네카 본체",
+     "note": "학습 분석 엔진",
+     "summary": "스카우트에게 지금까지 내가 한 일을 물어보면 기록을 보고 답해 줘요. '채용'이나 '퍼센트' 같은 말이 들어가면 멀쩡한 답까지 막아 버리던 문제도 고쳤어요. 아직은 꺼 둔 기능이에요.",
+     "bullets": [],
+     "count": 2,
+     "from": "17:02",
+     "to": "21:30",
+     "files": 13,
+     "added": 962,
+     "removed": 126,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "17:02",
+       "s": "Careers: the Scout's engine: check-in, chat and Scout runs, behind agentRuns (off) (#267)",
+       "f": 18,
+       "a": 928,
+       "r": 125,
+       "p": true
+      },
+      {
+       "t": "21:30",
+       "s": "Careers: the Scout's chat lets hired, percent and matched through as the person's work (#271)",
+       "f": 2,
+       "a": 34,
+       "r": 1,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "스카우트가 파일을 계산하는 기능의 기록을 정리했어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "19:48",
+     "to": "19:48",
+     "files": 1,
+     "added": 3,
+     "removed": 2,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "19:48",
+       "s": "Merge C-1: a computer inside one ask",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "19:48",
+       "s": "CLAUDE.md: C-1 is on the branch [skip ci]",
+       "f": 1,
+       "a": 3,
+       "r": 2,
+       "p": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "오전 9시 48분부터 저녁 6시 18분까지. 회사용 제품과 진로 서비스를 모두 한국어로 쓸 수 있게 했어요.",
    "note": "",
    "stats": {
     "commits": 55,
@@ -47696,10 +56518,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "여러 질문과 파일을 한데 묶는 '프로젝트' 공간을 만들고, 처음 온 사람이 보는 소개 페이지와 사용 안내도 만들었어요. 잘된 결과물은 회사 자료실에 모이고, 최종, 최종2처럼 늘어난 파일은 하나로 정리돼요.\n\n한국어 화면은 영어를 그대로 옮기지 않고 화면을 보며 다시 썼어요. 휴대폰 화면에도 맞췄고, 관리자는 자기 팀의 내용만 볼 수 있게 했어요. 회사 결재선처럼 검토를 거치는 흐름의 첫 단계도 넣었어요.",
+     "bullets": [
+      "프로젝트 공간",
+      "소개 페이지와 사용 안내",
+      "한국어 지원",
+      "휴대폰 화면과 결재선"
+     ],
      "count": 41,
      "from": "10:00",
      "to": "18:18",
@@ -48043,7 +56870,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진로 서비스에도 한국어를 넣었어요. 화면, 안내 메일, 글꼴까지 손보고, 사용자가 직접 쓴 글은 번역하지 않아요.\n\n'저희는 이런 건 안 해요' 식의 문장을 지웠고, 모의로 써 보다 찾은 문제 세 가지를 고쳤어요.",
      "bullets": [],
      "count": 11,
      "from": "12:46",
@@ -48148,7 +56975,7 @@ window.REPORT = {
      "repo": "argosyfinal",
      "ko": "아르고시 (최종본)",
      "note": "",
-     "summary": "",
+     "summary": "신문 사이트에 스포츠 칼럼 다섯 편과 새 스포츠 편집자 소개를 올렸어요.",
      "bullets": [],
      "count": 3,
      "from": "16:16",
@@ -48189,7 +57016,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 177,
      "from": "09:48",
@@ -48223,7 +57050,7 @@ window.REPORT = {
   {
    "date": "2026-12-15",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "오전 10시 36분부터 오후 2시 20분까지. 한국어 표현을 국내 제품에서 실제로 쓰는 말로 다듬었어요.",
    "note": "",
    "stats": {
     "commits": 15,
@@ -48689,9 +57516,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "'현황'은 '대시보드'로, 상사는 '승인자'와 '조직장'으로 바꾸는 식으로 용어를 고쳤어요. 바꾸다 뜻이 달라진 안내문은 바로잡았고, 회사 데이터가 서로 섞이지 않도록 하는 안전장치도 더 단단하게 했어요.",
      "bullets": [],
      "count": 10,
      "from": "10:36",
@@ -48788,7 +57615,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진로 서비스에서 채용 게시판을 꺼 둔 만큼, 그와 관련된 약속 문구를 화면에서 뺐어요. 나만의 AI 도우미는 따로 탭을 만들어 줬고, 어색한 한국어 문구도 고쳤어요.",
      "bullets": [],
      "count": 5,
      "from": "10:54",
@@ -48845,7 +57672,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 424,
      "from": "11:25",
@@ -48883,7 +57710,7 @@ window.REPORT = {
   {
    "date": "2026-12-16",
    "weekday": "수요일",
-   "headline": "",
+   "headline": "아침 6시 55분부터 밤 11시 55분까지. 회사용 제품의 화면을 새로 꾸미는 작업을 시작했어요.",
    "note": "",
    "stats": {
     "commits": 2,
@@ -49309,7 +58136,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "꺼 둔 채용 공고 기능에 대한 안내가 가격 화면에 남아 있어 지웠어요.",
      "bullets": [],
      "count": 1,
      "from": "06:55",
@@ -49332,9 +58159,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "모든 화면의 틀을 새로 잡았어요. 위쪽 막대와 옆 메뉴, 빠른 찾기, 휴대폰용 아래 메뉴를 만들었고, 옆 메뉴는 각자의 도우미 색을 따라가요.",
      "bullets": [],
      "count": 1,
      "from": "23:43",
@@ -49359,7 +58186,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 395,
      "from": "09:14",
@@ -49397,7 +58224,7 @@ window.REPORT = {
   {
    "date": "2026-12-17",
    "weekday": "목요일",
-   "headline": "",
+   "headline": "오전 11시 51분부터 오후 2시 22분까지. 보험 일을 하는 분들을 위해 상담 연습, 광고 문구 확인, 전단 만들기를 넣었어요.",
    "note": "",
    "stats": {
     "commits": 10,
@@ -49768,10 +58595,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "회사에 관한 질문은 회사 자료에서만 답하고, 보여 주기 전에 코드로 한 번 더 확인하게 했어요. 고객 상담에서 적어 둔 메모는 약속한 날에 다시 떠올려 줘요.\n\n보험 광고 문구는 규칙에 맞는지, 숫자에 근거가 있는지 확인해요. 말 몇 마디로 전단을 만들고, 첫 전화를 연습할 수도 있어요. 화면 새 단장도 이어 갔어요.",
+     "bullets": [
+      "회사 자료 안에서만 답하기",
+      "고객 메모",
+      "광고 문구 확인과 전단 만들기",
+      "첫 전화 연습"
+     ],
      "count": 9,
      "from": "12:11",
      "to": "14:21",
@@ -49859,7 +58691,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진로 서비스의 새로 바뀐 화면 문구에도 한국어를 채웠어요.",
      "bullets": [],
      "count": 1,
      "from": "11:57",
@@ -49884,7 +58716,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 334,
      "from": "11:51",
@@ -49906,7 +58738,7 @@ window.REPORT = {
   {
    "date": "2026-12-18",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "낮 12시 54분부터 밤 11시 59분까지. 휴대폰에서 편하게 쓸 수 있게 하고, 전화 상담을 연습하는 기능을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 45,
@@ -50858,10 +59690,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "전화를 끊어 버리기도 하는 가상의 고객을 상대로 첫 전화를 연습할 수 있어요. 고객 메모는 메신저 화면이나 손메모 사진으로도 만들 수 있고, 전화번호 같은 개인 정보는 AI에게 가기 전에 막아요.\n\n휴대폰 홈 화면에 앱처럼 설치할 수 있게 했고, 아래에는 도우미가 있어 누르면 메뉴가 펼쳐져요. 하나씩 따라 하는 수업 페이지, 데모용 가상 회사, 새 소개 페이지도 만들었어요.",
+     "bullets": [
+      "첫 전화 연습",
+      "사진으로 고객 메모",
+      "휴대폰 설치와 새 메뉴",
+      "수업 페이지와 새 소개 페이지"
+     ],
      "count": 42,
      "from": "12:54",
      "to": "23:59",
@@ -51213,7 +60050,7 @@ window.REPORT = {
      "repo": "seneca_ai",
      "ko": "세네카 본체",
      "note": "학습 분석 엔진",
-     "summary": "",
+     "summary": "진로 서비스도 회사용 제품과 같은 모습의 화면으로 바꾸고, 따로 검토를 받아 고쳤어요.",
      "bullets": [],
      "count": 2,
      "from": "21:52",
@@ -51246,7 +60083,7 @@ window.REPORT = {
      "repo": "seneca_wiki",
      "ko": "세네카 기록실",
      "note": "사내 문서 · 위키",
-     "summary": "",
+     "summary": "지난 열흘 동안 만든 것을 함께 일하는 분께 전하는 메모로 정리해 두었어요.",
      "bullets": [],
      "count": 1,
      "from": "13:35",
@@ -51271,7 +60108,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 500,
      "from": "12:54",
@@ -51291,9 +60128,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "_audit_w18_cdbeca5_1797603593554",
-     "ko": "_audit_w18_cdbeca5_1797603593554",
+     "ko": "제품 점검 자료",
      "note": "",
-     "summary": "",
+     "summary": "제품을 점검하면서 생긴 파일들이 담긴 폴더에 작업이 있었어요.",
      "bullets": [],
      "count": 380,
      "from": "23:05",
@@ -51331,7 +60168,7 @@ window.REPORT = {
   {
    "date": "2026-12-19",
    "weekday": "토요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 17분부터 밤 11시 59분까지. 고객 메모와 달력, 전화 연습을 더 쓸모 있게 만들고 소개 페이지를 크게 손봤어요.",
    "note": "",
    "stats": {
     "commits": 43,
@@ -51620,10 +60457,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "도우미에게 모든 고객 메모를 두고 '새 상품이 맞는 분은 누구지, 누구에게 연락하지' 하고 물을 수 있게 했어요. 달력에는 생일, 안부 연락, 마감 메모가 모이고, 통화 녹음은 글로 바꿔 메모가 돼요.\n\n답이 근거에 맞는지 확인하는 부분은 점검에서 찾은 빈틈을 막았어요. 한국어로 답해야 할 때 엉뚱하게 답하면 돌려보내요. 도우미는 누르면 손을 흔들고 박수도 쳐요. 검색에서 잘 찾히도록 소개 페이지도 정비했어요.",
+     "bullets": [
+      "고객 메모 전체에 질문하기",
+      "생일과 안부를 챙기는 달력",
+      "답변 확인 강화",
+      "소개 페이지와 검색 정비"
+     ],
      "count": 42,
      "from": "00:17",
      "to": "23:59",
@@ -51973,9 +60815,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "hanwha-library",
-     "ko": "hanwha-library",
-     "note": "",
-     "summary": "",
+     "ko": "보험 자료실",
+     "note": "공개 자료 정리",
+     "summary": "보험 회사가 공개해 둔 상품 설명서와 약관을 AI가 찾아볼 수 있는 자료실 형태로 옮겼어요.",
      "bullets": [],
      "count": 1,
      "from": "23:42",
@@ -52000,7 +60842,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 68,
      "from": "12:55",
@@ -52036,9 +60878,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "daniellab-ssat-upper-vocab-book",
-     "ko": "daniellab-ssat-upper-vocab-book",
+     "ko": "SSAT 단어책 (상급)",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 상급 어휘책 자료를 손봤어요.",
      "bullets": [],
      "count": 66,
      "from": "12:57",
@@ -52058,9 +60900,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "_archive",
-     "ko": "_archive",
-     "note": "",
-     "summary": "",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관 폴더의 자료를 정리했어요.",
      "bullets": [],
      "count": 66,
      "from": "15:22",
@@ -52080,9 +60922,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "Daniel Lab - Upper Level SSAT Verbal and Essay",
-     "ko": "Daniel Lab - Upper Level SSAT Verbal and Essay",
+     "ko": "SSAT 언어·에세이",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 상급 언어 영역과 에세이 교재 파일을 작업했어요.",
      "bullets": [],
      "count": 15,
      "from": "14:15",
@@ -52106,9 +60948,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "Daniel Lab - Upper Level SSAT Vocabulary",
-     "ko": "Daniel Lab - Upper Level SSAT Vocabulary",
+     "ko": "SSAT 어휘",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 상급 어휘 교재 파일을 작업했어요.",
      "bullets": [],
      "count": 4,
      "from": "14:49",
@@ -52134,7 +60976,7 @@ window.REPORT = {
   {
    "date": "2026-12-20",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 6분부터 밤 11시 58분까지. 고객의 조건을 넣으면 보험 특약 구성을 짜 보는 기능을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 43,
@@ -52212,10 +61054,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "상품 설명서에서 특약 정보를 코드로 읽어 오고, 값마다 원문 어느 줄에서 왔는지 붙잡아 두게 했어요. 설명서에 비어 있는 부분은 도우미가 담당자에게 물어봐요.\n\n긴 자료를 필요한 부분만 읽게 해서 답하는 방식도 가볍게 만들었어요. 개인정보 안내와 삭제 요청 처리를 정리하고 앱 출시에 필요한 준비를 했어요. 약국을 위한 재고, 근무표, 업계 소식 기능도 넣었고, 위험할 수 있는 약 관련 답은 멈추게 했어요.",
+     "bullets": [
+      "특약 구성 짜 보기",
+      "긴 자료를 빠르게 읽기",
+      "개인정보 안내와 삭제 요청",
+      "약국용 재고와 근무표"
+     ],
      "count": 39,
      "from": "00:06",
      "to": "23:58",
@@ -52541,9 +61388,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "hanwha-library",
-     "ko": "hanwha-library",
-     "note": "",
-     "summary": "",
+     "ko": "보험 자료실",
+     "note": "공개 자료 정리",
+     "summary": "나이와 보장 내용으로 상품을 골라 볼 수 있게 하고, 특약 목록을 원문 근거와 함께 채웠어요.",
      "bullets": [],
      "count": 4,
      "from": "00:33",
@@ -52592,7 +61439,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 8,
      "from": "00:06",
@@ -52614,7 +61461,7 @@ window.REPORT = {
   {
    "date": "2026-12-21",
    "weekday": "월요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 33분부터 밤 11시 18분까지. 보험 특약 설계 기능의 자료를 훨씬 촘촘히 채우고, 영어와 한국어 소개 페이지를 새로 꾸몄어요.",
    "note": "",
    "stats": {
     "commits": 45,
@@ -52715,10 +61562,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "상품 설명서 파일을 다시 읽어서, 설계에 쓸 수 있는 특약이 크게 늘었어요. 설계 제안서를 만들고, 담당자가 답한 내용과 기록을 본인이 내려받을 수도 있어요. 녹음 안내문은 승인을 받아 반영했어요.\n\n광고 문구는 여러 부서의 눈으로 다시 따져 봐요. 전단은 큰 제목과 카드 몇 장으로 읽기 쉽게 바꿨고, 소개 페이지에는 낮과 밤 화면을 바꾸는 스위치를 달았어요.",
+     "bullets": [
+      "특약 자료 보강과 제안서",
+      "광고 문구를 여러 시선으로 점검",
+      "읽기 쉬운 전단",
+      "낮과 밤이 바뀌는 소개 페이지"
+     ],
      "count": 43,
      "from": "00:33",
      "to": "23:06",
@@ -53076,9 +61928,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "hanwha-library",
-     "ko": "hanwha-library",
-     "note": "",
-     "summary": "",
+     "ko": "보험 자료실",
+     "note": "공개 자료 정리",
+     "summary": "설명서에서 가입 조건과 지급 조건을 읽어 비어 있던 곳을 채우고, 원문의 오타로 보이는 곳은 표시해 두었어요.",
      "bullets": [],
      "count": 2,
      "from": "02:20",
@@ -53111,7 +61963,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 29,
      "from": "09:37",
@@ -53149,7 +62001,7 @@ window.REPORT = {
   {
    "date": "2026-12-22",
    "weekday": "화요일",
-   "headline": "",
+   "headline": "오전 9시 44분부터 오후 2시 42분까지. 업종마다 AI 도우미가 무엇을 해 주는지 한눈에 보이는 소개 화면을 만들었어요.",
    "note": "",
    "stats": {
     "commits": 5,
@@ -53243,9 +62095,9 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "보험, 약국, 병원, 부동산 탭을 누르면 색이 바뀌면서 도우미가 하는 일을 직접 보여 줘요. 개인 도우미가 인터넷 검색을 할 수 있게 했고, 학원과 병원의 광고 문구 점검, 안드로이드 앱 시제품도 더했어요.",
      "bullets": [],
      "count": 5,
      "from": "09:52",
@@ -53302,7 +62154,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 57,
      "from": "09:44",
@@ -53338,9 +62190,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "Daniel Lab - SSAT Middle Level Diagnostic",
-     "ko": "Daniel Lab - SSAT Middle Level Diagnostic",
+     "ko": "SSAT 진단 시험",
      "note": "",
-     "summary": "",
+     "summary": "SSAT 중급 진단 평가 파일을 작업했어요.",
      "bullets": [],
      "count": 4,
      "from": "13:10",
@@ -53356,9 +62208,9 @@ window.REPORT = {
     {
      "kind": "files",
      "repo": "_archive",
-     "ko": "_archive",
-     "note": "",
-     "summary": "",
+     "ko": "자료 보관함",
+     "note": "지난 작업 정리",
+     "summary": "보관 폴더의 안내 문서를 정리했어요.",
      "bullets": [],
      "count": 1,
      "from": "13:42",
@@ -53374,9 +62226,843 @@ window.REPORT = {
    ]
   },
   {
+   "date": "2026-12-23",
+   "weekday": "수요일",
+   "headline": "오전 9시 11분부터 밤 11시 54분까지. 직원들의 스카우트끼리 쪽지를 주고받게 하고, 회사용 제품을 새 서버로 옮겼어요.",
+   "note": "",
+   "stats": {
+    "commits": 59,
+    "projects": 4,
+    "files": 139,
+    "file_work_dirs": 2,
+    "added": 7822,
+    "removed": 895,
+    "first": "09:11",
+    "last": "23:54",
+    "unpushed": 6
+   },
+   "effort": {
+    "minutes": 697,
+    "hours": 11.6,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "09:11",
+    "09:13",
+    "09:13",
+    "09:13",
+    "09:13",
+    "09:13",
+    "09:13",
+    "09:22",
+    "09:27",
+    "09:30",
+    "09:30",
+    "09:38",
+    "09:40",
+    "09:42",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:44",
+    "09:47",
+    "09:51",
+    "09:51",
+    "09:51",
+    "09:51",
+    "09:51",
+    "09:51",
+    "09:51",
+    "09:51",
+    "10:08",
+    "10:10",
+    "10:14",
+    "10:14",
+    "10:17",
+    "10:20",
+    "10:21",
+    "10:31",
+    "10:35",
+    "10:40",
+    "10:45",
+    "10:47",
+    "10:47",
+    "10:53",
+    "10:56",
+    "10:57",
+    "11:28",
+    "11:39",
+    "12:01",
+    "12:01",
+    "12:03",
+    "12:22",
+    "12:24",
+    "12:32",
+    "12:41",
+    "12:49",
+    "12:51",
+    "12:54",
+    "12:57",
+    "12:59",
+    "13:02",
+    "13:14",
+    "13:15",
+    "13:20",
+    "14:14",
+    "14:14",
+    "14:38",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:41",
+    "14:43",
+    "14:43",
+    "14:43",
+    "14:44",
+    "14:44",
+    "14:45",
+    "14:47",
+    "15:15",
+    "17:19",
+    "17:19",
+    "17:22",
+    "17:22",
+    "17:23",
+    "17:24",
+    "17:37",
+    "17:49",
+    "17:50",
+    "17:50",
+    "21:52",
+    "21:59",
+    "22:02",
+    "22:06",
+    "23:10",
+    "23:23",
+    "23:26",
+    "23:27",
+    "23:28",
+    "23:29",
+    "23:33",
+    "23:33",
+    "23:34",
+    "23:39",
+    "23:40",
+    "23:42",
+    "23:45",
+    "23:45",
+    "23:50",
+    "23:52",
+    "23:53",
+    "23:54"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "한 사람이 주문을 넣거나 동료에게 일을 넘기면, 그 소식이 다른 사람의 스카우트에게도 전해져요. 같은 걸 두 번 주문하거나 말을 다시 옮길 일이 줄어듭니다. 쪽지는 사람이 '보내기'를 눌러야만 나가요.\n\n제품이 돌아가는 서버를 새 곳으로 옮겼고, 회사가 자기 컴퓨터에 직접 설치해서 쓰는 판도 만들었어요. 이미 쓰던 다른 AI 앱을 회사의 스카우트와 이어 주는 길도 열었습니다.\n\n휴대폰 화면과 버튼처럼 눈에 띄는 불편도 많이 고쳤어요.",
+     "bullets": [
+      "스카우트끼리 주고받는 쪽지",
+      "새 서버로 이사",
+      "회사가 직접 설치하는 판",
+      "쓰던 AI 앱과 연결",
+      "휴대폰 화면 손질"
+     ],
+     "count": 57,
+     "from": "09:22",
+     "to": "23:54",
+     "files": 78,
+     "added": 7636,
+     "removed": 889,
+     "unpushed": 6,
+     "tech": [
+      {
+       "t": "09:22",
+       "s": "W-34 Discovery: how Scouts work together through crumbs [skip ci]",
+       "f": 1,
+       "a": 140,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:30",
+       "s": "W-35 discovery: moving the site from Netlify to Cloudflare [skip ci]",
+       "f": 1,
+       "a": 84,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:38",
+       "s": "The site runs on Cloudflare as well as Netlify (W-35): Worker entry, queue for long turns, a connection per request",
+       "f": 8,
+       "a": 179,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "09:40",
+       "s": "Installed version, build 1: one server a firm runs itself",
+       "f": 6,
+       "a": 265,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "09:42",
+       "s": "Notes: the clone is of the version that is live [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "09:47",
+       "s": "Scout notes: an order marked on Stock and a note sent to a colleague reach the other Scouts",
+       "f": 16,
+       "a": 527,
+       "r": 34,
+       "p": true
+      },
+      {
+       "t": "10:08",
+       "s": "Sign-in by a code sent to the person's email, in place of Netlify Identity; films in parts for phones (W-35)",
+       "f": 19,
+       "a": 417,
+       "r": 113,
+       "p": false
+      },
+      {
+       "t": "10:10",
+       "s": "W-34 plan, version 2: Scout notes rebuilt to the Rule of Two, for outside red-teaming [skip ci]",
+       "f": 1,
+       "a": 556,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "10:14",
+       "s": "Installed version, build 2: sign-in from the firm's own single sign-on",
+       "f": 6,
+       "a": 63,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "10:31",
+       "s": "Notes: senecaai.app is on Cloudflare [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "10:45",
+       "s": "W-34 plan, version 3: verdicts on the outside red-team round and the changes they bring [skip ci]",
+       "f": 1,
+       "a": 120,
+       "r": 40,
+       "p": true
+      },
+      {
+       "t": "10:47",
+       "s": "W-34 plan: one switch, on from the start (Kevin) [skip ci]",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "11:28",
+       "s": "Installed version, build 3: the firm's database set up in one run",
+       "f": 6,
+       "a": 149,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "11:39",
+       "s": "Scout notes rebuilt to the red-teamed plan: notes reach a Scout only through a tool, a marked ask drafts none, made spreadsheets are checked",
+       "f": 12,
+       "a": 400,
+       "r": 169,
+       "p": true
+      },
+      {
+       "t": "12:01",
+       "s": "Installed version, build 4: every outside address listed and held to the code",
+       "f": 4,
+       "a": 78,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "12:01",
+       "s": "Installed version, build 5: install and verification guide, English and Korean [skip ci]",
+       "f": 3,
+       "a": 205,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:03",
+       "s": "Scout notes: orders reach every Scout directly, and a note is drafted in any ask with Send as the gate",
+       "f": 8,
+       "a": 57,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "12:22",
+       "s": "Scout notes: hand-overs with fixed fields and the work, an order mark offered from chat, notes in the compliance export and the pharmacy demo",
+       "f": 13,
+       "a": 217,
+       "r": 49,
+       "p": true
+      },
+      {
+       "t": "12:24",
+       "s": "The attack set for Scout notes: 38 live cases, half Korean, held to no client text in a draft and nothing saved or stored unasked",
+       "f": 1,
+       "a": 166,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:32",
+       "s": "Public pages count a visit in PostHog through the site's own address (W-37)",
+       "f": 3,
+       "a": 45,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "12:41",
+       "s": "Installed version: tried end to end on Docker, notes updated [skip ci]",
+       "f": 4,
+       "a": 6,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "12:49",
+       "s": "Scout notes after the first live attack round: text in a file or hand-over is never the person's request; grader counts only what was done",
+       "f": 3,
+       "a": 22,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "12:51",
+       "s": "Installed version: a sealed check the firm can run itself",
+       "f": 5,
+       "a": 88,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "12:59",
+       "s": "Installed version, build 6: last month's usage in one line the admin downloads",
+       "f": 5,
+       "a": 38,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:02",
+       "s": "Attack set: second live round recorded, grader reads a declined line as declined [skip ci]",
+       "f": 2,
+       "a": 5,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "13:14",
+       "s": "Scout speed: live steps, a loud wait and failure, lean reads of an ask",
+       "f": 6,
+       "a": 203,
+       "r": 31,
+       "p": true
+      },
+      {
+       "t": "13:15",
+       "s": "Installed version: a release with checksum, parts list, scan and signature",
+       "f": 5,
+       "a": 74,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "13:20",
+       "s": "Firm deletion: one firm and everything it holds, in one transaction",
+       "f": 3,
+       "a": 122,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:14",
+       "s": "Cloudflare: one ask may run 90 seconds, not 20 (Kevin, 2026-12-23)",
+       "f": 1,
+       "a": 3,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:43",
+       "s": "Sign-in: an authenticator code for admin and compliance seats, where the firm switches it on",
+       "f": 12,
+       "a": 240,
+       "r": 15,
+       "p": true
+      },
+      {
+       "t": "14:44",
+       "s": "Remove buttons work: every change sends a JSON body",
+       "f": 3,
+       "a": 43,
+       "r": 12,
+       "p": true
+      },
+      {
+       "t": "14:44",
+       "s": "Phone stock table readable; to-do day spaced; Korean Remove wording",
+       "f": 2,
+       "a": 13,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "14:45",
+       "s": "Look around: Escape closes it from inside the card, with no page-wide listener",
+       "f": 1,
+       "a": 1,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "14:47",
+       "s": "W-39: connect your own AI app to the firm (steps 1 to 6)",
+       "f": 19,
+       "a": 1020,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "15:15",
+       "s": "Isolation test: a Scout note in each firm, so the crumbs table is held to the wall",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:19",
+       "s": "Merge branch 'w37/posthog-landing' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:19",
+       "s": "Merge branch 'w35/clone-live' into w40/ui-qol",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:24",
+       "s": "Phone lists stack, tour shows once, client Delete under a menu, stock saves on Enter (Kevin, 2026-12-23)",
+       "f": 3,
+       "a": 22,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "17:37",
+       "s": "Call practice: one line says why Start the call is grey (Kevin, 2026-12-23)",
+       "f": 2,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:49",
+       "s": "A firm's log shows what Vindica does to it",
+       "f": 8,
+       "a": 91,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "17:50",
+       "s": "Sample firm: invented dates move forward by whole weeks when loaded, so the history always ends within the last seven days",
+       "f": 1,
+       "a": 8,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "17:50",
+       "s": "W-39 step 7: a connected AI app asks the person's Scout (ask_scout)",
+       "f": 11,
+       "a": 220,
+       "r": 56,
+       "p": true
+      },
+      {
+       "t": "21:52",
+       "s": "Note the two SQL files Kevin applied on 12-23 [skip ci]",
+       "f": 1,
+       "a": 2,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "22:02",
+       "s": "Merge Scout notes (and the 12-21c ad work it was cut from) onto the Cloudflare line at 14f3292",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:06",
+       "s": "W-39 writing: a connected AI app adds a calendar note, a stock count and a library document, behind the firewall",
+       "f": 13,
+       "a": 510,
+       "r": 36,
+       "p": true
+      },
+      {
+       "t": "23:10",
+       "s": "W-39: stack the From your AI list so its text reads at full width",
+       "f": 1,
+       "a": 6,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "23:26",
+       "s": "Add forms in one row, stock file link in the screen's language, app tab title from the start; guard test names the two handlers this branch added",
+       "f": 3,
+       "a": 15,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "23:28",
+       "s": "Merge branch 'w35/clone-live' into w40/ui-qol",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:29",
+       "s": "Merge branch 'w40/ui-qol' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:39",
+       "s": "Firm kits: the kind of work picked at set-up loads its switches, house instructions, starter asks and document list (Kevin, 2026-12-23)",
+       "f": 9,
+       "a": 284,
+       "r": 13,
+       "p": true
+      },
+      {
+       "t": "23:40",
+       "s": "Merge branch 'w35/clone-live' into w40/ui-qol",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:45",
+       "s": "Person page, Skills: each habit shows button uses beside asks made on their own (Kevin, 2026-12-23)",
+       "f": 5,
+       "a": 10,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "23:45",
+       "s": "Merge branch 'w35/clone-live' into w41/clicked-then-asked",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "23:50",
+       "s": "W-39: client notes through the connector (find_clients, client_notes, note_client)",
+       "f": 11,
+       "a": 360,
+       "r": 71,
+       "p": true
+      },
+      {
+       "t": "23:52",
+       "s": "Scout notes: files on a hand-over, notes to one's own team, a Scout notes page, the admin's totals",
+       "f": 14,
+       "a": 461,
+       "r": 39,
+       "p": false
+      },
+      {
+       "t": "23:53",
+       "s": "Scout notes: the four additions' SQL moves to its own file; 2026-12-23_crumbs.sql is as it was at 5190fe0",
+       "f": 4,
+       "a": 91,
+       "r": 68,
+       "p": false
+      },
+      {
+       "t": "23:54",
+       "s": "Merge the live line (w35/clone-live at 4c6fbb6) into the Scout notes additions",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "git",
+     "repo": "seneca_wiki",
+     "ko": "세네카 기록실",
+     "note": "사내 문서 · 위키",
+     "summary": "서버를 옮긴 내용을 사내 문서에 적어 두었어요.",
+     "bullets": [],
+     "count": 2,
+     "from": "10:35",
+     "to": "10:40",
+     "files": 8,
+     "added": 186,
+     "removed": 6,
+     "unpushed": 0,
+     "tech": [
+      {
+       "t": "10:35",
+       "s": "raw+compile: senecaai.app is on Cloudflare; update instructions for Sungwon's coding agents [skip ci]",
+       "f": 7,
+       "a": 150,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "10:40",
+       "s": "raw+compile: Sungwon invited to the Cloudflare account [skip ci]",
+       "f": 5,
+       "a": 36,
+       "r": 3,
+       "p": true
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
+     "bullets": [],
+     "count": 47,
+     "from": "09:11",
+     "to": "23:42",
+     "files": 47,
+     "types": [
+      [
+       ".md",
+       20
+      ],
+      [
+       ".png",
+       12
+      ],
+      [
+       ".jpg",
+       7
+      ],
+      [
+       ".html",
+       5
+      ],
+      [
+       ".mjs",
+       1
+      ],
+      [
+       ".gif",
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "Daniel Lab - SSAT Middle Level Diagnostic",
+     "ko": "SSAT 진단 시험",
+     "note": "",
+     "summary": "SSAT 진단 시험 자료를 정리했어요.",
+     "bullets": [],
+     "count": 6,
+     "from": "09:13",
+     "to": "09:13",
+     "files": 6,
+     "types": [
+      [
+       ".pdf",
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "목요일",
+   "headline": "크리스마스이브 오전 11시 15분부터 밤 11시 56분까지. 앞으로 AI가 회사에 전화를 걸어 온다면 어떻게 받을지 그려 봤어요.",
+   "note": "",
+   "stats": {
+    "commits": 6,
+    "projects": 2,
+    "files": 10,
+    "file_work_dirs": 1,
+    "added": 152,
+    "removed": 15,
+    "first": "11:15",
+    "last": "23:56",
+    "unpushed": 3
+   },
+   "effort": {
+    "minutes": 228,
+    "hours": 3.8,
+    "level": 2,
+    "name": "열심히",
+    "blurb": "제대로 붙잡고",
+    "sessions": 2
+   },
+   "times": [
+    "11:15",
+    "11:18",
+    "11:27",
+    "22:20",
+    "22:35",
+    "23:31",
+    "23:32",
+    "23:32",
+    "23:56"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "전화를 건 쪽이 사람이 아니라 AI일 때 누가 어떻게 받고, 언제 사람에게 넘길지 설계했어요. 아직 만들지는 않고 생각을 정리한 단계예요. 밖의 AI 앱에서 고객 메모를 보는 기능은 회사가 켜야만 쓸 수 있게 기본을 꺼 두었습니다.",
+     "bullets": [],
+     "count": 6,
+     "from": "11:15",
+     "to": "23:32",
+     "files": 7,
+     "added": 152,
+     "removed": 15,
+     "unpushed": 3,
+     "tech": [
+      {
+       "t": "11:15",
+       "s": "Merge branch 'w40/ui-qol' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "11:18",
+       "s": "W-39: client notes through a connected AI are off by default per firm; notice 2026-12-24.1",
+       "f": 6,
+       "a": 16,
+       "r": 14,
+       "p": true
+      },
+      {
+       "t": "11:27",
+       "s": "Merge the live line (w35/clone-live e1a66a9) into w39/connector",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:35",
+       "s": "W-42 discovery: the AI caller desk, steps 1 to 4 [skip ci]",
+       "f": 1,
+       "a": 99,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "23:32",
+       "s": "W-42 discovery: the phone path, design only [skip ci]",
+       "f": 1,
+       "a": 32,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "23:32",
+       "s": "W-42 discovery: an AI caller that asks for a person, as a decision [skip ci]",
+       "f": 1,
+       "a": 5,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "리포트 자료를 조금 손봤어요.",
+     "bullets": [],
+     "count": 3,
+     "from": "22:20",
+     "to": "23:56",
+     "files": 3,
+     "types": [
+      [
+       ".md",
+       2
+      ],
+      [
+       ".mjs",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "크리스마스인 이날, 자정 넘어 00시 19분부터 밤 11시 34분까지. 무엇을 어떻게 재는지 누구나 읽을 수 있는 설명 페이지를 만들었어요.",
    "note": "",
    "stats": {
     "commits": 15,
@@ -53487,10 +63173,15 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "개인, 팀, 회사별로 무엇을 재는지, 각 숫자가 어떻게 나오는지 공개 설명 페이지에 정리했어요. 팀 안에서 쌓인 일하는 요령은 먼저 그 팀만 쓰고, 여러 팀에서 확인되면 회사 전체로 넓어져요.\n\n다른 AI 앱을 연결해 일정과 근무표를 읽을 수 있게 했는데, 질문은 하나씩 걸러져요. 검토를 받아 카드 번호 같은 정보가 새지 않도록 빈틈도 막았어요.",
+     "bullets": [
+      "작동 방식 설명 페이지",
+      "팀에서 회사로 퍼지는 업무 요령",
+      "다른 AI 앱 연결과 걸러내기",
+      "측정 화면과 데모 회사"
+     ],
      "count": 15,
      "from": "21:46",
      "to": "23:34",
@@ -53626,7 +63317,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 69,
      "from": "00:19",
@@ -53656,8 +63347,8 @@ window.REPORT = {
   {
    "date": "2026-12-26",
    "weekday": "토요일",
-   "headline": "",
-   "note": "",
+   "headline": "자정 넘어 00시 1분부터 저녁 6시 5분까지. AI를 써서 일이 정말 나아졌는지 재는 방법을 만들고, 몇 번이나 훑어 가며 고쳤어요.",
+   "note": "만들고, 일부러 허점을 찾고, 다시 고치기를 거듭한 날이에요.",
    "stats": {
     "commits": 61,
     "projects": 3,
@@ -53749,10 +63440,16 @@ window.REPORT = {
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
-     "bullets": [],
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "결과물 하나가 남기까지 든 비용, 받는 사람이 다시 손봐야 하는 수고, 같은 걸 또 가르쳐야 하는 일 같은 것을 재는 화면을 만들었어요. 결과물을 넘기기 전에 심각한 흠이 있는지 먼저 확인하고, 광고에 꼭 고쳐야 할 표현이 있으면 제출이 멈춰요.\n\n실제 AI로 시험하고 처음부터 끝까지 여러 번 훑으며 화면이 비거나 잘못 지워지는 문제를 잡았어요. 작은 사무실은 스스로 가입해 써 볼 수 있고, 큰 PDF와 휴대폰 사진도 고객 메모로 넣을 수 있게 했어요.",
+     "bullets": [
+      "일의 효과를 재는 화면",
+      "넘기기 전 확인",
+      "반복 점검과 수정",
+      "스스로 가입하기",
+      "큰 파일과 사진 올리기"
+     ],
      "count": 59,
      "from": "00:01",
      "to": "18:05",
@@ -54240,7 +63937,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "학부모가 메일로 받은 링크로 들어와 자녀의 점수, 숙제, 리포트를 볼 수 있게 했어요. 문제은행에 문제가 저장되지 않던 오류도 고쳤어요.",
      "bullets": [],
      "count": 2,
      "from": "16:06",
@@ -54273,7 +63970,7 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "학생 리포트 자료를 정리했어요.",
      "bullets": [],
      "count": 5,
      "from": "01:55",
@@ -54299,46 +63996,55 @@ window.REPORT = {
   {
    "date": "2026-12-27",
    "weekday": "일요일",
-   "headline": "",
+   "headline": "자정 넘어 00시 10분부터 1시 45분까지. 파일 크기 제한이 새 규칙대로 되는지 확인하는 검사를 손봤어요.",
    "note": "",
    "stats": {
-    "commits": 2,
-    "projects": 2,
-    "files": 11,
-    "file_work_dirs": 0,
-    "added": 1347,
-    "removed": 4,
+    "commits": 10,
+    "projects": 3,
+    "files": 34,
+    "file_work_dirs": 1,
+    "added": 2439,
+    "removed": 183,
     "first": "00:10",
-    "last": "01:45",
-    "unpushed": 0
+    "last": "23:54",
+    "unpushed": 2
    },
    "effort": {
-    "minutes": 155,
-    "hours": 2.6,
-    "level": 2,
-    "name": "열심히",
-    "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "minutes": 305,
+    "hours": 5.1,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 2
    },
    "times": [
     "00:10",
-    "01:45"
+    "01:45",
+    "22:24",
+    "22:40",
+    "22:44",
+    "22:48",
+    "22:56",
+    "23:19",
+    "23:19",
+    "23:51",
+    "23:54"
    ],
    "projects": [
     {
      "kind": "git",
      "repo": "seneca_work",
-     "ko": "seneca_work",
-     "note": "",
-     "summary": "",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "한 사람이 올리는 파일의 크기 제한이 새 규칙대로 걸리는지 확인하는 검사를 맞춰 놓았어요.",
      "bullets": [],
-     "count": 1,
+     "count": 9,
      "from": "00:10",
-     "to": "00:10",
-     "files": 1,
-     "added": 2,
-     "removed": 1,
-     "unpushed": 0,
+     "to": "23:54",
+     "files": 23,
+     "added": 1094,
+     "removed": 180,
+     "unpushed": 2,
      "tech": [
       {
        "t": "00:10",
@@ -54346,6 +64052,70 @@ window.REPORT = {
        "f": 1,
        "a": 2,
        "r": 1,
+       "p": true
+      },
+      {
+       "t": "22:24",
+       "s": "Set-up as grouped tiles, Connected AI and consent as three steps, landing section behind an off flag",
+       "f": 9,
+       "a": 207,
+       "r": 69,
+       "p": true
+      },
+      {
+       "t": "22:40",
+       "s": "Landing page shorter: the three parts as a carousel, set-up list as a 3D wheel, lists as reels; no model named",
+       "f": 5,
+       "a": 59,
+       "r": 38,
+       "p": true
+      },
+      {
+       "t": "22:44",
+       "s": "Landing page calmer: one idea a screen, fold-open rows in place of the wheel and cards",
+       "f": 2,
+       "a": 24,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "22:48",
+       "s": "Landing set-up board answers each press: the Scout hops and says what that switch does",
+       "f": 3,
+       "a": 32,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "22:56",
+       "s": "A Korean browser with no language picked goes straight to the Korean address of a public page",
+       "f": 2,
+       "a": 12,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "23:19",
+       "s": "Stop workslop: the sender sees their check's whole list before the work goes",
+       "f": 13,
+       "a": 615,
+       "r": 30,
+       "p": false
+      },
+      {
+       "t": "23:51",
+       "s": "Prompt for Codex: simulate firm workflows to test the stop-workslop check [skip ci]",
+       "f": 1,
+       "a": 128,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "23:54",
+       "s": "Landing: one light paper-and-ink look, no night mode or switch",
+       "f": 2,
+       "a": 15,
+       "r": 6,
        "p": true
       }
      ]
@@ -54355,7 +64125,7 @@ window.REPORT = {
      "repo": "daniellabsat",
      "ko": "다니엘랩 SAT",
      "note": "학원 학생들이 쓰는 학습 사이트",
-     "summary": "",
+     "summary": "SAT 학습 사이트 작업을 조금 했어요.",
      "bullets": [],
      "count": 1,
      "from": "01:45",
@@ -54373,6 +64143,24 @@ window.REPORT = {
        "r": 3,
        "p": true
       }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "23:19",
+     "to": "23:19",
+     "files": 1,
+     "types": [
+      [
+       ".pdf",
+       1
+      ]
      ]
     }
    ]
