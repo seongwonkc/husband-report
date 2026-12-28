@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-28 17:20",
+ "generated": "2026-12-28 21:14",
  "days": [
   {
    "date": "2026-08-07",
@@ -64007,7 +64007,7 @@ window.REPORT = {
     "removed": 183,
     "first": "00:10",
     "last": "23:54",
-    "unpushed": 2
+    "unpushed": 0
    },
    "effort": {
     "minutes": 305,
@@ -64044,7 +64044,7 @@ window.REPORT = {
      "files": 23,
      "added": 1094,
      "removed": 180,
-     "unpushed": 2,
+     "unpushed": 0,
      "tech": [
       {
        "t": "00:10",
@@ -64100,7 +64100,7 @@ window.REPORT = {
        "f": 13,
        "a": 615,
        "r": 30,
-       "p": false
+       "p": true
       },
       {
        "t": "23:51",
@@ -64108,7 +64108,7 @@ window.REPORT = {
        "f": 1,
        "a": 128,
        "r": 0,
-       "p": false
+       "p": true
       },
       {
        "t": "23:54",
@@ -64160,6 +64160,935 @@ window.REPORT = {
       [
        ".pdf",
        1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "월요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 82,
+    "projects": 2,
+    "files": 211,
+    "file_work_dirs": 1,
+    "added": 9834,
+    "removed": 1774,
+    "first": "00:24",
+    "last": "21:12",
+    "unpushed": 31
+   },
+   "effort": {
+    "minutes": 791,
+    "hours": 13.2,
+    "level": 4,
+    "name": "폭주",
+    "blurb": "이건 좀 너무했어요",
+    "sessions": 3
+   },
+   "times": [
+    "00:24",
+    "00:25",
+    "00:27",
+    "00:53",
+    "00:54",
+    "01:24",
+    "01:26",
+    "01:33",
+    "01:33",
+    "01:38",
+    "01:38",
+    "01:42",
+    "01:46",
+    "01:57",
+    "02:00",
+    "02:05",
+    "02:09",
+    "02:24",
+    "02:27",
+    "02:31",
+    "02:37",
+    "09:42",
+    "11:25",
+    "11:31",
+    "11:49",
+    "12:01",
+    "12:01",
+    "12:13",
+    "12:21",
+    "12:44",
+    "12:45",
+    "12:53",
+    "12:53",
+    "12:54",
+    "13:21",
+    "13:21",
+    "13:24",
+    "13:24",
+    "13:24",
+    "13:24",
+    "13:25",
+    "13:34",
+    "13:37",
+    "13:37",
+    "13:41",
+    "13:44",
+    "13:45",
+    "13:46",
+    "13:46",
+    "13:51",
+    "13:51",
+    "13:52",
+    "13:54",
+    "13:56",
+    "14:06",
+    "14:16",
+    "14:17",
+    "14:17",
+    "14:20",
+    "14:20",
+    "14:20",
+    "14:29",
+    "14:32",
+    "14:34",
+    "14:37",
+    "14:38",
+    "14:38",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:40",
+    "14:49",
+    "14:49",
+    "14:49",
+    "14:50",
+    "14:50",
+    "14:59",
+    "15:02",
+    "15:03",
+    "15:06",
+    "15:07",
+    "15:07",
+    "15:15",
+    "15:16",
+    "15:25",
+    "15:30",
+    "15:59",
+    "15:59",
+    "16:00",
+    "16:06",
+    "16:06",
+    "16:06",
+    "16:06",
+    "16:08",
+    "16:11",
+    "16:14",
+    "16:20",
+    "16:21",
+    "16:23",
+    "16:29",
+    "16:30",
+    "16:35",
+    "16:37",
+    "16:37",
+    "16:38",
+    "17:04",
+    "17:10",
+    "17:12",
+    "17:20",
+    "17:20",
+    "17:41",
+    "21:12"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "",
+     "bullets": [],
+     "count": 82,
+     "from": "00:24",
+     "to": "21:12",
+     "files": 104,
+     "added": 9834,
+     "removed": 1774,
+     "unpushed": 31,
+     "tech": [
+      {
+       "t": "00:24",
+       "s": "Landing headline leads with the problem: English on experienced staff not using AI, Korean on AI use the firm cannot see",
+       "f": 2,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "00:25",
+       "s": "Plan the W-61 firm simulation and scoring before implementation [skip ci]",
+       "f": 1,
+       "a": 129,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "00:27",
+       "s": "Landing headline: one sentence to a line, balanced wrapping on headings",
+       "f": 3,
+       "a": 9,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "00:53",
+       "s": "Exercise sender checks across resumable sample firms and score the review path offline",
+       "f": 11,
+       "a": 2110,
+       "r": 13,
+       "p": false
+      },
+      {
+       "t": "00:54",
+       "s": "Landing: AI as a Service is the headline and page title",
+       "f": 3,
+       "a": 7,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "01:24",
+       "s": "Landing: the hero demo card keeps its pieces off the edge",
+       "f": 1,
+       "a": 3,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "01:26",
+       "s": "Count each model request before reserving calibration spend and settle by actual tier",
+       "f": 5,
+       "a": 132,
+       "r": 22,
+       "p": false
+      },
+      {
+       "t": "01:33",
+       "s": "Landing introduces AI as a Service against SaaS: headline, intro and a side-by-side table",
+       "f": 3,
+       "a": 40,
+       "r": 11,
+       "p": true
+      },
+      {
+       "t": "01:33",
+       "s": "Retry truncated simulation replies within the same calibration budget",
+       "f": 3,
+       "a": 29,
+       "r": 15,
+       "p": false
+      },
+      {
+       "t": "01:38",
+       "s": "Retain the full reservation when recovering an interrupted reviewer call",
+       "f": 3,
+       "a": 33,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "01:38",
+       "s": "Landing: shorter copy; AI as a Service means we make the model work for the firm",
+       "f": 2,
+       "a": 21,
+       "r": 20,
+       "p": true
+      },
+      {
+       "t": "01:42",
+       "s": "Landing headline takes turns with the Scouts: record and numbers, senior know-how, trains while it works",
+       "f": 3,
+       "a": 22,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "01:46",
+       "s": "Recover saved document tools and tied correction order during calibration replay",
+       "f": 4,
+       "a": 91,
+       "r": 10,
+       "p": false
+      },
+      {
+       "t": "01:57",
+       "s": "Landing hero: words left, product right; rotating claims are reasons to buy",
+       "f": 3,
+       "a": 25,
+       "r": 10,
+       "p": true
+      },
+      {
+       "t": "02:00",
+       "s": "Landing hero: large English wordmark, three claims each with its own Scout task",
+       "f": 3,
+       "a": 26,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "02:05",
+       "s": "Landing hero: slower turns, back/next/pause, poses cross-fade, louder asks, buttons under the Scout",
+       "f": 3,
+       "a": 34,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "02:09",
+       "s": "Landing hero: all six Scouts, two tasks per claim; serif wordmark, weighted claim lines, claim rail",
+       "f": 3,
+       "a": 24,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "02:24",
+       "s": "Follow actual Scout ad results at final review",
+       "f": 3,
+       "a": 28,
+       "r": 6,
+       "p": false
+      },
+      {
+       "t": "02:27",
+       "s": "Landing: Scout bar under the chat, ink comparison column, punchier heading, set-up board shows the office's steps",
+       "f": 3,
+       "a": 80,
+       "r": 49,
+       "p": true
+      },
+      {
+       "t": "02:31",
+       "s": "Set-up board: steps as icon stations and a meter, not sentences",
+       "f": 3,
+       "a": 39,
+       "r": 26,
+       "p": true
+      },
+      {
+       "t": "02:37",
+       "s": "Review fixes: no Korean redirect at the signed-in home, smooth scroll honours reduced motion, one Korean word",
+       "f": 4,
+       "a": 6,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "11:25",
+       "s": "How it works shows one part at a time; the Guide is a click-through of drawn screens",
+       "f": 4,
+       "a": 272,
+       "r": 77,
+       "p": true
+      },
+      {
+       "t": "11:31",
+       "s": "Guide and How it works: review fixes",
+       "f": 2,
+       "a": 34,
+       "r": 25,
+       "p": true
+      },
+      {
+       "t": "11:49",
+       "s": "Distinguish corrections from claims and group disputed work for review",
+       "f": 10,
+       "a": 333,
+       "r": 63,
+       "p": false
+      },
+      {
+       "t": "12:13",
+       "s": "Merge w30/ad-red-team: the ad red team for 학원 and clinics, on the live line",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:21",
+       "s": "Merge w59/setup-connect: AI as a Service landing, Set-up in groups, Guide and How it works redone",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:44",
+       "s": "Ad trade SQL: wrap in BEGIN and COMMIT, as apply-sql.mjs requires",
+       "f": 1,
+       "a": 2,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "12:45",
+       "s": "Check before review: a point that says to keep the words is not listed",
+       "f": 2,
+       "a": 14,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "12:54",
+       "s": "Share calibration budget with paired compact grading of saved drafts",
+       "f": 5,
+       "a": 338,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "13:34",
+       "s": "Document second calibration and paired grading costs [skip ci]",
+       "f": 1,
+       "a": 74,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "13:41",
+       "s": "Check before review: the person's own file is given to it, and its language is set in code",
+       "f": 3,
+       "a": 36,
+       "r": 4,
+       "p": false
+      },
+      {
+       "t": "13:44",
+       "s": "Person page, Work: reviewed pieces sent with no recorded check, and how many came back (Kevin, 2026-12-28)",
+       "f": 4,
+       "a": 22,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "13:45",
+       "s": "Scout notes click-through: waiting notes sit above the cards, the notes page shows Seen and its day; the scripted local run can draft a note",
+       "f": 2,
+       "a": 18,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "13:46",
+       "s": "Merge the live line (w35/clone-live at 5009d09) into the Scout notes additions",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:51",
+       "s": "Site cleanups: shorter guide and landing words, one map line per box, dead screenshots and styles removed",
+       "f": 53,
+       "a": 88,
+       "r": 631,
+       "p": true
+      },
+      {
+       "t": "13:52",
+       "s": "Review: a return says what was wrong in one tap; only a wrong fact or a gap counts as came back (Kevin, 2026-12-28)",
+       "f": 7,
+       "a": 69,
+       "r": 7,
+       "p": true
+      },
+      {
+       "t": "13:54",
+       "s": "Scout notes click-through: a count on My work for a manager's unseen notes, the reply under the note on a phone, a hand-over's fields under its line, the notes page's state never cut",
+       "f": 2,
+       "a": 15,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "13:56",
+       "s": "Site: review fixes (language pick without storage, wording, leftover styles)",
+       "f": 6,
+       "a": 30,
+       "r": 26,
+       "p": true
+      },
+      {
+       "t": "14:06",
+       "s": "Use blind claim decisions for planted errors and retire compact grading",
+       "f": 12,
+       "a": 291,
+       "r": 368,
+       "p": false
+      },
+      {
+       "t": "14:16",
+       "s": "The rail test expects the Scout notes page, on where the switch is",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": true
+      },
+      {
+       "t": "14:17",
+       "s": "Check before review: a bare list answer is the check's list",
+       "f": 2,
+       "a": 18,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "14:17",
+       "s": "Dashboard, AI efficiency: first time right by week, with how much was reviewed beside it (Kevin, 2026-12-28)",
+       "f": 4,
+       "a": 73,
+       "r": 4,
+       "p": true
+      },
+      {
+       "t": "14:20",
+       "s": "Compare three calibration journals and trace missing answers to actual hand-offs",
+       "f": 3,
+       "a": 60,
+       "r": 10,
+       "p": false
+      },
+      {
+       "t": "14:29",
+       "s": "Check before review: a sixth kind of point, work that is not what was asked for",
+       "f": 8,
+       "a": 68,
+       "r": 19,
+       "p": false
+      },
+      {
+       "t": "14:32",
+       "s": "W-42: the AI caller desk (text desk, MCP door, requests, phone plumbing)",
+       "f": 19,
+       "a": 1663,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "14:34",
+       "s": "Review: an error found after work was accepted is said once and counted beside first time right (Kevin, 2026-12-28)",
+       "f": 6,
+       "a": 95,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "14:37",
+       "s": "W-42: fixes from checking the AI desk in the browser",
+       "f": 5,
+       "a": 13,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "14:38",
+       "s": "Merge branch 'w35/clone-live' into w41/clicked-then-asked",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:38",
+       "s": "W-39: the local run answers the connector's question check, so an ask from an AI app shows",
+       "f": 1,
+       "a": 3,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "14:49",
+       "s": "W-62 build 1: messages to customers, plumbing on a fake provider",
+       "f": 17,
+       "a": 1452,
+       "r": 17,
+       "p": false
+      },
+      {
+       "t": "14:49",
+       "s": "W-39: the connect page names only what the firm has switched on",
+       "f": 4,
+       "a": 17,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "14:50",
+       "s": "Firm exam: score is the share of tries passed, and the judge is checked on the corrected reply",
+       "f": 9,
+       "a": 122,
+       "r": 33,
+       "p": true
+      },
+      {
+       "t": "14:59",
+       "s": "W-39: the connect and consent screens in the house look, stacked rows on a phone",
+       "f": 2,
+       "a": 65,
+       "r": 21,
+       "p": true
+      },
+      {
+       "t": "15:02",
+       "s": "W-39: the connector tables stack wherever the app hides table heads, so the buttons are not clipped",
+       "f": 1,
+       "a": 3,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "15:03",
+       "s": "Revise through chat when the Scout produced no ad card and preserve calibration replay",
+       "f": 3,
+       "a": 30,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "15:06",
+       "s": "Review: work a firm always reviews, Copy recorded, and follow-ups read for a challenge (Kevin, 2026-12-28)",
+       "f": 10,
+       "a": 260,
+       "r": 24,
+       "p": true
+      },
+      {
+       "t": "15:07",
+       "s": "W-62: record Kevin's answers to the blast decisions [skip ci]",
+       "f": 1,
+       "a": 1,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "15:15",
+       "s": "Rebuild tied practice order on read-only replay of the third calibration",
+       "f": 1,
+       "a": 8,
+       "r": 3,
+       "p": false
+      },
+      {
+       "t": "15:30",
+       "s": "Model routing: a task's route to OpenAI-format, Gemini or another Claude model, per firm, off by default (Kevin, 2026-12-28)",
+       "f": 12,
+       "a": 557,
+       "r": 18,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "Merge branch 'w36/scout-notes-live' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "15:59",
+       "s": "Merge branch 'w49/edit-direction' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:00",
+       "s": "Merge branch 'w39/connector' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:06",
+       "s": "Merge w35/clone-live into w60/stop-workslop",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:08",
+       "s": "Compare three calibrations and audit missing deliverables [skip ci]",
+       "f": 1,
+       "a": 80,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "16:11",
+       "s": "Notice: the check before review reads the work, the request, attached text files and firm documents",
+       "f": 1,
+       "a": 3,
+       "r": 3,
+       "p": true
+      },
+      {
+       "t": "16:14",
+       "s": "Merge w35/clone-live into w42/caller-desk",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:20",
+       "s": "Check before review: a practice line's example is never a correction",
+       "f": 3,
+       "a": 19,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "16:21",
+       "s": "Site: Gmarket Sans for titles and headers",
+       "f": 4,
+       "a": 8,
+       "r": 2,
+       "p": true
+      },
+      {
+       "t": "16:23",
+       "s": "Restore displaced drafts and separate request, source-note and serious hold counts",
+       "f": 12,
+       "a": 216,
+       "r": 22,
+       "p": false
+      },
+      {
+       "t": "16:29",
+       "s": "App: Gmarket Sans for titles and headers too",
+       "f": 2,
+       "a": 10,
+       "r": 8,
+       "p": true
+      },
+      {
+       "t": "16:30",
+       "s": "W-63: Tell them on KakaoTalk, a share button behind a firm switch",
+       "f": 18,
+       "a": 266,
+       "r": 23,
+       "p": false
+      },
+      {
+       "t": "16:35",
+       "s": "W-42: fixes after the merge, and what a live desk would run into",
+       "f": 10,
+       "a": 36,
+       "r": 16,
+       "p": true
+      },
+      {
+       "t": "16:37",
+       "s": "Merge branch 'w60/stop-workslop' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "16:37",
+       "s": "W-63: the review share button on the person's own work page",
+       "f": 2,
+       "a": 7,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "16:38",
+       "s": "Record practice example fix in third calibration report [skip ci]",
+       "f": 1,
+       "a": 4,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "17:04",
+       "s": "Compare four calibration journals and audit request points separately",
+       "f": 2,
+       "a": 65,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "17:10",
+       "s": "Model routing: Gemini is asked for the least thinking on calls the product makes with none",
+       "f": 2,
+       "a": 6,
+       "r": 3,
+       "p": false
+      },
+      {
+       "t": "17:12",
+       "s": "Retry transient token counts once and report sanitized preflight failures",
+       "f": 3,
+       "a": 42,
+       "r": 6,
+       "p": false
+      },
+      {
+       "t": "17:20",
+       "s": "Test: the firm-separation test holds an AI desk contact in each firm",
+       "f": 1,
+       "a": 4,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:20",
+       "s": "Merge branch 'w59/setup-connect' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "17:41",
+       "s": "Sealed pre-check: the check thinks first, with room for it (Kevin, 2026-12-28: \"Turn it on\")",
+       "f": 5,
+       "a": 16,
+       "r": 15,
+       "p": false
+      },
+      {
+       "t": "21:12",
+       "s": "Landing: junior-does-senior-work claim, no head-count on the self-serve link, plainer table rows",
+       "f": 3,
+       "a": 16,
+       "r": 22,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 107,
+     "from": "09:42",
+     "to": "16:06",
+     "files": 107,
+     "types": [
+      [
+       ".html",
+       74
+      ],
+      [
+       ".md",
+       9
+      ],
+      [
+       ".json",
+       7
+      ],
+      [
+       ".css",
+       5
+      ],
+      [
+       ".mjs",
+       3
+      ],
+      [
+       ".otf",
+       2
       ]
      ]
     }
