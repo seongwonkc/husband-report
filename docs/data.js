@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-28 21:14",
+ "generated": "2026-12-29 21:10",
  "days": [
   {
    "date": "2026-08-07",
@@ -64171,19 +64171,19 @@ window.REPORT = {
    "headline": "",
    "note": "",
    "stats": {
-    "commits": 82,
+    "commits": 94,
     "projects": 2,
-    "files": 211,
+    "files": 221,
     "file_work_dirs": 1,
-    "added": 9834,
-    "removed": 1774,
+    "added": 10874,
+    "removed": 2131,
     "first": "00:24",
-    "last": "21:12",
-    "unpushed": 31
+    "last": "23:02",
+    "unpushed": 33
    },
    "effort": {
-    "minutes": 791,
-    "hours": 13.2,
+    "minutes": 900,
+    "hours": 15.0,
     "level": 4,
     "name": "폭주",
     "blurb": "이건 좀 너무했어요",
@@ -64378,7 +64378,19 @@ window.REPORT = {
     "17:20",
     "17:20",
     "17:41",
-    "21:12"
+    "21:12",
+    "21:15",
+    "21:17",
+    "21:30",
+    "21:50",
+    "21:54",
+    "21:58",
+    "21:59",
+    "22:07",
+    "22:09",
+    "22:47",
+    "22:51",
+    "23:02"
    ],
    "projects": [
     {
@@ -64388,13 +64400,13 @@ window.REPORT = {
      "note": "회사에서 쓰는 AI 비서",
      "summary": "",
      "bullets": [],
-     "count": 82,
+     "count": 94,
      "from": "00:24",
-     "to": "21:12",
-     "files": 104,
-     "added": 9834,
-     "removed": 1774,
-     "unpushed": 31,
+     "to": "23:02",
+     "files": 114,
+     "added": 10874,
+     "removed": 2131,
+     "unpushed": 33,
      "tech": [
       {
        "t": "00:24",
@@ -65010,7 +65022,7 @@ window.REPORT = {
        "f": 2,
        "a": 6,
        "r": 3,
-       "p": false
+       "p": true
       },
       {
        "t": "17:12",
@@ -65042,7 +65054,7 @@ window.REPORT = {
        "f": 5,
        "a": 16,
        "r": 15,
-       "p": false
+       "p": true
       },
       {
        "t": "21:12",
@@ -65050,6 +65062,102 @@ window.REPORT = {
        "f": 3,
        "a": 16,
        "r": 22,
+       "p": true
+      },
+      {
+       "t": "21:15",
+       "s": "Report fourth calibration and review request disagreements [skip ci]",
+       "f": 1,
+       "a": 78,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "21:17",
+       "s": "Landing: comparison table as five concrete jobs, moved below the offer sections",
+       "f": 3,
+       "a": 29,
+       "r": 28,
+       "p": true
+      },
+      {
+       "t": "21:30",
+       "s": "Landing table: short Korean rows without 해요체, 19,000 won a seat with a free first month",
+       "f": 3,
+       "a": 19,
+       "r": 17,
+       "p": true
+      },
+      {
+       "t": "21:50",
+       "s": "Landing table: clearer Korean for the teaching and measuring rows",
+       "f": 1,
+       "a": 6,
+       "r": 6,
+       "p": true
+      },
+      {
+       "t": "21:54",
+       "s": "Landing: a workslop section, what it is and the check before review that stops it",
+       "f": 2,
+       "a": 23,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "21:58",
+       "s": "Korean landing: no 해요체, short noun endings for headings and 합니다체 for body (Kevin, 2026-12-28)",
+       "f": 1,
+       "a": 72,
+       "r": 72,
+       "p": true
+      },
+      {
+       "t": "21:59",
+       "s": "Check before review: the request point only when the piece is missing, and no hold where the work matches its source",
+       "f": 2,
+       "a": 17,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "22:07",
+       "s": "Korean site: Guide, How it works and Inquire without 해요체 (Kevin, 2026-12-28)",
+       "f": 1,
+       "a": 208,
+       "r": 208,
+       "p": true
+      },
+      {
+       "t": "22:09",
+       "s": "Replay fourth calibration guards and score both sides of each hand-off",
+       "f": 4,
+       "a": 250,
+       "r": 1,
+       "p": false
+      },
+      {
+       "t": "22:47",
+       "s": "Discovery: the finished piece on its own at hand-off [skip ci]",
+       "f": 1,
+       "a": 66,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "22:51",
+       "s": "Prepare opt-in finished piece simulation and trace fourth-run commentary",
+       "f": 6,
+       "a": 108,
+       "r": 12,
+       "p": false
+      },
+      {
+       "t": "23:02",
+       "s": "The finished piece on its own: Submit sends the piece, the Scout's notes stay in the ask",
+       "f": 10,
+       "a": 164,
+       "r": 11,
        "p": false
       }
      ]
@@ -65089,6 +65197,235 @@ window.REPORT = {
       [
        ".otf",
        2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "화요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 16,
+    "projects": 3,
+    "files": 29,
+    "file_work_dirs": 2,
+    "added": 1003,
+    "removed": 149,
+    "first": "02:23",
+    "last": "21:06",
+    "unpushed": 11
+   },
+   "effort": {
+    "minutes": 414,
+    "hours": 6.9,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 4
+   },
+   "times": [
+    "02:23",
+    "02:23",
+    "02:23",
+    "02:26",
+    "11:13",
+    "11:16",
+    "11:22",
+    "11:55",
+    "13:04",
+    "13:05",
+    "13:21",
+    "13:28",
+    "13:40",
+    "13:56",
+    "14:00",
+    "14:00",
+    "17:53",
+    "17:56",
+    "21:06"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "",
+     "bullets": [],
+     "count": 16,
+     "from": "02:23",
+     "to": "21:06",
+     "files": 26,
+     "added": 1003,
+     "removed": 149,
+     "unpushed": 11,
+     "tech": [
+      {
+       "t": "02:23",
+       "s": "Merge branch 'w59/setup-connect' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:23",
+       "s": "Merge branch 'w60/stop-workslop' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:23",
+       "s": "Merge branch 'w63/model-routing' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "02:26",
+       "s": "Grade product workText and audit finished pieces against calibration four",
+       "f": 8,
+       "a": 133,
+       "r": 68,
+       "p": false
+      },
+      {
+       "t": "11:13",
+       "s": "Report calibration five and distinguish lost spans from missing marks [skip ci]",
+       "f": 1,
+       "a": 49,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "11:16",
+       "s": "A piece keeps its place when the source check cuts a line from it",
+       "f": 2,
+       "a": 14,
+       "r": 3,
+       "p": false
+      },
+      {
+       "t": "11:22",
+       "s": "Replay fifth calibration, route reports as open work and remove digits from signer names",
+       "f": 8,
+       "a": 481,
+       "r": 17,
+       "p": false
+      },
+      {
+       "t": "11:55",
+       "s": "A request point that quotes the request is kept, and stays open until the check stops saying it",
+       "f": 2,
+       "a": 19,
+       "r": 2,
+       "p": false
+      },
+      {
+       "t": "13:04",
+       "s": "Compare actual calibration journals and audit each empty request quote against its draft",
+       "f": 1,
+       "a": 77,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "13:05",
+       "s": "Site: the three landing figures and the rollout study link to their sources",
+       "f": 3,
+       "a": 12,
+       "r": 5,
+       "p": true
+      },
+      {
+       "t": "13:21",
+       "s": "Merge branch 'w64/source-links' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": true
+      },
+      {
+       "t": "13:40",
+       "s": "Report sixth calibration and empty request quote audit [skip ci]",
+       "f": 1,
+       "a": 42,
+       "r": 0,
+       "p": false
+      },
+      {
+       "t": "13:56",
+       "s": "Score displayed sentences once per assignment and separate planted hand-off errors",
+       "f": 6,
+       "a": 133,
+       "r": 25,
+       "p": false
+      },
+      {
+       "t": "17:53",
+       "s": "English landing: $16.99 a seat, shorter headings that hold one line, one size per heading level (Kevin, 2026-12-29)",
+       "f": 4,
+       "a": 25,
+       "r": 24,
+       "p": false
+      },
+      {
+       "t": "17:56",
+       "s": "Landing: a Free pilot pill in the header, the deciding facts as pills under the claim, and a second ask after the table (Kevin, 2026-12-29)",
+       "f": 3,
+       "a": 18,
+       "r": 5,
+       "p": false
+      },
+      {
+       "t": "21:06",
+       "s": "Merge branch 'w59/setup-connect' into w35/clone-live",
+       "f": 0,
+       "a": 0,
+       "r": 0,
+       "p": false
+      }
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "Daniel Lab - SSAT Middle Level Diagnostic",
+     "ko": "SSAT 진단 시험",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 2,
+     "from": "14:00",
+     "to": "14:00",
+     "files": 2,
+     "types": [
+      [
+       ".pdf",
+       2
+      ]
+     ]
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 1,
+     "from": "13:28",
+     "to": "13:28",
+     "files": 1,
+     "types": [
+      [
+       ".md",
+       1
       ]
      ]
     }
