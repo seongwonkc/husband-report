@@ -458,9 +458,7 @@ def cmd_build(argv):
                 "files": len(rp["files"]),
                 "added": rp["added"], "removed": rp["removed"],
                 "unpushed": rp["unpushed"],
-                "tech": [{"t": c["time"], "s": c["subject"], "f": c["file_count"],
-                          "a": c["added"], "r": c["removed"], "p": c["pushed"]}
-                         for c in rp["commits"]],
+                # 🚨 커밋 제목은 사이트로 내보내지 않습니다 (고객사·가격·사람 이름이 들어 있음).
             })
 
         # 커밋 없이 파일만 만진 작업도 같은 카드로 보여 줍니다

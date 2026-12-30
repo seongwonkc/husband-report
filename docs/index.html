@@ -237,18 +237,6 @@
   summary::before{content:"▸"; font-size:9px; transition:transform .15s}
   details[open] summary::before{transform:rotate(90deg)}
   summary:hover{color:var(--pink-deep)}
-  .tech{margin-top:9px}
-  .tech .row{
-    display:grid; grid-template-columns:44px 1fr; gap:8px; padding:6px 0;
-    border-bottom:1px dashed var(--line); align-items:baseline;
-  }
-  .tech .row:last-child{border-bottom:0}
-  .tech time{color:var(--faint); font-size:11px}
-  .tech .s{
-    font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
-    font-size:11px; line-height:1.6; color:var(--muted); word-break:break-word;
-  }
-  .tech .n{color:var(--faint); font-size:10px; margin-top:1px}
 
   /* ── 쉬는 날 ───────────────────────────── */
   .empty{
@@ -461,15 +449,6 @@
               (p.files ? '<span class="chip">파일 ' + p.files + '개</span>' : '') +
               (p.unpushed ? '<span class="chip up">아직 안 올림 ' + p.unpushed + '건</span>' : '')) +
          '</div>';
-    if(p.tech && p.tech.length){
-      h += '<details><summary>기술적인 내용 보기 (' + p.tech.length + '건)</summary><div class="tech">' +
-        p.tech.map(function(c){
-          return '<div class="row"><time>' + c.t + '</time><div>' +
-                 '<div class="s">' + esc(c.s) + '</div>' +
-                 '<div class="n">파일 ' + c.f + '개 · +' + c.a + ' / −' + c.r +
-                 (c.p ? '' : ' · 아직 안 올림') + '</div></div></div>';
-        }).join("") + '</div></details>';
-    }
     return h + '</article>';
   }
 
