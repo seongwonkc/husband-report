@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2026-12-30 23:53",
+ "generated": "2026-12-31 23:00",
  "days": [
   {
    "date": "2026-08-07",
@@ -37478,6 +37478,33 @@ window.REPORT = {
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "목요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 0,
+    "projects": 0,
+    "files": 0,
+    "file_work_dirs": 0,
+    "added": 0,
+    "removed": 0,
+    "first": null,
+    "last": null,
+    "unpushed": 0
+   },
+   "effort": {
+    "minutes": 0,
+    "hours": 0.0,
+    "level": 0,
+    "name": "쉬는 날",
+    "blurb": "오늘은 푹 쉬었어요",
+    "sessions": 0
+   },
+   "times": [],
+   "projects": []
   }
  ]
 };
