@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2027-01-01 19:58",
+ "generated": "2027-01-01 22:37",
  "days": [
   {
    "date": "2026-08-07",
@@ -37509,26 +37509,26 @@ window.REPORT = {
   {
    "date": "2027-01-01",
    "weekday": "금요일",
-   "headline": "",
+   "headline": "낮 12시 44분부터 밤 9시 39분 사이에 틈틈이. 새해 첫날에는 소개 책자 자료를 정리했어요.",
    "note": "",
    "stats": {
     "commits": 0,
     "projects": 1,
-    "files": 29,
+    "files": 34,
     "file_work_dirs": 1,
     "added": 0,
     "removed": 0,
     "first": "12:44",
-    "last": "13:45",
+    "last": "21:39",
     "unpushed": 0
    },
    "effort": {
-    "minutes": 121,
-    "hours": 2.0,
+    "minutes": 193,
+    "hours": 3.2,
     "level": 2,
     "name": "열심히",
     "blurb": "제대로 붙잡고",
-    "sessions": 1
+    "sessions": 2
    },
    "times": [
     "12:44",
@@ -37559,7 +37559,12 @@ window.REPORT = {
     "13:45",
     "13:45",
     "13:45",
-    "13:45"
+    "13:45",
+    "21:27",
+    "21:27",
+    "21:38",
+    "21:38",
+    "21:39"
    ],
    "projects": [
     {
@@ -37567,12 +37572,12 @@ window.REPORT = {
      "repo": "reports",
      "ko": "학생 리포트",
      "note": "",
-     "summary": "",
+     "summary": "세네카 소개 책자 자료를 정리했어요.",
      "bullets": [],
-     "count": 29,
+     "count": 34,
      "from": "12:44",
-     "to": "13:45",
-     "files": 29,
+     "to": "21:39",
+     "files": 34,
      "types": [
       [
        ".html",
@@ -37580,7 +37585,7 @@ window.REPORT = {
       ],
       [
        ".md",
-       6
+       9
       ],
       [
        ".json",
@@ -37589,6 +37594,14 @@ window.REPORT = {
       [
        ".css",
        2
+      ],
+      [
+       ".pdf",
+       1
+      ],
+      [
+       ".txt",
+       1
       ]
      ]
     }
