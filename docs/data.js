@@ -1,5 +1,5 @@
 window.REPORT = {
- "generated": "2027-01-01 22:37",
+ "generated": "2027-01-02 21:11",
  "days": [
   {
    "date": "2026-08-07",
@@ -37601,6 +37601,95 @@ window.REPORT = {
       ],
       [
        ".txt",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "토요일",
+   "headline": "",
+   "note": "",
+   "stats": {
+    "commits": 15,
+    "projects": 2,
+    "files": 33,
+    "file_work_dirs": 1,
+    "added": 977,
+    "removed": 962,
+    "first": "00:32",
+    "last": "16:23",
+    "unpushed": 15
+   },
+   "effort": {
+    "minutes": 310,
+    "hours": 5.2,
+    "level": 3,
+    "name": "아주 많이",
+    "blurb": "하루를 통째로",
+    "sessions": 3
+   },
+   "times": [
+    "00:32",
+    "00:33",
+    "00:34",
+    "00:39",
+    "00:40",
+    "00:40",
+    "01:19",
+    "01:19",
+    "01:20",
+    "01:20",
+    "11:14",
+    "11:14",
+    "11:15",
+    "15:02",
+    "15:02",
+    "15:44",
+    "15:48",
+    "15:49",
+    "16:23"
+   ],
+   "projects": [
+    {
+     "kind": "git",
+     "repo": "seneca_work",
+     "ko": "세네카 회사용",
+     "note": "회사에서 쓰는 AI 비서",
+     "summary": "",
+     "bullets": [],
+     "count": 15,
+     "from": "00:32",
+     "to": "16:23",
+     "files": 29,
+     "added": 977,
+     "removed": 962,
+     "unpushed": 15
+    },
+    {
+     "kind": "files",
+     "repo": "reports",
+     "ko": "학생 리포트",
+     "note": "",
+     "summary": "",
+     "bullets": [],
+     "count": 4,
+     "from": "00:34",
+     "to": "15:02",
+     "files": 4,
+     "types": [
+      [
+       ".md",
+       2
+      ],
+      [
+       ".png",
+       1
+      ],
+      [
+       ".webp",
        1
       ]
      ]
